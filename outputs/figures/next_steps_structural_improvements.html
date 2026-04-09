@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tennis Model Next Steps</title>
+  <style>
+    :root {
+      --bg: #f3efe5;
+      --card: #fffaf1;
+      --ink: #1f2a1f;
+      --muted: #5f6b5f;
+      --line: #d9d1c3;
+      --accent: #1d6b47;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      background:
+        radial-gradient(circle at top left, rgba(29,107,71,0.10), transparent 28%),
+        linear-gradient(180deg, #f8f3e8 0%, var(--bg) 100%);
+      color: var(--ink);
+    }
+    .page { max-width: 980px; margin: 0 auto; padding: 28px 20px 48px; }
+    .card {
+      background: rgba(255,250,241,0.94);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: 0 10px 30px rgba(54, 52, 46, 0.06);
+    }
+    h1 { margin: 0 0 10px; font-size: 2.1rem; }
+    h2 { margin: 24px 0 8px; font-size: 1.15rem; color: var(--accent); }
+    p, li { line-height: 1.55; }
+    ul, ol { padding-left: 22px; }
+    .lede { color: var(--muted); margin-bottom: 18px; }
+    .metric {
+      display: inline-block;
+      margin-right: 14px;
+      margin-bottom: 10px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: #e4f1ea;
+      color: var(--accent);
+      font-weight: 700;
+    }
+    code {
+      background: #f0eadf;
+      padding: 1px 6px;
+      border-radius: 6px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.92em;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <section class="card">
+      <h1>Next Steps: Structural Improvements</h1>
+      <p class="lede">We are moving in the right direction, but the next gains will likely come from more granular structural improvements rather than broad tuning.</p>
+
+      <div>
+        <span class="metric">Log Loss: 0.615292</span>
+        <span class="metric">Brier: 0.213814</span>
+        <span class="metric">Favorite Accuracy: 65.63%</span>
+      </div>
+
+      <h2>Current Read</h2>
+      <p>The current hybrid learned baseline is strong and clearly ahead of the earlier Elo-only and engineered-only versions. In live examples, the outputs are starting to look directionally reasonable by tennis intuition too.</p>
+
+      <h2>Main Weak Spots</h2>
+      <ul>
+        <li>Best-of-3 is still weaker than best-of-5.</li>
+        <li>Clay is still the weakest meaningful surface.</li>
+        <li>Elite-upset handling is still a weak spot, especially when the loser is ranked <code>1-25</code>.</li>
+        <li>The very top tier may need narrow outlier handling rather than a broad elite-player boost.</li>
+      </ul>
+
+      <h2>Best Next Structural Areas</h2>
+      <ol>
+        <li>Best-of-3 outlier dominance features.</li>
+        <li>Better clay-specific context.</li>
+        <li>Better upset-risk structure for top players.</li>
+        <li>Match-condition and tournament-spot features.</li>
+      </ol>
+
+      <h2>What Not To Do</h2>
+      <ul>
+        <li>Do not spend too long on broad Elo tuning.</li>
+        <li>Do not hard-code a blanket elite-player adjustment.</li>
+        <li>Do not add giant feature bundles all at once.</li>
+      </ul>
+
+      <h2>Working Principle</h2>
+      <p>Every new change should be added intentionally, bounds-tested, evaluated on held-out seasons, and then audited by slice.</p>
+
+      <h2>Restart Point</h2>
+      <p>When work resumes, keep the current hybrid full-context model as the active baseline and choose one granular structural area to attack first. The most likely best next choice is best-of-3 outlier dominance structure, with clay-specific nuance close behind.</p>
+    </section>
+  </div>
+</body>
+</html>

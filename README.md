@@ -79,7 +79,12 @@ Commands:
 ```bash
 python3 src/data/download_atp_main_draw.py --start-year 2017 --end-year 2024
 python3 src/data/build_atp_history.py --start-year 2017 --end-year 2024
+python3 src/data/build_atp_recent_history.py --start-year 2025 --end-year 2026
+python3 src/data/merge_atp_history.py
+python3 src/data/download_atp_rankings.py
+python3 src/data/attach_atp_rankings.py
 python3 src/features/build_elo_features.py
+python3 src/data/refresh_atp_history.py
 python3 src/evaluation/build_data_preview.py
 python3 src/evaluation/serve_data_preview.py --port 8000
 ```
@@ -88,6 +93,9 @@ Expected output:
 
 - `data/raw/atp_main_draw/atp_matches_2017.csv` through `atp_matches_2024.csv`
 - `data/processed/atp_matches_main_draw_2017_2024.csv`
+- `data/processed/atp_matches_main_draw_2025_2026_official.csv`
+- `data/processed/atp_matches_main_draw_2017_2026.csv`
+- `data/processed/atp_matches_main_draw_2017_2026_ranked.csv`
 - `data/processed/atp_matches_main_draw_2017_2024_with_elo.csv`
 - `outputs/figures/atp_history_preview.html`
 
@@ -103,9 +111,27 @@ The first baseline feature pass adds rolling pre-match Elo values to each histor
 Command:
 
 ```bash
-python3 src/features/build_elo_features.py
+python3 src/features/build_elo_features.py --input data/processed/atp_matches_main_draw_2017_2026.csv --output data/processed/atp_matches_main_draw_2017_2026_with_elo.csv
 ```
+
+## Refresh Workflow
+
+To refresh the current ATP history going forward, run:
+
+```bash
+python3 src/data/refresh_atp_history.py
+```
+
+That command:
+
+- refreshes official ATP recent seasons
+- merges them into the master history
+- rebuilds the Elo dataset
+- refreshes the local preview page
 
 When serving locally, open:
 
 - `http://127.0.0.1:8000/atp_history_preview.html`
+python3 "/Users/ethan/Desktop/Tennis Model/src/evaluation/build_data_preview.py"
+python3 "/Users/ethan/Desktop/Tennis Model/src/evaluation/serve_data_preview.py" --port 8003
+

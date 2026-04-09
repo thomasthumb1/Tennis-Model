@@ -1,0 +1,24 @@
+{
+  "hybrid_upper_bound_probe": {
+    "0.75": {
+      "matches": 12143,
+      "log_loss": 0.615553,
+      "brier_score": 0.213909,
+      "favorite_accuracy": 0.653957
+    },
+    "1.0": {
+      "matches": 12143,
+      "log_loss": 0.615553,
+      "brier_score": 0.213909,
+      "favorite_accuracy": 0.653957
+    },
+    "1.5": {
+      "matches": 12143,
+      "log_loss": 0.615553,
+      "brier_score": 0.213909,
+      "favorite_accuracy": 0.653957
+    }
+  },
+  "best_by_log_loss": "0.75",
+  "best_by_brier_score": "0.75"
+}

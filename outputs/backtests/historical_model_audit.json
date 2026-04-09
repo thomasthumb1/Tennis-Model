@@ -1,0 +1,810 @@
+{
+  "main_findings": [
+    "The model is extremely aggressive at the top end: in the 90%+ favorite bucket it only converts at 88.60%.",
+    "Clay is currently harder for the model than hard court: clay log loss is 0.656288 vs hard at 0.628682.",
+    "Rank-driven separation is still likely too extreme: matches won by top-10 players or lost by 101+ opponents are where the model looks most likely to overstate certainty."
+  ],
+  "data_audit": {
+    "total_rows": 24945,
+    "round_distribution_top": [
+      [
+        "R32",
+        7792
+      ],
+      [
+        "R16",
+        4512
+      ],
+      [
+        "R64",
+        3669
+      ],
+      [
+        "R128",
+        3232
+      ],
+      [
+        "RR",
+        2020
+      ],
+      [
+        "QF",
+        1952
+      ],
+      [
+        "SF",
+        1176
+      ],
+      [
+        "F",
+        588
+      ],
+      [
+        "BR",
+        4
+      ]
+    ],
+    "surface_distribution": {
+      "Carpet": 8,
+      "Clay": 7420,
+      "Grass": 2546,
+      "Hard": 14918,
+      "Unknown": 53
+    },
+    "qualifying_rows_by_season": {},
+    "missing_rank_rows_by_season": {
+      "2017": 22,
+      "2018": 22,
+      "2019": 14,
+      "2020": 21,
+      "2021": 13,
+      "2022": 18,
+      "2023": 21,
+      "2024": 30,
+      "2025": 22,
+      "2026": 4
+    },
+    "unknown_surface_rows_by_season": {
+      "2023": 53
+    },
+    "qualifying_row_share_by_season": {},
+    "missing_rank_share_by_season": {
+      "2017": 0.76,
+      "2018": 0.76,
+      "2019": 0.5,
+      "2020": 1.44,
+      "2021": 0.48,
+      "2022": 0.62,
+      "2023": 0.7,
+      "2024": 0.98,
+      "2025": 0.92,
+      "2026": 0.52
+    },
+    "sample_problem_rows": [
+      {
+        "type": "missing_rank",
+        "season": "2017",
+        "match_date": "2017-02-03",
+        "tourney_name": "Davis Cup G2 R1: BAH vs VEN",
+        "winner_name": "Ricardo Rodriguez",
+        "winner_rank": "753",
+        "loser_name": "Philip Wilbert Major",
+        "loser_rank": ""
+      },
+      {
+        "type": "missing_rank",
+        "season": "2017",
+        "match_date": "2017-02-03",
+        "tourney_name": "Davis Cup G2 R1: BAH vs VEN",
+        "winner_name": "Ricardo Rodriguez",
+        "winner_rank": "753",
+        "loser_name": "Justin Lunn",
+        "loser_rank": ""
+      },
+      {
+        "type": "missing_rank",
+        "season": "2017",
+        "match_date": "2017-02-03",
+        "tourney_name": "Davis Cup G2 R1: BAH vs VEN",
+        "winner_name": "Jordi Munoz Abreu",
+        "winner_rank": "1259",
+        "loser_name": "Philip Wilbert Major",
+        "loser_rank": ""
+      },
+      {
+        "type": "missing_rank",
+        "season": "2017",
+        "match_date": "2017-02-03",
+        "tourney_name": "Davis Cup G2 R1: BAR vs PAR",
+        "winner_name": "Ayed Zatar",
+        "winner_rank": "",
+        "loser_name": "Haydn Lewis",
+        "loser_rank": "1798"
+      },
+      {
+        "type": "missing_rank",
+        "season": "2017",
+        "match_date": "2017-02-03",
+        "tourney_name": "Davis Cup G2 R1: BAR vs PAR",
+        "winner_name": "Darian King",
+        "winner_rank": "142",
+        "loser_name": "Bruno Britez",
+        "loser_rank": ""
+      },
+      {
+        "type": "missing_rank",
+        "season": "2017",
+        "match_date": "2017-02-03",
+        "tourney_name": "Davis Cup G2 R1: BAR vs PAR",
+        "winner_name": "Darian King",
+        "winner_rank": "142",
+        "loser_name": "Ayed Zatar",
+        "loser_rank": ""
+      },
+      {
+        "type": "missing_rank",
+        "season": "2017",
+        "match_date": "2017-02-03",
+        "tourney_name": "Davis Cup G2 R1: BAR vs PAR",
+        "winner_name": "Bruno Britez",
+        "winner_rank": "",
+        "loser_name": "Seanon Williams",
+        "loser_rank": ""
+      },
+      {
+        "type": "missing_rank",
+        "season": "2017",
+        "match_date": "2017-02-03",
+        "tourney_name": "Davis Cup G2 R1: BOL vs ESA",
+        "winner_name": "Federico Zeballos",
+        "winner_rank": "509",
+        "loser_name": "Alberto Emmanuel Alvarado Larin",
+        "loser_rank": ""
+      },
+      {
+        "type": "missing_rank",
+        "season": "2017",
+        "match_date": "2017-02-03",
+        "tourney_name": "Davis Cup G2 R1: BOL vs ESA",
+        "winner_name": "Rodrigo Banzer",
+        "winner_rank": "1456",
+        "loser_name": "Alberto Emmanuel Alvarado Larin",
+        "loser_rank": ""
+      },
+      {
+        "type": "missing_rank",
+        "season": "2017",
+        "match_date": "2017-02-03",
+        "tourney_name": "Davis Cup G2 R1: INA vs PHI",
+        "winner_name": "David Agung Susanto",
+        "winner_rank": "740",
+        "loser_name": "Alberto Lim",
+        "loser_rank": ""
+      },
+      {
+        "type": "missing_rank",
+        "season": "2017",
+        "match_date": "2017-02-03",
+        "tourney_name": "Davis Cup G2 R1: INA vs PHI",
+        "winner_name": "Alberto Lim",
+        "winner_rank": "",
+        "loser_name": "Anthony Susanto",
+        "loser_rank": "2031"
+      },
+      {
+        "type": "missing_rank",
+        "season": "2017",
+        "match_date": "2017-02-03",
+        "tourney_name": "Davis Cup G2 R1: PAK vs IRI",
+        "winner_name": "Shahin Khaledan",
+        "winner_rank": "1995",
+        "loser_name": "Mahammad Abid",
+        "loser_rank": ""
+      }
+    ]
+  },
+  "model_audit": {
+    "by_surface": {
+      "Carpet": {
+        "matches": 8,
+        "log_loss": 0.617522,
+        "brier_score": 0.214463,
+        "favorite_accuracy": 0.75
+      },
+      "Clay": {
+        "matches": 7420,
+        "log_loss": 0.656288,
+        "brier_score": 0.231446,
+        "favorite_accuracy": 0.620081
+      },
+      "Grass": {
+        "matches": 2546,
+        "log_loss": 0.646401,
+        "brier_score": 0.227397,
+        "favorite_accuracy": 0.626866
+      },
+      "Hard": {
+        "matches": 14918,
+        "log_loss": 0.628682,
+        "brier_score": 0.219428,
+        "favorite_accuracy": 0.644926
+      },
+      "Unknown": {
+        "matches": 53,
+        "log_loss": 0.672945,
+        "brier_score": 0.24063,
+        "favorite_accuracy": 0.584906
+      }
+    },
+    "by_season": {
+      "2017": {
+        "matches": 2911,
+        "log_loss": 0.624174,
+        "brier_score": 0.216511,
+        "favorite_accuracy": 0.659567
+      },
+      "2018": {
+        "matches": 2897,
+        "log_loss": 0.645443,
+        "brier_score": 0.225713,
+        "favorite_accuracy": 0.638592
+      },
+      "2019": {
+        "matches": 2806,
+        "log_loss": 0.638817,
+        "brier_score": 0.224041,
+        "favorite_accuracy": 0.63578
+      },
+      "2020": {
+        "matches": 1462,
+        "log_loss": 0.637954,
+        "brier_score": 0.223143,
+        "favorite_accuracy": 0.638851
+      },
+      "2021": {
+        "matches": 2733,
+        "log_loss": 0.654203,
+        "brier_score": 0.231588,
+        "favorite_accuracy": 0.614343
+      },
+      "2022": {
+        "matches": 2917,
+        "log_loss": 0.633922,
+        "brier_score": 0.221992,
+        "favorite_accuracy": 0.635927
+      },
+      "2023": {
+        "matches": 2986,
+        "log_loss": 0.648769,
+        "brier_score": 0.228199,
+        "favorite_accuracy": 0.626591
+      },
+      "2024": {
+        "matches": 3076,
+        "log_loss": 0.638669,
+        "brier_score": 0.224143,
+        "favorite_accuracy": 0.636541
+      },
+      "2025": {
+        "matches": 2393,
+        "log_loss": 0.633215,
+        "brier_score": 0.221927,
+        "favorite_accuracy": 0.628082
+      },
+      "2026": {
+        "matches": 764,
+        "log_loss": 0.613225,
+        "brier_score": 0.212975,
+        "favorite_accuracy": 0.655759
+      }
+    },
+    "by_favorite_bucket": {
+      "50-55%": {
+        "matches": 4312,
+        "log_loss": 0.691824,
+        "brier_score": 0.249338,
+        "favorite_accuracy": 0.535019
+      },
+      "55-60%": {
+        "matches": 3996,
+        "log_loss": 0.692547,
+        "brier_score": 0.249673,
+        "favorite_accuracy": 0.541291
+      },
+      "60-70%": {
+        "matches": 6948,
+        "log_loss": 0.674388,
+        "brier_score": 0.240558,
+        "favorite_accuracy": 0.604059
+      },
+      "70-80%": {
+        "matches": 5521,
+        "log_loss": 0.620581,
+        "brier_score": 0.214097,
+        "favorite_accuracy": 0.694621
+      },
+      "80-90%": {
+        "matches": 3256,
+        "log_loss": 0.534666,
+        "brier_score": 0.173419,
+        "favorite_accuracy": 0.781634
+      },
+      "90%+": {
+        "matches": 912,
+        "log_loss": 0.363336,
+        "brier_score": 0.102261,
+        "favorite_accuracy": 0.885965
+      }
+    },
+    "by_winner_rank_bucket": {
+      "1-10": {
+        "matches": 3961,
+        "log_loss": 0.310838,
+        "brier_score": 0.084961,
+        "favorite_accuracy": 0.921989
+      },
+      "101+": {
+        "matches": 4784,
+        "log_loss": 0.882828,
+        "brier_score": 0.330095,
+        "favorite_accuracy": 0.399875
+      },
+      "11-25": {
+        "matches": 4153,
+        "log_loss": 0.482086,
+        "brier_score": 0.153566,
+        "favorite_accuracy": 0.802552
+      },
+      "26-50": {
+        "matches": 5208,
+        "log_loss": 0.622859,
+        "brier_score": 0.215819,
+        "favorite_accuracy": 0.664747
+      },
+      "51-100": {
+        "matches": 6793,
+        "log_loss": 0.765554,
+        "brier_score": 0.278901,
+        "favorite_accuracy": 0.510378
+      },
+      "unranked": {
+        "matches": 46,
+        "log_loss": 0.731216,
+        "brier_score": 0.264336,
+        "favorite_accuracy": 0.608696
+      }
+    },
+    "by_loser_rank_bucket": {
+      "1-10": {
+        "matches": 1435,
+        "log_loss": 1.121158,
+        "brier_score": 0.421036,
+        "favorite_accuracy": 0.273171
+      },
+      "101+": {
+        "matches": 7434,
+        "log_loss": 0.49107,
+        "brier_score": 0.159537,
+        "favorite_accuracy": 0.787463
+      },
+      "11-25": {
+        "matches": 2759,
+        "log_loss": 0.878164,
+        "brier_score": 0.3282,
+        "favorite_accuracy": 0.397245
+      },
+      "26-50": {
+        "matches": 5038,
+        "log_loss": 0.684984,
+        "brier_score": 0.246185,
+        "favorite_accuracy": 0.560937
+      },
+      "51-100": {
+        "matches": 8118,
+        "log_loss": 0.578582,
+        "brier_score": 0.198544,
+        "favorite_accuracy": 0.686006
+      },
+      "unranked": {
+        "matches": 161,
+        "log_loss": 0.648812,
+        "brier_score": 0.226305,
+        "favorite_accuracy": 0.732919
+      }
+    },
+    "most_overconfident_hits": [
+      {
+        "match_date": "2024-01-15",
+        "tourney_name": "Australian Open",
+        "surface": "Hard",
+        "round": "R128",
+        "winner_name": "Novak Djokovic",
+        "winner_rank": "1",
+        "loser_name": "Dino Prizmic",
+        "loser_rank": "178",
+        "winner_prob": 0.98139,
+        "elo_gap": "1205.46",
+        "score": "6-2 6-7(5) 6-3 6-4"
+      },
+      {
+        "match_date": "2024-07-01",
+        "tourney_name": "Wimbledon",
+        "surface": "Grass",
+        "round": "R64",
+        "winner_name": "Novak Djokovic",
+        "winner_rank": "1",
+        "loser_name": "Jacob Fearnley",
+        "loser_rank": "645",
+        "winner_prob": 0.981292,
+        "elo_gap": "1203.83",
+        "score": "6-3 6-4 5-7 7-5"
+      },
+      {
+        "match_date": "2019-07-01",
+        "tourney_name": "Wimbledon",
+        "surface": "Grass",
+        "round": "R64",
+        "winner_name": "Roger Federer",
+        "winner_rank": "3",
+        "loser_name": "Jay Clarke",
+        "loser_rank": "169",
+        "winner_prob": 0.981079,
+        "elo_gap": "1200.33",
+        "score": "6-1 7-6(3) 6-2"
+      },
+      {
+        "match_date": "2021-06-28",
+        "tourney_name": "Wimbledon",
+        "surface": "Grass",
+        "round": "R128",
+        "winner_name": "Novak Djokovic",
+        "winner_rank": "1",
+        "loser_name": "Jack Draper",
+        "loser_rank": "253",
+        "winner_prob": 0.980733,
+        "elo_gap": "1194.72",
+        "score": "4-6 6-1 6-2 6-2"
+      },
+      {
+        "match_date": "2020-09-28",
+        "tourney_name": "Roland Garros",
+        "surface": "Clay",
+        "round": "R16",
+        "winner_name": "Rafael Nadal",
+        "winner_rank": "2",
+        "loser_name": "Sebastian Korda",
+        "loser_rank": "213",
+        "winner_prob": 0.980247,
+        "elo_gap": "1186.98",
+        "score": "6-1 6-1 6-2"
+      },
+      {
+        "match_date": "2023-01-16",
+        "tourney_name": "Australian Open",
+        "surface": "Hard",
+        "round": "R64",
+        "winner_name": "Novak Djokovic",
+        "winner_rank": "5",
+        "loser_name": "Enzo Couacaud",
+        "loser_rank": "191",
+        "winner_prob": 0.980183,
+        "elo_gap": "1185.98",
+        "score": "6-1 6-7(5) 6-2 6-0"
+      },
+      {
+        "match_date": "2019-08-26",
+        "tourney_name": "US Open",
+        "surface": "Hard",
+        "round": "R128",
+        "winner_name": "Roger Federer",
+        "winner_rank": "3",
+        "loser_name": "Sumit Nagal",
+        "loser_rank": "190",
+        "winner_prob": 0.979905,
+        "elo_gap": "1181.67",
+        "score": "4-6 6-1 6-2 6-4"
+      },
+      {
+        "match_date": "2023-08-28",
+        "tourney_name": "Us Open",
+        "surface": "Hard",
+        "round": "R64",
+        "winner_name": "Novak Djokovic",
+        "winner_rank": "2",
+        "loser_name": "Bernabe Zapata Miralles",
+        "loser_rank": "76",
+        "winner_prob": 0.979886,
+        "elo_gap": "1181.38",
+        "score": "6-4 6-1 6-1"
+      },
+      {
+        "match_date": "2024-07-01",
+        "tourney_name": "Wimbledon",
+        "surface": "Grass",
+        "round": "R128",
+        "winner_name": "Novak Djokovic",
+        "winner_rank": "1",
+        "loser_name": "Vit Kopriva",
+        "loser_rank": "132",
+        "winner_prob": 0.979136,
+        "elo_gap": "1170.02",
+        "score": "6-1 6-2 6-2"
+      },
+      {
+        "match_date": "2024-04-22",
+        "tourney_name": "Madrid Masters",
+        "surface": "Clay",
+        "round": "R128",
+        "winner_name": "Rafael Nadal",
+        "winner_rank": "670",
+        "loser_name": "Darwin Blanch",
+        "loser_rank": "1246",
+        "winner_prob": 0.97884,
+        "elo_gap": "1165.64",
+        "score": "6-1 6-0"
+      },
+      {
+        "match_date": "2021-07-24",
+        "tourney_name": "Tokyo Olympics",
+        "surface": "Hard",
+        "round": "R64",
+        "winner_name": "Novak Djokovic",
+        "winner_rank": "1",
+        "loser_name": "Hugo Dellien",
+        "loser_rank": "139",
+        "winner_prob": 0.978806,
+        "elo_gap": "1165.14",
+        "score": "6-2 6-2"
+      },
+      {
+        "match_date": "2018-05-28",
+        "tourney_name": "Roland Garros",
+        "surface": "Clay",
+        "round": "R128",
+        "winner_name": "Rafael Nadal",
+        "winner_rank": "1",
+        "loser_name": "Simone Bolelli",
+        "loser_rank": "129",
+        "winner_prob": 0.977946,
+        "elo_gap": "1152.78",
+        "score": "6-4 6-3 7-6(9)"
+      },
+      {
+        "match_date": "2023-08-28",
+        "tourney_name": "Us Open",
+        "surface": "Hard",
+        "round": "R128",
+        "winner_name": "Novak Djokovic",
+        "winner_rank": "2",
+        "loser_name": "Alexandre Muller",
+        "loser_rank": "84",
+        "winner_prob": 0.977673,
+        "elo_gap": "1148.95",
+        "score": "6-0 6-2 6-3"
+      },
+      {
+        "match_date": "2023-01-02",
+        "tourney_name": "Adelaide 1",
+        "surface": "Hard",
+        "round": "R16",
+        "winner_name": "Novak Djokovic",
+        "winner_rank": "5",
+        "loser_name": "Quentin Halys",
+        "loser_rank": "64",
+        "winner_prob": 0.977514,
+        "elo_gap": "1146.74",
+        "score": "7-6(3) 7-6(5)"
+      },
+      {
+        "match_date": "2019-11-20",
+        "tourney_name": "Davis Cup Finals RR: CRO vs ESP",
+        "surface": "Hard",
+        "round": "RR",
+        "winner_name": "Rafael Nadal",
+        "winner_rank": "1",
+        "loser_name": "Borna Gojo",
+        "loser_rank": "280",
+        "winner_prob": 0.977076,
+        "elo_gap": "1140.75",
+        "score": "6-4 6-3"
+      }
+    ],
+    "most_surprising_upsets": [
+      {
+        "match_date": "2024-03-04",
+        "tourney_name": "Indian Wells Masters",
+        "surface": "Hard",
+        "round": "R32",
+        "winner_name": "Luca Nardi",
+        "winner_rank": "118",
+        "loser_name": "Novak Djokovic",
+        "loser_rank": "1",
+        "winner_prob": 0.019383,
+        "elo_gap": "-1192.86",
+        "score": "6-4 3-6 6-3"
+      },
+      {
+        "match_date": "2020-10-26",
+        "tourney_name": "Vienna",
+        "surface": "Hard",
+        "round": "QF",
+        "winner_name": "Lorenzo Sonego",
+        "winner_rank": "42",
+        "loser_name": "Novak Djokovic",
+        "loser_rank": "1",
+        "winner_prob": 0.032091,
+        "elo_gap": "-1035.62",
+        "score": "6-2 6-1"
+      },
+      {
+        "match_date": "2018-03-19",
+        "tourney_name": "Miami Masters",
+        "surface": "Hard",
+        "round": "R64",
+        "winner_name": "Thanasi Kokkinakis",
+        "winner_rank": "175",
+        "loser_name": "Roger Federer",
+        "loser_rank": "1",
+        "winner_prob": 0.03586,
+        "elo_gap": "-1000.67",
+        "score": "3-6 6-3 7-6(4)"
+      },
+      {
+        "match_date": "2017-08-07",
+        "tourney_name": "Canada Masters",
+        "surface": "Hard",
+        "round": "R16",
+        "winner_name": "Denis Shapovalov",
+        "winner_rank": "143",
+        "loser_name": "Rafael Nadal",
+        "loser_rank": "2",
+        "winner_prob": 0.038486,
+        "elo_gap": "-978.36",
+        "score": "3-6 6-4 7-6(4)"
+      },
+      {
+        "match_date": "2017-06-12",
+        "tourney_name": "Stuttgart",
+        "surface": "Grass",
+        "round": "R16",
+        "winner_name": "Tommy Haas",
+        "winner_rank": "302",
+        "loser_name": "Roger Federer",
+        "loser_rank": "5",
+        "winner_prob": 0.038951,
+        "elo_gap": "-974.56",
+        "score": "2-6 7-6(8) 6-4"
+      },
+      {
+        "match_date": "2022-02-21",
+        "tourney_name": "Dubai",
+        "surface": "Hard",
+        "round": "QF",
+        "winner_name": "Jiri Vesely",
+        "winner_rank": "123",
+        "loser_name": "Novak Djokovic",
+        "loser_rank": "1",
+        "winner_prob": 0.040371,
+        "elo_gap": "-963.23",
+        "score": "6-4 7-6(4)"
+      },
+      {
+        "match_date": "2017-01-16",
+        "tourney_name": "Australian Open",
+        "surface": "Hard",
+        "round": "R64",
+        "winner_name": "Denis Istomin",
+        "winner_rank": "117",
+        "loser_name": "Novak Djokovic",
+        "loser_rank": "2",
+        "winner_prob": 0.041325,
+        "elo_gap": "-955.82",
+        "score": "7-6(8) 5-7 2-6 7-6(5) 6-4"
+      },
+      {
+        "match_date": "2021-05-17",
+        "tourney_name": "Geneva",
+        "surface": "Clay",
+        "round": "R16",
+        "winner_name": "Pablo Andujar",
+        "winner_rank": "75",
+        "loser_name": "Roger Federer",
+        "loser_rank": "8",
+        "winner_prob": 0.041544,
+        "elo_gap": "-954.14",
+        "score": "6-4 4-6 6-4"
+      },
+      {
+        "match_date": "2018-03-05",
+        "tourney_name": "Indian Wells Masters",
+        "surface": "Hard",
+        "round": "R64",
+        "winner_name": "Taro Daniel",
+        "winner_rank": "109",
+        "loser_name": "Novak Djokovic",
+        "loser_rank": "13",
+        "winner_prob": 0.041971,
+        "elo_gap": "-950.90",
+        "score": "7-6(3) 4-6 6-1"
+      },
+      {
+        "match_date": "2017-06-19",
+        "tourney_name": "Queen's Club",
+        "surface": "Grass",
+        "round": "R32",
+        "winner_name": "Thanasi Kokkinakis",
+        "winner_rank": "698",
+        "loser_name": "Milos Raonic",
+        "loser_rank": "6",
+        "winner_prob": 0.042865,
+        "elo_gap": "-944.21",
+        "score": "7-6(5) 7-6(8)"
+      },
+      {
+        "match_date": "2018-02-12",
+        "tourney_name": "Rotterdam",
+        "surface": "Hard",
+        "round": "R32",
+        "winner_name": "Tallon Griekspoor",
+        "winner_rank": "259",
+        "loser_name": "Stan Wawrinka",
+        "loser_rank": "13",
+        "winner_prob": 0.047216,
+        "elo_gap": "-913.43",
+        "score": "4-6 6-3 6-2"
+      },
+      {
+        "match_date": "2017-03-06",
+        "tourney_name": "Indian Wells Masters",
+        "surface": "Hard",
+        "round": "R64",
+        "winner_name": "Vasek Pospisil",
+        "winner_rank": "129",
+        "loser_name": "Andy Murray",
+        "loser_rank": "1",
+        "winner_prob": 0.050462,
+        "elo_gap": "-892.18",
+        "score": "6-4 7-6(5)"
+      },
+      {
+        "match_date": "2025-02-03",
+        "tourney_name": "Rotterdam",
+        "surface": "Hard",
+        "round": "R32",
+        "winner_name": "Andrea Vavassori",
+        "winner_rank": "613",
+        "loser_name": "Felix Auger-Aliassime",
+        "loser_rank": "7",
+        "winner_prob": 0.051458,
+        "elo_gap": "-885.92",
+        "score": ""
+      },
+      {
+        "match_date": "2024-07-15",
+        "tourney_name": "Bastad",
+        "surface": "Clay",
+        "round": "F",
+        "winner_name": "Nuno Borges",
+        "winner_rank": "66",
+        "loser_name": "Rafael Nadal",
+        "loser_rank": "670",
+        "winner_prob": 0.051962,
+        "elo_gap": "-882.80",
+        "score": "6-3 6-2"
+      },
+      {
+        "match_date": "2020-02-17",
+        "tourney_name": "ATP Rio de Janeiro",
+        "surface": "Clay",
+        "round": "QF",
+        "winner_name": "Gianluca Mager",
+        "winner_rank": "128",
+        "loser_name": "Dominic Thiem",
+        "loser_rank": "4",
+        "winner_prob": 0.053172,
+        "elo_gap": "-875.41",
+        "score": "7-6(4) 7-5"
+      }
+    ]
+  }
+}

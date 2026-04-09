@@ -1,0 +1,187 @@
+{
+  "model_name": "pure_python_logistic_regression",
+  "input_feature_table": "/Users/ethan/Desktop/Tennis Model/data/processed/atp_matches_main_draw_2017_2026_feature_table.csv",
+  "train_start_season": 2022,
+  "include_bo3_interactions": false,
+  "feature_names": [
+    "blended_elo_gap",
+    "overall_elo_gap",
+    "surface_elo_gap",
+    "rank_gap",
+    "log_rank_gap",
+    "rank_points_gap",
+    "age_gap",
+    "form_gap_3",
+    "form_gap_5",
+    "form_gap_10",
+    "form_gap_20",
+    "form_gap_25",
+    "surface_form_gap_3",
+    "surface_form_gap_5",
+    "surface_form_gap_10",
+    "surface_form_gap_20",
+    "surface_form_gap_25",
+    "surface_is_hard",
+    "surface_is_clay",
+    "surface_is_grass",
+    "surface_is_carpet",
+    "surface_is_unknown",
+    "tourney_level_is_a",
+    "tourney_level_is_m",
+    "tourney_level_is_g",
+    "tourney_level_is_f",
+    "tourney_level_is_d",
+    "tourney_level_is_o",
+    "best_of_3_flag",
+    "best_of_5_flag"
+  ],
+  "overall": {
+    "learned_model": {
+      "matches": 12143,
+      "log_loss": 0.615947,
+      "brier_score": 0.214071,
+      "favorite_accuracy": 0.653381
+    },
+    "baseline_elo": {
+      "matches": 12143,
+      "log_loss": 0.630444,
+      "brier_score": 0.220528,
+      "favorite_accuracy": 0.639792
+    }
+  },
+  "by_season": {
+    "2022": {
+      "learned_model": {
+        "matches": 2917,
+        "log_loss": 0.609146,
+        "brier_score": 0.21078,
+        "favorite_accuracy": 0.66301
+      },
+      "baseline_elo": {
+        "matches": 2917,
+        "log_loss": 0.626994,
+        "brier_score": 0.218764,
+        "favorite_accuracy": 0.643812
+      }
+    },
+    "2023": {
+      "learned_model": {
+        "matches": 2986,
+        "log_loss": 0.624841,
+        "brier_score": 0.218148,
+        "favorite_accuracy": 0.642666
+      },
+      "baseline_elo": {
+        "matches": 2986,
+        "log_loss": 0.63904,
+        "brier_score": 0.224312,
+        "favorite_accuracy": 0.631279
+      }
+    },
+    "2024": {
+      "learned_model": {
+        "matches": 3076,
+        "log_loss": 0.621327,
+        "brier_score": 0.216484,
+        "favorite_accuracy": 0.646294
+      },
+      "baseline_elo": {
+        "matches": 3076,
+        "log_loss": 0.633995,
+        "brier_score": 0.222169,
+        "favorite_accuracy": 0.638166
+      }
+    },
+    "2025": {
+      "learned_model": {
+        "matches": 2393,
+        "log_loss": 0.614953,
+        "brier_score": 0.213822,
+        "favorite_accuracy": 0.651066
+      },
+      "baseline_elo": {
+        "matches": 2393,
+        "log_loss": 0.625931,
+        "brier_score": 0.218804,
+        "favorite_accuracy": 0.638529
+      }
+    },
+    "2026": {
+      "learned_model": {
+        "matches": 771,
+        "log_loss": 0.588858,
+        "brier_score": 0.201868,
+        "favorite_accuracy": 0.693904
+      },
+      "baseline_elo": {
+        "matches": 771,
+        "log_loss": 0.610045,
+        "brier_score": 0.211355,
+        "favorite_accuracy": 0.667964
+      }
+    }
+  },
+  "top_coefficients_by_test_season": {
+    "2022": {
+      "rank_points_gap": 0.164467,
+      "log_rank_gap": 0.146471,
+      "overall_elo_gap": 0.14347,
+      "blended_elo_gap": 0.134492,
+      "surface_elo_gap": 0.127111,
+      "rank_gap": 0.080936,
+      "age_gap": -0.063551,
+      "surface_form_gap_25": 0.032471,
+      "form_gap_3": 0.031046,
+      "form_gap_10": 0.029709
+    },
+    "2023": {
+      "rank_points_gap": 0.164305,
+      "log_rank_gap": 0.145736,
+      "overall_elo_gap": 0.144924,
+      "blended_elo_gap": 0.133845,
+      "surface_elo_gap": 0.124856,
+      "rank_gap": 0.087721,
+      "age_gap": -0.068307,
+      "surface_form_gap_25": 0.036163,
+      "form_gap_10": 0.032928,
+      "surface_form_gap_20": 0.032005
+    },
+    "2024": {
+      "rank_points_gap": 0.16308,
+      "log_rank_gap": 0.145463,
+      "overall_elo_gap": 0.141647,
+      "blended_elo_gap": 0.132008,
+      "surface_elo_gap": 0.123333,
+      "rank_gap": 0.087673,
+      "age_gap": -0.066264,
+      "form_gap_10": 0.034119,
+      "surface_form_gap_25": 0.033839,
+      "form_gap_20": 0.031449
+    },
+    "2025": {
+      "rank_points_gap": 0.158286,
+      "overall_elo_gap": 0.143491,
+      "log_rank_gap": 0.142729,
+      "blended_elo_gap": 0.132404,
+      "surface_elo_gap": 0.122773,
+      "rank_gap": 0.081551,
+      "age_gap": -0.069165,
+      "surface_form_gap_25": 0.036342,
+      "form_gap_25": 0.034742,
+      "form_gap_20": 0.034702
+    },
+    "2026": {
+      "rank_points_gap": 0.161852,
+      "log_rank_gap": 0.149788,
+      "overall_elo_gap": 0.144734,
+      "blended_elo_gap": 0.135408,
+      "surface_elo_gap": 0.124995,
+      "rank_gap": 0.082676,
+      "age_gap": -0.066729,
+      "form_gap_10": 0.034309,
+      "surface_form_gap_25": 0.032508,
+      "form_gap_20": 0.032276
+    }
+  },
+  "plain_english_summary": "I tested the first learned logistic model against the current Elo baseline on 12,143 out-of-sample matches. The learned model scored log loss 0.615947 versus baseline 0.630444."
+}

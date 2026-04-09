@@ -1,0 +1,32 @@
+{
+  "hybrid": {
+    "matches": 12143,
+    "log_loss": 0.397,
+    "brier_score": 0.11872,
+    "favorite_accuracy": 0.856708
+  },
+  "no_bo3_model": {
+    "matches": 12143,
+    "log_loss": 0.615665,
+    "brier_score": 0.213965,
+    "favorite_accuracy": 0.655275
+  },
+  "bo3_model": {
+    "matches": 12143,
+    "log_loss": 0.398291,
+    "brier_score": 0.119179,
+    "favorite_accuracy": 0.856955
+  },
+  "hybrid_bo3_only": {
+    "matches": 9959,
+    "log_loss": 0.362909,
+    "brier_score": 0.103979,
+    "favorite_accuracy": 0.886033
+  },
+  "hybrid_bo5_only": {
+    "matches": 2184,
+    "log_loss": 0.552456,
+    "brier_score": 0.185941,
+    "favorite_accuracy": 0.722985
+  }
+}

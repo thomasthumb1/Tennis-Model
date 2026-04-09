@@ -1,0 +1,67 @@
+{
+  "baseline_locked": "hybrid best_of_5=no_bo3, best_of_3=bo3-aware",
+  "hybrid_bo3_strength_test": {
+    "weak": {
+      "scale": 0.75,
+      "hybrid": {
+        "matches": 12143,
+        "log_loss": 0.615553,
+        "brier_score": 0.213909,
+        "favorite_accuracy": 0.653957
+      },
+      "bo3_model": {
+        "matches": 12143,
+        "log_loss": 0.616874,
+        "brier_score": 0.214382,
+        "favorite_accuracy": 0.654533
+      }
+    },
+    "current": {
+      "scale": 1.0,
+      "hybrid": {
+        "matches": 12143,
+        "log_loss": 0.615553,
+        "brier_score": 0.213909,
+        "favorite_accuracy": 0.653957
+      },
+      "bo3_model": {
+        "matches": 12143,
+        "log_loss": 0.616874,
+        "brier_score": 0.214382,
+        "favorite_accuracy": 0.654533
+      }
+    },
+    "stronger": {
+      "scale": 1.5,
+      "hybrid": {
+        "matches": 12143,
+        "log_loss": 0.615553,
+        "brier_score": 0.213909,
+        "favorite_accuracy": 0.653957
+      },
+      "bo3_model": {
+        "matches": 12143,
+        "log_loss": 0.616874,
+        "brier_score": 0.214382,
+        "favorite_accuracy": 0.654533
+      }
+    },
+    "super_strong": {
+      "scale": 2.0,
+      "hybrid": {
+        "matches": 12143,
+        "log_loss": 0.615553,
+        "brier_score": 0.213909,
+        "favorite_accuracy": 0.653957
+      },
+      "bo3_model": {
+        "matches": 12143,
+        "log_loss": 0.616874,
+        "brier_score": 0.214382,
+        "favorite_accuracy": 0.654533
+      }
+    }
+  },
+  "best_by_log_loss": "weak",
+  "best_by_brier_score": "weak"
+}

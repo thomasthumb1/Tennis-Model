@@ -1,0 +1,95 @@
+{
+  "scale": 120.0,
+  "profiles": {
+    "weak": {
+      "3": 0.24,
+      "5": 0.22,
+      "10": 0.2,
+      "20": 0.18,
+      "25": 0.16
+    },
+    "medium": {
+      "3": 0.32,
+      "5": 0.25,
+      "10": 0.2,
+      "20": 0.13,
+      "25": 0.1
+    },
+    "strong": {
+      "3": 0.42,
+      "5": 0.27,
+      "10": 0.17,
+      "20": 0.09,
+      "25": 0.05
+    },
+    "super_strong": {
+      "3": 0.55,
+      "5": 0.23,
+      "10": 0.12,
+      "20": 0.06,
+      "25": 0.04
+    }
+  },
+  "datasets": {
+    "current": {
+      "variants": {
+        "weak": {
+          "matches": 24945,
+          "log_loss": 0.638456,
+          "brier_score": 0.223605,
+          "favorite_accuracy": 0.637563
+        },
+        "medium": {
+          "matches": 24945,
+          "log_loss": 0.638306,
+          "brier_score": 0.223554,
+          "favorite_accuracy": 0.637162
+        },
+        "strong": {
+          "matches": 24945,
+          "log_loss": 0.638171,
+          "brier_score": 0.223511,
+          "favorite_accuracy": 0.637322
+        },
+        "super_strong": {
+          "matches": 24945,
+          "log_loss": 0.638078,
+          "brier_score": 0.223484,
+          "favorite_accuracy": 0.636961
+        }
+      },
+      "best_by_log_loss": "super_strong",
+      "best_by_brier_score": "super_strong"
+    },
+    "middle_wide": {
+      "variants": {
+        "weak": {
+          "matches": 24945,
+          "log_loss": 0.638547,
+          "brier_score": 0.223568,
+          "favorite_accuracy": 0.636841
+        },
+        "medium": {
+          "matches": 24945,
+          "log_loss": 0.638392,
+          "brier_score": 0.223516,
+          "favorite_accuracy": 0.636601
+        },
+        "strong": {
+          "matches": 24945,
+          "log_loss": 0.638252,
+          "brier_score": 0.223472,
+          "favorite_accuracy": 0.63652
+        },
+        "super_strong": {
+          "matches": 24945,
+          "log_loss": 0.638152,
+          "brier_score": 0.223444,
+          "favorite_accuracy": 0.636881
+        }
+      },
+      "best_by_log_loss": "super_strong",
+      "best_by_brier_score": "super_strong"
+    }
+  }
+}

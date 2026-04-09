@@ -1,0 +1,143 @@
+{
+  "bo3_interaction_scales_tested": [
+    0.75,
+    1.0,
+    1.25,
+    1.5,
+    2.0
+  ],
+  "results": {
+    "0.75": {
+      "hybrid": {
+        "matches": 12143,
+        "log_loss": 0.615553,
+        "brier_score": 0.213909,
+        "favorite_accuracy": 0.653957
+      },
+      "bo3_model": {
+        "matches": 12143,
+        "log_loss": 0.616874,
+        "brier_score": 0.214382,
+        "favorite_accuracy": 0.654533
+      },
+      "no_bo3_model": {
+        "matches": 12143,
+        "log_loss": 0.615947,
+        "brier_score": 0.214071,
+        "favorite_accuracy": 0.653381
+      },
+      "baseline": {
+        "matches": 12143,
+        "log_loss": 0.630444,
+        "brier_score": 0.220528,
+        "favorite_accuracy": 0.639792
+      }
+    },
+    "1.0": {
+      "hybrid": {
+        "matches": 12143,
+        "log_loss": 0.615553,
+        "brier_score": 0.213909,
+        "favorite_accuracy": 0.653957
+      },
+      "bo3_model": {
+        "matches": 12143,
+        "log_loss": 0.616874,
+        "brier_score": 0.214382,
+        "favorite_accuracy": 0.654533
+      },
+      "no_bo3_model": {
+        "matches": 12143,
+        "log_loss": 0.615947,
+        "brier_score": 0.214071,
+        "favorite_accuracy": 0.653381
+      },
+      "baseline": {
+        "matches": 12143,
+        "log_loss": 0.630444,
+        "brier_score": 0.220528,
+        "favorite_accuracy": 0.639792
+      }
+    },
+    "1.25": {
+      "hybrid": {
+        "matches": 12143,
+        "log_loss": 0.615553,
+        "brier_score": 0.213909,
+        "favorite_accuracy": 0.653957
+      },
+      "bo3_model": {
+        "matches": 12143,
+        "log_loss": 0.616874,
+        "brier_score": 0.214382,
+        "favorite_accuracy": 0.654533
+      },
+      "no_bo3_model": {
+        "matches": 12143,
+        "log_loss": 0.615947,
+        "brier_score": 0.214071,
+        "favorite_accuracy": 0.653381
+      },
+      "baseline": {
+        "matches": 12143,
+        "log_loss": 0.630444,
+        "brier_score": 0.220528,
+        "favorite_accuracy": 0.639792
+      }
+    },
+    "1.5": {
+      "hybrid": {
+        "matches": 12143,
+        "log_loss": 0.615553,
+        "brier_score": 0.213909,
+        "favorite_accuracy": 0.653957
+      },
+      "bo3_model": {
+        "matches": 12143,
+        "log_loss": 0.616874,
+        "brier_score": 0.214382,
+        "favorite_accuracy": 0.654533
+      },
+      "no_bo3_model": {
+        "matches": 12143,
+        "log_loss": 0.615947,
+        "brier_score": 0.214071,
+        "favorite_accuracy": 0.653381
+      },
+      "baseline": {
+        "matches": 12143,
+        "log_loss": 0.630444,
+        "brier_score": 0.220528,
+        "favorite_accuracy": 0.639792
+      }
+    },
+    "2.0": {
+      "hybrid": {
+        "matches": 12143,
+        "log_loss": 0.615553,
+        "brier_score": 0.213909,
+        "favorite_accuracy": 0.653957
+      },
+      "bo3_model": {
+        "matches": 12143,
+        "log_loss": 0.616874,
+        "brier_score": 0.214382,
+        "favorite_accuracy": 0.654533
+      },
+      "no_bo3_model": {
+        "matches": 12143,
+        "log_loss": 0.615947,
+        "brier_score": 0.214071,
+        "favorite_accuracy": 0.653381
+      },
+      "baseline": {
+        "matches": 12143,
+        "log_loss": 0.630444,
+        "brier_score": 0.220528,
+        "favorite_accuracy": 0.639792
+      }
+    }
+  },
+  "best_hybrid_by_log_loss": "0.75",
+  "best_hybrid_by_brier_score": "0.75"
+}

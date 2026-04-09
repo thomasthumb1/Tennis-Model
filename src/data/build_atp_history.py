@@ -76,6 +76,8 @@ OUTPUT_COLUMNS = [
     "minutes",
 ]
 
+QUALIFYING_ROUNDS = {"Q1", "Q2", "Q3"}
+
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
@@ -114,6 +116,11 @@ def standardize_row(row: Dict[str, str], season: int) -> Dict[str, str]:
     return {column: standardized.get(column, "") for column in OUTPUT_COLUMNS}
 
 
+def is_qualifying_round(round_name: str) -> bool:
+    cleaned = round_name.strip()
+    return cleaned in QUALIFYING_ROUNDS or "Qualifying" in cleaned
+
+
 def load_rows_for_year(year: int) -> List[Dict[str, str]]:
     source_path = RAW_DATA_DIR / season_filename(year)
 
@@ -124,7 +131,11 @@ def load_rows_for_year(year: int) -> List[Dict[str, str]]:
 
     with source_path.open(newline="", encoding="utf-8") as handle:
         reader = csv.DictReader(handle)
-        rows = [standardize_row(row, year) for row in reader]
+        rows = [
+            standardize_row(row, year)
+            for row in reader
+            if not is_qualifying_round(row.get("round", ""))
+        ]
 
     return rows
 

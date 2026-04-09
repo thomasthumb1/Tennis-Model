@@ -1,0 +1,29 @@
+{
+  "neutral_elo": 1200.0,
+  "profiles": {
+    "weak": {
+      "annual_decay_rate": 0.04,
+      "matches": 24945,
+      "log_loss": 0.634633,
+      "brier_score": 0.222279,
+      "favorite_accuracy": 0.637082
+    },
+    "medium": {
+      "annual_decay_rate": 0.08,
+      "matches": 24945,
+      "log_loss": 0.632216,
+      "brier_score": 0.221297,
+      "favorite_accuracy": 0.638044
+    },
+    "strong": {
+      "annual_decay_rate": 0.14,
+      "matches": 24945,
+      "log_loss": 0.630685,
+      "brier_score": 0.220606,
+      "favorite_accuracy": 0.638044
+    }
+  },
+  "notes": "Applies inactivity/age decay to Elo ratings before each match, regressing toward neutral over elapsed time.",
+  "best_by_log_loss": "strong",
+  "best_by_brier_score": "strong"
+}

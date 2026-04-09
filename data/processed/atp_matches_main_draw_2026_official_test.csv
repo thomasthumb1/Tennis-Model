@@ -1,0 +1,642 @@
+match_key,season,match_date,tourney_id,tourney_name,surface,draw_size,tourney_level,match_num,round,best_of,winner_id,winner_name,winner_hand,winner_ht,winner_ioc,winner_age,winner_rank,winner_rank_points,loser_id,loser_name,loser_hand,loser_ht,loser_ioc,loser_age,loser_rank,loser_rank_points,score,minutes
+ATP_2026_339_2026-01-04_0026,2026,2026-01-04,2026-339,Brisbane International presented by ANZ,Hard,32,A,26,R32,3,t0ha,Learner Tien,,,USA,,,,u182,Camilo Ugo Carabelli,,,ARG,,,,7-6(4) 6-3,92
+ATP_2026_339_2026-01-04_0027,2026,2026-01-04,2026-339,Brisbane International presented by ANZ,Hard,32,A,27,R32,3,td51,Frances Tiafoe,,,USA,,,,v832,Aleksandar Vukic,,,AUS,,,,6-2 6-2,60
+ATP_2026_336_2026-01-05_0021,2026,2026-01-05,2026-336,Bank of China Hong Kong Tennis Open,Hard,28,A,21,R32,3,bt72,Nuno Borges,,,POR,,,,d923,Damir Dzumhur,,,BIH,,,,6-4 6-3,76
+ATP_2026_336_2026-01-05_0022,2026,2026-01-05,2026-336,Bank of China Hong Kong Tennis Open,Hard,28,A,22,R32,3,c977,Marin Cilic,,,CRO,,,,me82,Adrian Mannarino,,,FRA,,,,6-3 6-2,84
+ATP_2026_336_2026-01-05_0023,2026,2026-01-05,2026-336,Bank of China Hong Kong Tennis Open,Hard,28,A,23,R32,3,wb32,Yibing Wu,,,CHN,,,,m0ci,Fabian Marozsan,,,HUN,,,,6-4 6-2,75
+ATP_2026_339_2026-01-05_0019,2026,2026-01-05,2026-339,Brisbane International presented by ANZ,Hard,32,A,19,R32,3,mm58,Daniil Medvedev,,,RUS,,,,f724,Marton Fucsovics,,,HUN,,,,6-2 6-3,70
+ATP_2026_339_2026-01-05_0020,2026,2026-01-05,2026-339,Brisbane International presented by ANZ,Hard,32,A,20,R32,3,l0bv,Jiri Lehecka,,,CZE,,,,m0fh,Tomas Machac,,,CZE,,,,6-4 6-7(5) 6-2,145
+ATP_2026_339_2026-01-05_0021,2026,2026-01-05,2026-339,Brisbane International presented by ANZ,Hard,32,A,21,R32,3,hb64,Quentin Halys,,,FRA,,,,p09z,Alexei Popyrin,,,AUS,,,,5-7 6-3 6-4,114
+ATP_2026_339_2026-01-05_0022,2026,2026-01-05,2026-339,Brisbane International presented by ANZ,Hard,32,A,22,R32,3,k0ah,Sebastian Korda,,,USA,,,,va25,Valentin Vacherot,,,MON,,,,7-6(1) 6-3,88
+ATP_2026_339_2026-01-05_0023,2026,2026-01-05,2026-339,Brisbane International presented by ANZ,Hard,32,A,23,R32,3,mq75,Kamil Majchrzak,,,POL,,,,ae14,Daniel Altmaier,,,GER,,,,7-6(4) 6-0,82
+ATP_2026_339_2026-01-05_0024,2026,2026-01-05,2026-339,Brisbane International presented by ANZ,Hard,32,A,24,R32,3,m0qi,Alex Michelsen,,,USA,,,,d994,James Duckworth,,,AUS,,,,6-7(4) 7-6(2) 6-3,146
+ATP_2026_339_2026-01-05_0025,2026,2026-01-05,2026-339,Brisbane International presented by ANZ,Hard,32,A,25,R32,3,o522,Reilly Opelka,,,USA,,,,s0ia,Dane Sweeny,,,AUS,,,,6-3 7-5,83
+ATP_2026_336_2026-01-06_0012,2026,2026-01-06,2026-336,Bank of China Hong Kong Tennis Open,Hard,28,A,12,R32,3,su87,Lorenzo Sonego,,,ITA,,,,s0uv,Rei Sakamoto,,,JPN,,,,6-2 7-6(4),106
+ATP_2026_336_2026-01-06_0013,2026,2026-01-06,2026-336,Bank of China Hong Kong Tennis Open,Hard,28,A,13,R32,3,d0f6,Gabriel Diallo,,,CAN,,,,d0c1,Jesper de Jong,,,NED,,,,6-4 7-6(7),106
+ATP_2026_336_2026-01-06_0014,2026,2026-01-06,2026-336,Bank of China Hong Kong Tennis Open,Hard,28,A,14,R32,3,mp20,Alexandre Muller,,,FRA,,,,ki95,Miomir Kecmanovic,,,SRB,,,,7-5 6-4,78
+ATP_2026_336_2026-01-06_0015,2026,2026-01-06,2026-336,Bank of China Hong Kong Tennis Open,Hard,28,A,15,R32,3,ea24,Tomas Martin Etcheverry,,,ARG,,,,r0eb,Valentin Royer,,,FRA,,,,6-4 7-5,104
+ATP_2026_336_2026-01-06_0016,2026,2026-01-06,2026-336,Bank of China Hong Kong Tennis Open,Hard,28,A,16,R32,3,gc88,Marcos Giron,,,USA,,,,db63,Laslo Djere,,,SRB,,,,6-2 6-0,60
+ATP_2026_336_2026-01-06_0017,2026,2026-01-06,2026-336,Bank of China Hong Kong Tennis Open,Hard,28,A,17,R32,3,mp01,Michael Mmoh,,,USA,,,,te30,Alejandro Tabilo,,,CHI,,,,7-5 6-4,112
+ATP_2026_336_2026-01-06_0018,2026,2026-01-06,2026-336,Bank of China Hong Kong Tennis Open,Hard,28,A,18,R32,3,s0re,Juncheng Shang,,,CHN,,,,c0df,Francisco Comesana,,,ARG,,,,6-4 6-4,78
+ATP_2026_336_2026-01-06_0019,2026,2026-01-06,2026-336,Bank of China Hong Kong Tennis Open,Hard,28,A,19,R32,3,v812,Botic van de Zandschulp,,,NED,,,,sl28,Jan-Lennard Struff,,,GER,,,,6-3 1-6 6-1,95
+ATP_2026_336_2026-01-06_0020,2026,2026-01-06,2026-336,Bank of China Hong Kong Tennis Open,Hard,28,A,20,R32,3,w0bh,Coleman Wong,,,HKG,,,,n0bs,Mariano Navone,,,ARG,,,,6-3 7-5,101
+ATP_2026_339_2026-01-06_0012,2026,2026-01-06,2026-339,Brisbane International presented by ANZ,Hard,32,A,12,R32,3,n0ae,Brandon Nakashima,,,USA,,,,dh50,Alejandro Davidovich Fokina,,,ESP,,,,7-6(4) 6-4,101
+ATP_2026_339_2026-01-06_0013,2026,2026-01-06,2026-339,Brisbane International presented by ANZ,Hard,32,A,13,R32,3,m0gz,Giovanni Mpetshi Perricard,,,FRA,,,,pl56,Tommy Paul,,,USA,,,,7-6(2) 3-6 7-6(6),131
+ATP_2026_339_2026-01-06_0014,2026,2026-01-06,2026-339,Brisbane International presented by ANZ,Hard,32,A,14,R32,3,c0jp,Raphael Collignon,,,BEL,,,,su55,Denis Shapovalov,,,CAN,,,,6-4 6-2,76
+ATP_2026_339_2026-01-06_0015,2026,2026-01-06,2026-339,Brisbane International presented by ANZ,Hard,32,A,15,R32,3,n771,Cameron Norrie,,,GBR,,,,hh26,Ugo Humbert,,,FRA,,,,1-6 7-6(6) 7-5,155
+ATP_2026_339_2026-01-06_0016,2026,2026-01-06,2026-339,Brisbane International presented by ANZ,Hard,32,A,16,R32,3,d875,Grigor Dimitrov,,,BUL,,,,cd85,Pablo Carreno Busta,,,ESP,,,,6-3 6-2,68
+ATP_2026_339_2026-01-06_0017,2026,2026-01-06,2026-339,Brisbane International presented by ANZ,Hard,32,A,17,R32,3,h0bh,Rinky Hijikata,,,AUS,,,,w09e,Adam Walton,,,AUS,,,,6-3 6-2,73
+ATP_2026_339_2026-01-06_0018,2026,2026-01-06,2026-339,Brisbane International presented by ANZ,Hard,32,A,18,R32,3,k0az,Aleksandar Kovacevic,,,USA,,,,ke17,Nick Kyrgios,,,AUS,,,,6-3 6-4,66
+ATP_2026_336_2026-01-07_0010,2026,2026-01-07,2026-336,Bank of China Hong Kong Tennis Open,Hard,28,A,10,R16,3,w0bh,Coleman Wong,,,HKG,,,,d0f6,Gabriel Diallo,,,CAN,,,,1-6 7-5 7-5,149
+ATP_2026_336_2026-01-07_0011,2026,2026-01-07,2026-336,Bank of China Hong Kong Tennis Open,Hard,28,A,11,R16,3,bt72,Nuno Borges,,,POR,,,,c977,Marin Cilic,,,CRO,,,,7-5 6-3,81
+ATP_2026_336_2026-01-07_0008,2026,2026-01-07,2026-336,Bank of China Hong Kong Tennis Open,Hard,28,A,8,R16,3,m0ej,Lorenzo Musetti,,,ITA,,,,ea24,Tomas Martin Etcheverry,,,ARG,,,,6-7(3) 6-2 6-4,161
+ATP_2026_336_2026-01-07_0009,2026,2026-01-07,2026-336,Bank of China Hong Kong Tennis Open,Hard,28,A,9,R16,3,re44,Andrey Rublev,,,RUS,,,,wb32,Yibing Wu,,,CHN,,,,3-6 6-2 6-1,97
+ATP_2026_339_2026-01-07_0010,2026,2026-01-07,2026-339,Brisbane International presented by ANZ,Hard,32,A,10,R16,3,m0qi,Alex Michelsen,,,USA,,,,t0ha,Learner Tien,,,USA,,,,6-4 6-2,75
+ATP_2026_339_2026-01-07_0011,2026,2026-01-07,2026-339,Brisbane International presented by ANZ,Hard,32,A,11,R16,3,mq75,Kamil Majchrzak,,,POL,,,,o522,Reilly Opelka,,,USA,,,,6-7(2) 7-6(7) 7-6(8),150
+ATP_2026_339_2026-01-07_0008,2026,2026-01-07,2026-339,Brisbane International presented by ANZ,Hard,32,A,8,R16,3,mm58,Daniil Medvedev,,,RUS,,,,td51,Frances Tiafoe,,,USA,,,,6-3 6-2,60
+ATP_2026_339_2026-01-07_0009,2026,2026-01-07,2026-339,Brisbane International presented by ANZ,Hard,32,A,9,R16,3,k0ah,Sebastian Korda,,,USA,,,,l0bv,Jiri Lehecka,,,CZE,,,,6-3 1-2 RET,47
+ATP_2026_336_2026-01-08_0004,2026,2026-01-08,2026-336,Bank of China Hong Kong Tennis Open,Hard,28,A,4,R16,3,bk92,Alexander Bublik,,,KAZ,,,,v812,Botic van de Zandschulp,,,NED,,,,6-3 6-3,70
+ATP_2026_336_2026-01-08_0005,2026,2026-01-08,2026-336,Bank of China Hong Kong Tennis Open,Hard,28,A,5,R16,3,mp01,Michael Mmoh,,,USA,,,,ke29,Karen Khachanov,,,RUS,,,,7-6(2) 7-6(4),123
+ATP_2026_336_2026-01-08_0006,2026,2026-01-08,2026-336,Bank of China Hong Kong Tennis Open,Hard,28,A,6,R16,3,s0re,Juncheng Shang,,,CHN,,,,su87,Lorenzo Sonego,,,ITA,,,,6-3 6-4,82
+ATP_2026_336_2026-01-08_0007,2026,2026-01-08,2026-336,Bank of China Hong Kong Tennis Open,Hard,28,A,7,R16,3,gc88,Marcos Giron,,,USA,,,,mp20,Alexandre Muller,,,FRA,,,,6-4 7-6(4),97
+ATP_2026_339_2026-01-08_0004,2026,2026-01-08,2026-339,Brisbane International presented by ANZ,Hard,32,A,4,R16,3,k0az,Aleksandar Kovacevic,,,USA,,,,n771,Cameron Norrie,,,GBR,,,,7-6(4) 4-6 6-4,148
+ATP_2026_339_2026-01-08_0005,2026,2026-01-08,2026-339,Brisbane International presented by ANZ,Hard,32,A,5,R16,3,c0jp,Raphael Collignon,,,BEL,,,,d875,Grigor Dimitrov,,,BUL,,,,7-6(1) 6-3,108
+ATP_2026_339_2026-01-08_0006,2026,2026-01-08,2026-339,Brisbane International presented by ANZ,Hard,32,A,6,R16,3,m0gz,Giovanni Mpetshi Perricard,,,FRA,,,,h0bh,Rinky Hijikata,,,AUS,,,,4-6 7-6(5) 7-6(4),134
+ATP_2026_339_2026-01-08_0007,2026,2026-01-08,2026-339,Brisbane International presented by ANZ,Hard,32,A,7,R16,3,n0ae,Brandon Nakashima,,,USA,,,,hb64,Quentin Halys,,,FRA,,,,6-2 6-4,76
+ATP_2026_336_2026-01-10_0002,2026,2026-01-10,2026-336,Bank of China Hong Kong Tennis Open,Hard,28,A,2,SF,3,m0ej,Lorenzo Musetti,,,ITA,,,,re44,Andrey Rublev,,,RUS,,,,6-7(3) 7-5 6-4,164
+ATP_2026_336_2026-01-10_0003,2026,2026-01-10,2026-336,Bank of China Hong Kong Tennis Open,Hard,28,A,3,SF,3,bk92,Alexander Bublik,,,KAZ,,,,gc88,Marcos Giron,,,USA,,,,3-6 6-4 6-2,101
+ATP_2026_339_2026-01-10_0002,2026,2026-01-10,2026-339,Brisbane International presented by ANZ,Hard,32,A,2,SF,3,mm58,Daniil Medvedev,,,RUS,,,,m0qi,Alex Michelsen,,,USA,,,,6-4 6-2,102
+ATP_2026_339_2026-01-10_0003,2026,2026-01-10,2026-339,Brisbane International presented by ANZ,Hard,32,A,3,SF,3,n0ae,Brandon Nakashima,,,USA,,,,k0az,Aleksandar Kovacevic,,,USA,,,,7-6(4) 6-4,104
+ATP_2026_336_2026-01-11_0001,2026,2026-01-11,2026-336,Bank of China Hong Kong Tennis Open,Hard,28,A,1,F,3,bk92,Alexander Bublik,,,KAZ,,,,m0ej,Lorenzo Musetti,,,ITA,,,,7-6(2) 6-3,99
+ATP_2026_339_2026-01-11_0001,2026,2026-01-11,2026-339,Brisbane International presented by ANZ,Hard,32,A,1,F,3,mm58,Daniil Medvedev,,,RUS,,,,n0ae,Brandon Nakashima,,,USA,,,,6-2 7-6(1),95
+ATP_2026_301_2026-01-12_0019,2026,2026-01-12,2026-301,ASB Classic,Hard,28,A,19,R32,3,n771,Cameron Norrie,,,GBR,,,,g09o,Hugo Gaston,,,FRA,,,,6-3 6-4,81
+ATP_2026_301_2026-01-12_0020,2026,2026-01-12,2026-301,ASB Classic,Hard,28,A,20,R32,3,b0bi,Sebastian Baez,,,ARG,,,,n0am,Emilio Nava,,,USA,,,,4-6 7-5 6-3,144
+ATP_2026_301_2026-01-12_0021,2026,2026-01-12,2026-301,ASB Classic,Hard,28,A,21,R32,3,b0cd,Jenson Brooksby,,,USA,,,,w0ed,James Watt,,,NZL,,,,6-4 6-3,86
+ATP_2026_301_2026-01-12_0022,2026,2026-01-12,2026-301,ASB Classic,Hard,28,A,22,R32,3,c0df,Francisco Comesana,,,ARG,,,,r0eb,Valentin Royer,,,FRA,,,,6-4 6-4,81
+ATP_2026_301_2026-01-12_0023,2026,2026-01-12,2026-301,ASB Classic,Hard,28,A,23,R32,3,s0ja,Eliot Spizzirri,,,USA,,,,me82,Adrian Mannarino,,,FRA,,,,6-4 6-3,81
+ATP_2026_301_2026-01-13_0012,2026,2026-01-13,2026-301,ASB Classic,Hard,28,A,12,R32,3,m0qi,Alex Michelsen,,,USA,,,,n0bs,Mariano Navone,,,ARG,,,,2-6 6-2 7-5,146
+ATP_2026_301_2026-01-13_0013,2026,2026-01-13,2026-301,ASB Classic,Hard,28,A,13,R32,3,bt72,Nuno Borges,,,POR,,,,ea24,Tomas Martin Etcheverry,,,ARG,,,,7-5 3-6 7-6(2),149
+ATP_2026_301_2026-01-13_0014,2026,2026-01-13,2026-301,ASB Classic,Hard,28,A,14,R32,3,gc88,Marcos Giron,,,USA,,,,mp20,Alexandre Muller,,,FRA,,,,6-2 6-2,73
+ATP_2026_301_2026-01-13_0015,2026,2026-01-13,2026-301,ASB Classic,Hard,28,A,15,R32,3,m0ci,Fabian Marozsan,,,HUN,,,,mc65,Gael Monfils,,,FRA,,,,5-7 6-3 6-4,120
+ATP_2026_301_2026-01-13_0016,2026,2026-01-13,2026-301,ASB Classic,Hard,28,A,16,R32,3,m0jf,Hamad Medjedovic,,,SRB,,,,k0az,Aleksandar Kovacevic,,,USA,,,,6-4 3-6 7-6(2),117
+ATP_2026_301_2026-01-13_0017,2026,2026-01-13,2026-301,ASB Classic,Hard,28,A,17,R32,3,m0gz,Giovanni Mpetshi Perricard,,,FRA,,,,bd06,Roberto Bautista Agut,,,ESP,,,,6-3 7-6(2),97
+ATP_2026_301_2026-01-13_0018,2026,2026-01-13,2026-301,ASB Classic,Hard,28,A,18,R32,3,te30,Alejandro Tabilo,,,CHI,,,,u182,Camilo Ugo Carabelli,,,ARG,,,,6-4 6-2,63
+ATP_2026_8998_2026-01-13_0019,2026,2026-01-13,2026-8998,Adelaide International,Hard,28,A,19,R32,3,va25,Valentin Vacherot,,,MON,,,,ki95,Miomir Kecmanovic,,,SRB,,,,7-6(5) 6-4,96
+ATP_2026_8998_2026-01-13_0020,2026,2026-01-13,2026-8998,Adelaide International,Hard,28,A,20,R32,3,hh26,Ugo Humbert,,,FRA,,,,a0gc,Terence Atmane,,,FRA,,,,6-3 7-6(3),92
+ATP_2026_8998_2026-01-13_0021,2026,2026-01-13,2026-8998,Adelaide International,Hard,28,A,21,R32,3,kd46,Thanasi Kokkinakis,,,AUS,,,,k0ah,Sebastian Korda,,,USA,,,,3-6 6-3 7-6(3),146
+ATP_2026_8998_2026-01-13_0022,2026,2026-01-13,2026-8998,Adelaide International,Hard,28,A,22,R32,3,mu94,Jaume Munar,,,ESP,,,,ae14,Daniel Altmaier,,,GER,,,,6-3 6-0,65
+ATP_2026_8998_2026-01-13_0023,2026,2026-01-13,2026-8998,Adelaide International,Hard,28,A,23,R32,3,o522,Reilly Opelka,,,USA,,,,p09z,Alexei Popyrin,,,AUS,,,,6-3 7-6(6),84
+ATP_2026_301_2026-01-14_0010,2026,2026-01-14,2026-301,ASB Classic,Hard,28,A,10,R16,3,b0bi,Sebastian Baez,,,ARG,,,,b0cd,Jenson Brooksby,,,USA,,,,7-5 6-0,88
+ATP_2026_301_2026-01-14_0011,2026,2026-01-14,2026-301,ASB Classic,Hard,28,A,11,R16,3,s0ja,Eliot Spizzirri,,,USA,,,,bt72,Nuno Borges,,,POR,,,,7-6(6) 6-4,99
+ATP_2026_301_2026-01-14_0004,2026,2026-01-14,2026-301,ASB Classic,Hard,28,A,4,R16,3,s0s1,Ben Shelton,,,USA,,,,c0df,Francisco Comesana,,,ARG,,,,7-5 6-4,103
+ATP_2026_301_2026-01-14_0005,2026,2026-01-14,2026-301,ASB Classic,Hard,28,A,5,R16,3,m0ci,Fabian Marozsan,,,HUN,,,,rh16,Casper Ruud,,,NOR,,,,6-4 6-4,82
+ATP_2026_301_2026-01-14_0006,2026,2026-01-14,2026-301,ASB Classic,Hard,28,A,6,R16,3,m0ni,Jakub Mensik,,,CZE,,,,m0jf,Hamad Medjedovic,,,SRB,,,,6-1 3-6 6-3,134
+ATP_2026_301_2026-01-14_0007,2026,2026-01-14,2026-301,ASB Classic,Hard,28,A,7,R16,3,d0fj,Luciano Darderi,,,ITA,,,,te30,Alejandro Tabilo,,,CHI,,,,1-6 7-5 6-3,108
+ATP_2026_301_2026-01-14_0008,2026,2026-01-14,2026-301,ASB Classic,Hard,28,A,8,R16,3,m0gz,Giovanni Mpetshi Perricard,,,FRA,,,,n771,Cameron Norrie,,,GBR,,,,4-6 6-3 7-6(4),123
+ATP_2026_301_2026-01-14_0009,2026,2026-01-14,2026-301,ASB Classic,Hard,28,A,9,R16,3,gc88,Marcos Giron,,,USA,,,,m0qi,Alex Michelsen,,,USA,,,,6-4 6-4,87
+ATP_2026_8998_2026-01-14_0012,2026,2026-01-14,2026-8998,Adelaide International,Hard,28,A,12,R32,3,v832,Aleksandar Vukic,,,AUS,,,,te51,Stefanos Tsitsipas,,,GRE,,,,7-6(3) 7-6(5),114
+ATP_2026_8998_2026-01-14_0013,2026,2026-01-14,2026-8998,Adelaide International,Hard,28,A,13,R32,3,m0fh,Tomas Machac,,,CZE,,,,d994,James Duckworth,,,AUS,,,,6-3 6-3,72
+ATP_2026_8998_2026-01-14_0014,2026,2026-01-14,2026-8998,Adelaide International,Hard,28,A,14,R32,3,f724,Marton Fucsovics,,,HUN,,,,q02l,Ethan Quinn,,,USA,,,,6-4 6-4,95
+ATP_2026_8998_2026-01-14_0015,2026,2026-01-14,2026-8998,Adelaide International,Hard,28,A,15,R32,3,hb64,Quentin Halys,,,FRA,,,,f0by,Jacob Fearnley,,,GBR,,,,6-3 6-4,79
+ATP_2026_8998_2026-01-14_0016,2026,2026-01-14,2026-8998,Adelaide International,Hard,28,A,16,R32,3,h0bh,Rinky Hijikata,,,AUS,,,,s0n0,Tristan Schoolkate,,,AUS,,,,6-4 6-4,79
+ATP_2026_8998_2026-01-14_0017,2026,2026-01-14,2026-8998,Adelaide International,Hard,28,A,17,R32,3,s0h2,Alexander Shevchenko,,,KAZ,,,,d923,Damir Dzumhur,,,BIH,,,,4-6 6-4 7-5,147
+ATP_2026_8998_2026-01-14_0018,2026,2026-01-14,2026-8998,Adelaide International,Hard,28,A,18,R32,3,va08,Andrea Vavassori,,,ITA,,,,d0f6,Gabriel Diallo,,,CAN,,,,6-3 7-6(4),110
+ATP_2026_8998_2026-01-15_0010,2026,2026-01-15,2026-8998,Adelaide International,Hard,28,A,10,R16,3,s0h2,Alexander Shevchenko,,,KAZ,,,,f724,Marton Fucsovics,,,HUN,,,,6-3 7-6(6),101
+ATP_2026_8998_2026-01-15_0011,2026,2026-01-15,2026-8998,Adelaide International,Hard,28,A,11,R16,3,v832,Aleksandar Vukic,,,AUS,,,,va08,Andrea Vavassori,,,ITA,,,,6-2 7-6(5),105
+ATP_2026_8998_2026-01-15_0004,2026,2026-01-15,2026-8998,Adelaide International,Hard,28,A,4,R16,3,dh50,Alejandro Davidovich Fokina,,,ESP,,,,h0bh,Rinky Hijikata,,,AUS,,,,6-3 6-2,83
+ATP_2026_8998_2026-01-15_0005,2026,2026-01-15,2026-8998,Adelaide International,Hard,28,A,5,R16,3,pl56,Tommy Paul,,,USA,,,,o522,Reilly Opelka,,,USA,,,,6-4 6-4,72
+ATP_2026_8998_2026-01-15_0006,2026,2026-01-15,2026-8998,Adelaide International,Hard,28,A,6,R16,3,mu94,Jaume Munar,,,ESP,,,,c0au,Francisco Cerundolo,,,ARG,,,,3-6 7-5 6-4,148
+ATP_2026_8998_2026-01-15_0007,2026,2026-01-15,2026-8998,Adelaide International,Hard,28,A,7,R16,3,hh26,Ugo Humbert,,,FRA,,,,gj37,Tallon Griekspoor,,,NED,,,,6-4 6-1,79
+ATP_2026_8998_2026-01-15_0008,2026,2026-01-15,2026-8998,Adelaide International,Hard,28,A,8,R16,3,va25,Valentin Vacherot,,,MON,,,,kd46,Thanasi Kokkinakis,,,AUS,,,,,
+ATP_2026_8998_2026-01-15_0009,2026,2026-01-15,2026-8998,Adelaide International,Hard,28,A,9,R16,3,m0fh,Tomas Machac,,,CZE,,,,hb64,Quentin Halys,,,FRA,,,,6-4 6-2,75
+ATP_2026_301_2026-01-16_0002,2026,2026-01-16,2026-301,ASB Classic,Hard,28,A,2,SF,3,m0ni,Jakub Mensik,,,CZE,,,,m0ci,Fabian Marozsan,,,HUN,,,,7-6(9) 4-6 6-1,127
+ATP_2026_301_2026-01-16_0003,2026,2026-01-16,2026-301,ASB Classic,Hard,28,A,3,SF,3,b0bi,Sebastian Baez,,,ARG,,,,gc88,Marcos Giron,,,USA,,,,6-1 6-4,88
+ATP_2026_301_2026-01-17_0001,2026,2026-01-17,2026-301,ASB Classic,Hard,28,A,1,F,3,m0ni,Jakub Mensik,,,CZE,,,,b0bi,Sebastian Baez,,,ARG,,,,6-3 7-6(7),82
+ATP_2026_8998_2026-01-17_0002,2026,2026-01-17,2026-8998,Adelaide International,Hard,28,A,2,SF,3,hh26,Ugo Humbert,,,FRA,,,,dh50,Alejandro Davidovich Fokina,,,ESP,,,,6-3 5-7 7-6(4),152
+ATP_2026_8998_2026-01-17_0003,2026,2026-01-17,2026-8998,Adelaide International,Hard,28,A,3,SF,3,m0fh,Tomas Machac,,,CZE,,,,pl56,Tommy Paul,,,USA,,,,2-6 6-3 6-3,112
+ATP_2026_8998_2026-01-18_0001,2026,2026-01-18,2026-8998,Adelaide International,Hard,28,A,1,F,3,m0fh,Tomas Machac,,,CZE,,,,hh26,Ugo Humbert,,,FRA,,,,6-4 6-7(2) 6-2,144
+ATP_2026_375_2026-02-02_0021,2026,2026-02-02,2026-375,Open Occitanie,Hard,28,A,21,R32,3,bd06,Roberto Bautista Agut,,,ESP,,,,o483,Christopher O'Connell,,,AUS,,,,5-7 6-3 7-5,169
+ATP_2026_375_2026-02-02_0022,2026,2026-02-02,2026-375,Open Occitanie,Hard,28,A,22,R32,3,g0ix,Arthur Gea,,,FRA,,,,m0gz,Giovanni Mpetshi Perricard,,,FRA,,,,6-3 0-0 RET,39
+ATP_2026_375_2026-02-02_0023,2026,2026-02-02,2026-375,Open Occitanie,Hard,28,A,23,R32,3,me82,Adrian Mannarino,,,FRA,,,,mo44,Pedro Martinez,,,ESP,,,,7-6(3) 6-1,96
+ATP_2026_375_2026-02-03_0015,2026,2026-02-03,2026-375,Open Occitanie,Hard,28,A,15,R32,3,hh26,Ugo Humbert,,,FRA,,,,v812,Botic van de Zandschulp,,,NED,,,,6-3 6-4,73
+ATP_2026_375_2026-02-03_0016,2026,2026-02-03,2026-375,Open Occitanie,Hard,28,A,16,R32,3,f0f1,Arthur Fils,,,FRA,,,,r0eb,Valentin Royer,,,FRA,,,,7-6(7) 6-7(4) 6-2,153
+ATP_2026_375_2026-02-03_0017,2026,2026-02-03,2026-375,Open Occitanie,Hard,28,A,17,R32,3,d0dt,Martin Damm,,,USA,,,,hb71,Hubert Hurkacz,,,POL,,,,7-6(5) 6-4,92
+ATP_2026_375_2026-02-03_0018,2026,2026-02-03,2026-375,Open Occitanie,Hard,28,A,18,R32,3,bv16,Ugo Blanchet,,,FRA,,,,va08,Andrea Vavassori,,,ITA,,,,6-4 6-3,80
+ATP_2026_375_2026-02-03_0019,2026,2026-02-03,2026-375,Open Occitanie,Hard,28,A,19,R32,3,cd85,Pablo Carreno Busta,,,ESP,,,,ki95,Miomir Kecmanovic,,,SRB,,,,4-6 6-3 7-6(4),127
+ATP_2026_375_2026-02-03_0020,2026,2026-02-03,2026-375,Open Occitanie,Hard,28,A,20,R32,3,d0dw,Titouan Droguet,,,FRA,,,,ch12,Jan Choinski,,,GBR,,,,6-2 7-6(2),85
+ATP_2026_375_2026-02-04_0010,2026,2026-02-04,2026-375,Open Occitanie,Hard,28,A,10,R16,3,me82,Adrian Mannarino,,,FRA,,,,hh26,Ugo Humbert,,,FRA,,,,6-7(4) 6-3 7-6(4),168
+ATP_2026_375_2026-02-04_0011,2026,2026-02-04,2026-375,Open Occitanie,Hard,28,A,11,R16,3,d0dt,Martin Damm,,,USA,,,,bd06,Roberto Bautista Agut,,,ESP,,,,6-1 6-3,56
+ATP_2026_375_2026-02-04_0012,2026,2026-02-04,2026-375,Open Occitanie,Hard,28,A,12,R32,3,k0az,Aleksandar Kovacevic,,,USA,,,,k0o4,Moise Kouame,,,FRA,,,,6-7(5) 6-2 6-2,115
+ATP_2026_375_2026-02-04_0013,2026,2026-02-04,2026-375,Open Occitanie,Hard,28,A,13,R32,3,n0bg,Luca Nardi,,,ITA,,,,bg23,Nikoloz Basilashvili,,,GEO,,,,6-3 6-3,64
+ATP_2026_375_2026-02-04_0014,2026,2026-02-04,2026-375,Open Occitanie,Hard,28,A,14,R32,3,w367,Stan Wawrinka,,,SUI,,,,m0jf,Hamad Medjedovic,,,SRB,,,,7-6(3) 6-4,99
+ATP_2026_375_2026-02-04_0009,2026,2026-02-04,2026-375,Open Occitanie,Hard,28,A,9,R16,3,g0ix,Arthur Gea,,,FRA,,,,m0fh,Tomas Machac,,,CZE,,,,6-3 4-5 RET,75
+ATP_2026_375_2026-02-05_0004,2026,2026-02-05,2026-375,Open Occitanie,Hard,28,A,4,R16,3,ag37,Felix Auger-Aliassime,,,CAN,,,,w367,Stan Wawrinka,,,SUI,,,,6-4 7-6(3),107
+ATP_2026_375_2026-02-05_0005,2026,2026-02-05,2026-375,Open Occitanie,Hard,28,A,5,R16,3,n0bg,Luca Nardi,,,ITA,,,,c0e9,Flavio Cobolli,,,ITA,,,,6-2 6-3,74
+ATP_2026_375_2026-02-05_0006,2026,2026-02-05,2026-375,Open Occitanie,Hard,28,A,6,R16,3,gj37,Tallon Griekspoor,,,NED,,,,cd85,Pablo Carreno Busta,,,ESP,,,,6-4 6-4,67
+ATP_2026_375_2026-02-05_0007,2026,2026-02-05,2026-375,Open Occitanie,Hard,28,A,7,R16,3,f0f1,Arthur Fils,,,FRA,,,,bv16,Ugo Blanchet,,,FRA,,,,7-6(4) 7-5,96
+ATP_2026_375_2026-02-05_0008,2026,2026-02-05,2026-375,Open Occitanie,Hard,28,A,8,R16,3,d0dw,Titouan Droguet,,,FRA,,,,k0az,Aleksandar Kovacevic,,,USA,,,,4-6 7-6(5) 6-4,115
+ATP_2026_375_2026-02-07_0002,2026,2026-02-07,2026-375,Open Occitanie,Hard,28,A,2,SF,3,ag37,Felix Auger-Aliassime,,,CAN,,,,d0dw,Titouan Droguet,,,FRA,,,,6-4 6-7(5) 6-1,148
+ATP_2026_375_2026-02-07_0003,2026,2026-02-07,2026-375,Open Occitanie,Hard,28,A,3,SF,3,me82,Adrian Mannarino,,,FRA,,,,d0dt,Martin Damm,,,USA,,,,1-6 6-3 6-4,105
+ATP_2026_375_2026-02-08_0001,2026,2026-02-08,2026-375,Open Occitanie,Hard,28,A,1,F,3,ag37,Felix Auger-Aliassime,,,CAN,,,,me82,Adrian Mannarino,,,FRA,,,,6-3 7-6(4),96
+ATP_2026_424_2026-02-09_0024,2026,2026-02-09,2026-424,Nexo Dallas Open,Hard,32,A,24,R32,3,dh50,Alejandro Davidovich Fokina,,,ESP,,,,s0k7,Zachary Svajda,,,USA,,,,6-4 7-6(1),95
+ATP_2026_424_2026-02-09_0025,2026,2026-02-09,2026-424,Nexo Dallas Open,Hard,32,A,25,R32,3,td51,Frances Tiafoe,,,USA,,,,a0gc,Terence Atmane,,,FRA,,,,4-6 6-2 6-2,108
+ATP_2026_424_2026-02-09_0026,2026,2026-02-09,2026-424,Nexo Dallas Open,Hard,32,A,26,R32,3,k0ah,Sebastian Korda,,,USA,,,,z0bz,Michael Zheng,,,USA,,,,6-3 6-4,68
+ATP_2026_424_2026-02-09_0027,2026,2026-02-09,2026-424,Nexo Dallas Open,Hard,32,A,27,R32,3,n0ae,Brandon Nakashima,,,USA,,,,b0gg,Mattia Bellucci,,,ITA,,,,6-3 6-4,68
+ATP_2026_506_2026-02-09_0020,2026,2026-02-09,2026-506,IEB+ Argentina Open,Clay,28,A,20,R32,3,ea24,Tomas Martin Etcheverry,,,ARG,,,,ph64,Andrea Pellegrino,,,ITA,,,,6-3 6-4,99
+ATP_2026_506_2026-02-09_0021,2026,2026-02-09,2026-506,IEB+ Argentina Open,Clay,28,A,21,R32,3,da31,Hugo Dellien,,,BOL,,,,d923,Damir Dzumhur,,,BIH,,,,6-4 6-1,74
+ATP_2026_506_2026-02-09_0022,2026,2026-02-09,2026-506,IEB+ Argentina Open,Clay,28,A,22,R32,3,ki82,Vit Kopriva,,,CZE,,,,b0gy,Alex Barrena,,,ARG,,,,6-4 3-6 6-4,148
+ATP_2026_506_2026-02-09_0023,2026,2026-02-09,2026-506,IEB+ Argentina Open,Clay,28,A,23,R32,3,mo44,Pedro Martinez,,,ESP,,,,m0oh,Lautaro Midon,,,ARG,,,,6-4 6-1,95
+ATP_2026_407_2026-02-10_0023,2026,2026-02-10,2026-407,ABN AMRO Open,Hard,32,A,23,R32,3,hh26,Ugo Humbert,,,FRA,,,,mm58,Daniil Medvedev,,,RUS,,,,7-6(4) 3-6 6-3,142
+ATP_2026_407_2026-02-10_0024,2026,2026-02-10,2026-407,ABN AMRO Open,Hard,32,A,24,R32,3,n771,Cameron Norrie,,,GBR,,,,bd06,Roberto Bautista Agut,,,ESP,,,,7-6(3) 6-1,114
+ATP_2026_407_2026-02-10_0025,2026,2026-02-10,2026-407,ABN AMRO Open,Hard,32,A,25,R32,3,mu94,Jaume Munar,,,ESP,,,,b0u4,Nicolai Budkov Kjaer,,,NOR,,,,6-1 6-3,71
+ATP_2026_407_2026-02-10_0026,2026,2026-02-10,2026-407,ABN AMRO Open,Hard,32,A,26,R32,3,o483,Christopher O'Connell,,,AUS,,,,r0eb,Valentin Royer,,,FRA,,,,6-4 4-6 7-6(4),172
+ATP_2026_407_2026-02-10_0027,2026,2026-02-10,2026-407,ABN AMRO Open,Hard,32,A,27,R32,3,v812,Botic van de Zandschulp,,,NED,,,,p0ay,Luka Pavlovic,,,FRA,,,,7-6(5) 6-3,95
+ATP_2026_424_2026-02-10_0016,2026,2026-02-10,2026-424,Nexo Dallas Open,Hard,32,A,16,R32,3,fb98,Taylor Fritz,,,USA,,,,gc88,Marcos Giron,,,USA,,,,6-4 5-7 7-6(1),146
+ATP_2026_424_2026-02-10_0017,2026,2026-02-10,2026-424,Nexo Dallas Open,Hard,32,A,17,R32,3,s0s1,Ben Shelton,,,USA,,,,d0f6,Gabriel Diallo,,,CAN,,,,6-4 6-4,97
+ATP_2026_424_2026-02-10_0018,2026,2026-02-10,2026-424,Nexo Dallas Open,Hard,32,A,18,R32,3,p0ht,Jack Pinnington Jones,,,GBR,,,,c0e9,Flavio Cobolli,,,ITA,,,,6-2 6-2,54
+ATP_2026_424_2026-02-10_0019,2026,2026-02-10,2026-424,Nexo Dallas Open,Hard,32,A,19,R32,3,c977,Marin Cilic,,,CRO,,,,t0ha,Learner Tien,,,USA,,,,7-5 7-6(4),110
+ATP_2026_424_2026-02-10_0020,2026,2026-02-10,2026-424,Nexo Dallas Open,Hard,32,A,20,R32,3,su55,Denis Shapovalov,,,CAN,,,,j0dz,Rafael Jodar,,,ESP,,,,6-1 6-2,69
+ATP_2026_424_2026-02-10_0021,2026,2026-02-10,2026-424,Nexo Dallas Open,Hard,32,A,21,R32,3,ki95,Miomir Kecmanovic,,,SRB,,,,sy67,Sho Shimabukuro,,,JPN,,,,6-7(3) 6-3 7-6(3),124
+ATP_2026_424_2026-02-10_0022,2026,2026-02-10,2026-424,Nexo Dallas Open,Hard,32,A,22,R32,3,k0az,Aleksandar Kovacevic,,,USA,,,,k0a3,Patrick Kypson,,,USA,,,,6-4 7-6(1),84
+ATP_2026_424_2026-02-10_0023,2026,2026-02-10,2026-424,Nexo Dallas Open,Hard,32,A,23,R32,3,m0qi,Alex Michelsen,,,USA,,,,d875,Grigor Dimitrov,,,BUL,,,,5-7 6-4 6-4,126
+ATP_2026_506_2026-02-10_0013,2026,2026-02-10,2026-506,IEB+ Argentina Open,Clay,28,A,13,R32,3,c0c8,Juan Manuel Cerundolo,,,ARG,,,,ae14,Daniel Altmaier,,,GER,,,,6-2 6-2,88
+ATP_2026_506_2026-02-10_0014,2026,2026-02-10,2026-506,IEB+ Argentina Open,Clay,28,A,14,R32,3,u182,Camilo Ugo Carabelli,,,ARG,,,,c0df,Francisco Comesana,,,ARG,,,,6-4 7-6(3),125
+ATP_2026_506_2026-02-10_0015,2026,2026-02-10,2026-506,IEB+ Argentina Open,Clay,28,A,15,R32,3,bk40,Matteo Berrettini,,,ITA,,,,ce77,Federico Coria,,,ARG,,,,7-5 7-5,135
+ATP_2026_506_2026-02-10_0016,2026,2026-02-10,2026-506,IEB+ Argentina Open,Clay,28,A,16,R32,3,bs86,Tomas Barrios Vera,,,CHI,,,,sx91,Thiago Seyboth Wild,,,BRA,,,,6-4 6-5 RET,123
+ATP_2026_506_2026-02-10_0017,2026,2026-02-10,2026-506,IEB+ Argentina Open,Clay,28,A,17,R32,3,b0fv,Roman Andres Burruchaga,,,ARG,,,,db63,Laslo Djere,,,SRB,,,,6-2 6-4,80
+ATP_2026_506_2026-02-10_0018,2026,2026-02-10,2026-506,IEB+ Argentina Open,Clay,28,A,18,R32,3,b0id,Ignacio Buse,,,PER,,,,p0ct,Francesco Passaro,,,ITA,,,,5-7 7-5 6-4,155
+ATP_2026_506_2026-02-10_0019,2026,2026-02-10,2026-506,IEB+ Argentina Open,Clay,28,A,19,R32,3,te30,Alejandro Tabilo,,,CHI,,,,d0cg,Facundo Diaz Acosta,,,ARG,,,,7-6(5) 6-3,110
+ATP_2026_407_2026-02-11_0018,2026,2026-02-11,2026-407,ABN AMRO Open,Hard,32,A,18,R32,3,dh58,Alex de Minaur,,,AUS,,,,f0f1,Arthur Fils,,,FRA,,,,7-6(3) 6-2,93
+ATP_2026_407_2026-02-11_0019,2026,2026-02-11,2026-407,ABN AMRO Open,Hard,32,A,19,R32,3,gj37,Tallon Griekspoor,,,NED,,,,m0gz,Giovanni Mpetshi Perricard,,,FRA,,,,6-4 6-4,73
+ATP_2026_407_2026-02-11_0020,2026,2026-02-11,2026-407,ABN AMRO Open,Hard,32,A,20,R32,3,hb64,Quentin Halys,,,FRA,,,,r0kd,Mees Rottgering,,,NED,,,,3-6 6-1 6-1,114
+ATP_2026_407_2026-02-11_0021,2026,2026-02-11,2026-407,ABN AMRO Open,Hard,32,A,21,R32,3,m0jf,Hamad Medjedovic,,,SRB,,,,bu13,Zizou Bergs,,,BEL,,,,7-6(5) 7-6(5),140
+ATP_2026_407_2026-02-11_0022,2026,2026-02-11,2026-407,ABN AMRO Open,Hard,32,A,22,R32,3,sl28,Jan-Lennard Struff,,,GER,,,,gf95,Hugo Grenier,,,FRA,,,,6-0 6-4,64
+ATP_2026_424_2026-02-11_0010,2026,2026-02-11,2026-424,Nexo Dallas Open,Hard,32,A,10,R16,3,dh50,Alejandro Davidovich Fokina,,,ESP,,,,m0qi,Alex Michelsen,,,USA,,,,6-4 6-4,79
+ATP_2026_424_2026-02-11_0011,2026,2026-02-11,2026-424,Nexo Dallas Open,Hard,32,A,11,R16,3,k0ah,Sebastian Korda,,,USA,,,,td51,Frances Tiafoe,,,USA,,,,7-5 6-1,68
+ATP_2026_424_2026-02-11_0012,2026,2026-02-11,2026-424,Nexo Dallas Open,Hard,32,A,12,R32,3,pl56,Tommy Paul,,,USA,,,,b0cd,Jenson Brooksby,,,USA,,,,4-6 6-4 7-6(4),142
+ATP_2026_424_2026-02-11_0013,2026,2026-02-11,2026-424,Nexo Dallas Open,Hard,32,A,13,R32,3,me82,Adrian Mannarino,,,FRA,,,,w09e,Adam Walton,,,AUS,,,,6-4 6-2,84
+ATP_2026_424_2026-02-11_0014,2026,2026-02-11,2026-424,Nexo Dallas Open,Hard,32,A,14,R32,3,q02l,Ethan Quinn,,,USA,,,,s0vm,Trevor Svajda,,,USA,,,,7-6(3) 7-5,107
+ATP_2026_424_2026-02-11_0015,2026,2026-02-11,2026-424,Nexo Dallas Open,Hard,32,A,15,R32,3,s0ja,Eliot Spizzirri,,,USA,,,,d994,James Duckworth,,,AUS,,,,6-2 6-4,80
+ATP_2026_424_2026-02-11_0009,2026,2026-02-11,2026-424,Nexo Dallas Open,Hard,32,A,9,R16,3,fb98,Taylor Fritz,,,USA,,,,n0ae,Brandon Nakashima,,,USA,,,,6-3 6-4,69
+ATP_2026_506_2026-02-11_0010,2026,2026-02-11,2026-506,IEB+ Argentina Open,Clay,28,A,10,R16,3,ea24,Tomas Martin Etcheverry,,,ARG,,,,b0fv,Roman Andres Burruchaga,,,ARG,,,,7-6(5) 6-7(3) 6-4,218
+ATP_2026_506_2026-02-11_0011,2026,2026-02-11,2026-506,IEB+ Argentina Open,Clay,28,A,11,R16,3,ki82,Vit Kopriva,,,CZE,,,,bk40,Matteo Berrettini,,,ITA,,,,6-4 6-3,94
+ATP_2026_506_2026-02-11_0012,2026,2026-02-11,2026-506,IEB+ Argentina Open,Clay,28,A,12,R32,3,n0bs,Mariano Navone,,,ARG,,,,n0am,Emilio Nava,,,USA,,,,6-2 6-1,63
+ATP_2026_506_2026-02-11_0008,2026,2026-02-11,2026-506,IEB+ Argentina Open,Clay,28,A,8,R16,3,c0au,Francisco Cerundolo,,,ARG,,,,da31,Hugo Dellien,,,BOL,,,,6-0 7-6(6),84
+ATP_2026_506_2026-02-11_0009,2026,2026-02-11,2026-506,IEB+ Argentina Open,Clay,28,A,9,R16,3,te30,Alejandro Tabilo,,,CHI,,,,f0fv,Joao Fonseca,,,BRA,,,,6-3 3-6 7-5,144
+ATP_2026_407_2026-02-12_0010,2026,2026-02-12,2026-407,ABN AMRO Open,Hard,32,A,10,R16,3,o483,Christopher O'Connell,,,AUS,,,,n771,Cameron Norrie,,,GBR,,,,7-6(9) 6-4,117
+ATP_2026_407_2026-02-12_0011,2026,2026-02-12,2026-407,ABN AMRO Open,Hard,32,A,11,R16,3,gj37,Tallon Griekspoor,,,NED,,,,hb64,Quentin Halys,,,FRA,,,,7-5 7-6(11),121
+ATP_2026_407_2026-02-12_0012,2026,2026-02-12,2026-407,ABN AMRO Open,Hard,32,A,12,R32,3,ag37,Felix Auger-Aliassime,,,CAN,,,,p09z,Alexei Popyrin,,,AUS,,,,7-5 6-3,92
+ATP_2026_407_2026-02-12_0013,2026,2026-02-12,2026-407,ABN AMRO Open,Hard,32,A,13,R32,3,bk92,Alexander Bublik,,,KAZ,,,,hb71,Hubert Hurkacz,,,POL,,,,6-7(2) 7-6(1) 7-5,142
+ATP_2026_407_2026-02-12_0014,2026,2026-02-12,2026-407,ABN AMRO Open,Hard,32,A,14,R32,3,ke29,Karen Khachanov,,,RUS,,,,d0c1,Jesper de Jong,,,NED,,,,3-6 6-4 7-5,144
+ATP_2026_407_2026-02-12_0015,2026,2026-02-12,2026-407,ABN AMRO Open,Hard,32,A,15,R32,3,te51,Stefanos Tsitsipas,,,GRE,,,,rc91,Arthur Rinderknech,,,FRA,,,,7-5 6-3,82
+ATP_2026_407_2026-02-12_0016,2026,2026-02-12,2026-407,ABN AMRO Open,Hard,32,A,16,R32,3,d0h9,Guy Den Ouden,,,NED,,,,f724,Marton Fucsovics,,,HUN,,,,7-6(5) 6-1,111
+ATP_2026_407_2026-02-12_0017,2026,2026-02-12,2026-407,ABN AMRO Open,Hard,32,A,17,R32,3,w367,Stan Wawrinka,,,SUI,,,,b0t6,Thijs Boogaard,,,NED,,,,6-3 6-4,83
+ATP_2026_424_2026-02-12_0004,2026,2026-02-12,2026-424,Nexo Dallas Open,Hard,32,A,4,R16,3,s0s1,Ben Shelton,,,USA,,,,me82,Adrian Mannarino,,,FRA,,,,7-6(2) 6-7(4) 6-3,160
+ATP_2026_424_2026-02-12_0005,2026,2026-02-12,2026-424,Nexo Dallas Open,Hard,32,A,5,R16,3,ki95,Miomir Kecmanovic,,,SRB,,,,pl56,Tommy Paul,,,USA,,,,5-7 6-4 6-4,121
+ATP_2026_424_2026-02-12_0006,2026,2026-02-12,2026-424,Nexo Dallas Open,Hard,32,A,6,R16,3,su55,Denis Shapovalov,,,CAN,,,,k0az,Aleksandar Kovacevic,,,USA,,,,6-4 6-4,66
+ATP_2026_424_2026-02-12_0007,2026,2026-02-12,2026-424,Nexo Dallas Open,Hard,32,A,7,R16,3,c977,Marin Cilic,,,CRO,,,,q02l,Ethan Quinn,,,USA,,,,7-6(4) 6-3,97
+ATP_2026_424_2026-02-12_0008,2026,2026-02-12,2026-424,Nexo Dallas Open,Hard,32,A,8,R16,3,p0ht,Jack Pinnington Jones,,,GBR,,,,s0ja,Eliot Spizzirri,,,USA,,,,7-6(5) 4-6 7-6(4),173
+ATP_2026_506_2026-02-12_0004,2026,2026-02-12,2026-506,IEB+ Argentina Open,Clay,28,A,4,R16,3,d0fj,Luciano Darderi,,,ITA,,,,bs86,Tomas Barrios Vera,,,CHI,,,,6-1 6-3,82
+ATP_2026_506_2026-02-12_0005,2026,2026-02-12,2026-506,IEB+ Argentina Open,Clay,28,A,5,R16,3,b0bi,Sebastian Baez,,,ARG,,,,b0id,Ignacio Buse,,,PER,,,,6-4 6-3,84
+ATP_2026_506_2026-02-12_0006,2026,2026-02-12,2026-506,IEB+ Argentina Open,Clay,28,A,6,R16,3,u182,Camilo Ugo Carabelli,,,ARG,,,,n0bs,Mariano Navone,,,ARG,,,,6-2 7-5,122
+ATP_2026_506_2026-02-12_0007,2026,2026-02-12,2026-506,IEB+ Argentina Open,Clay,28,A,7,R16,3,mo44,Pedro Martinez,,,ESP,,,,c0c8,Juan Manuel Cerundolo,,,ARG,,,,7-6(5) 6-4,124
+ATP_2026_407_2026-02-13_0004,2026,2026-02-13,2026-407,ABN AMRO Open,Hard,32,A,4,R16,3,dh58,Alex de Minaur,,,AUS,,,,w367,Stan Wawrinka,,,SUI,,,,6-4 6-2,69
+ATP_2026_407_2026-02-13_0005,2026,2026-02-13,2026-407,ABN AMRO Open,Hard,32,A,5,R16,3,ag37,Felix Auger-Aliassime,,,CAN,,,,m0jf,Hamad Medjedovic,,,SRB,,,,6-4 6-4,91
+ATP_2026_407_2026-02-13_0006,2026,2026-02-13,2026-407,ABN AMRO Open,Hard,32,A,6,R16,3,bk92,Alexander Bublik,,,KAZ,,,,sl28,Jan-Lennard Struff,,,GER,,,,7-6(2) 4-6 6-3,126
+ATP_2026_407_2026-02-13_0007,2026,2026-02-13,2026-407,ABN AMRO Open,Hard,32,A,7,R16,3,mu94,Jaume Munar,,,ESP,,,,ke29,Karen Khachanov,,,RUS,,,,7-6(8) 3-6 6-3,153
+ATP_2026_407_2026-02-13_0008,2026,2026-02-13,2026-407,ABN AMRO Open,Hard,32,A,8,R16,3,hh26,Ugo Humbert,,,FRA,,,,d0h9,Guy Den Ouden,,,NED,,,,6-4 6-3,80
+ATP_2026_407_2026-02-13_0009,2026,2026-02-13,2026-407,ABN AMRO Open,Hard,32,A,9,R16,3,v812,Botic van de Zandschulp,,,NED,,,,te51,Stefanos Tsitsipas,,,GRE,,,,6-4 7-6(4),110
+ATP_2026_424_2026-02-14_0002,2026,2026-02-14,2026-424,Nexo Dallas Open,Hard,32,A,2,SF,3,fb98,Taylor Fritz,,,USA,,,,c977,Marin Cilic,,,CRO,,,,7-6(5) 7-6(3),122
+ATP_2026_424_2026-02-14_0003,2026,2026-02-14,2026-424,Nexo Dallas Open,Hard,32,A,3,SF,3,s0s1,Ben Shelton,,,USA,,,,su55,Denis Shapovalov,,,CAN,,,,4-6 6-4 7-6(4),156
+ATP_2026_506_2026-02-14_0002,2026,2026-02-14,2026-506,IEB+ Argentina Open,Clay,28,A,2,SF,3,c0au,Francisco Cerundolo,,,ARG,,,,ea24,Tomas Martin Etcheverry,,,ARG,,,,6-3 7-5,111
+ATP_2026_506_2026-02-14_0003,2026,2026-02-14,2026-506,IEB+ Argentina Open,Clay,28,A,3,SF,3,d0fj,Luciano Darderi,,,ITA,,,,b0bi,Sebastian Baez,,,ARG,,,,7-6(2) 6-1,78
+ATP_2026_407_2026-02-15_0002,2026,2026-02-15,2026-407,ABN AMRO Open,Hard,32,A,2,SF,3,dh58,Alex de Minaur,,,AUS,,,,hh26,Ugo Humbert,,,FRA,,,,6-4 6-3,92
+ATP_2026_407_2026-02-15_0003,2026,2026-02-15,2026-407,ABN AMRO Open,Hard,32,A,3,SF,3,ag37,Felix Auger-Aliassime,,,CAN,,,,bk92,Alexander Bublik,,,KAZ,,,,6-1 6-2,54
+ATP_2026_424_2026-02-15_0001,2026,2026-02-15,2026-424,Nexo Dallas Open,Hard,32,A,1,F,3,s0s1,Ben Shelton,,,USA,,,,fb98,Taylor Fritz,,,USA,,,,3-6 6-3 7-5,111
+ATP_2026_506_2026-02-15_0001,2026,2026-02-15,2026-506,IEB+ Argentina Open,Clay,28,A,1,F,3,c0au,Francisco Cerundolo,,,ARG,,,,d0fj,Luciano Darderi,,,ITA,,,,6-4 6-2,97
+ATP_2026_407_2026-02-16_0001,2026,2026-02-16,2026-407,ABN AMRO Open,Hard,32,A,1,F,3,dh58,Alex de Minaur,,,AUS,,,,ag37,Felix Auger-Aliassime,,,CAN,,,,6-3 6-2,78
+ATP_2026_451_2026-02-16_0022,2026,2026-02-16,2026-451,Qatar ExxonMobil Open,Hard,32,A,22,R32,3,s0ag,Jannik Sinner,,,ITA,,,,m0fh,Tomas Machac,,,CZE,,,,6-1 6-4,70
+ATP_2026_451_2026-02-16_0023,2026,2026-02-16,2026-451,Qatar ExxonMobil Open,Hard,32,A,23,R32,3,mm58,Daniil Medvedev,,,RUS,,,,s0re,Juncheng Shang,,,CHN,,,,6-4 6-2,76
+ATP_2026_451_2026-02-16_0024,2026,2026-02-16,2026-451,Qatar ExxonMobil Open,Hard,32,A,24,R32,3,m0ni,Jakub Mensik,,,CZE,,,,ch12,Jan Choinski,,,GBR,,,,6-7(6) 6-2 6-4,138
+ATP_2026_451_2026-02-16_0025,2026,2026-02-16,2026-451,Qatar ExxonMobil Open,Hard,32,A,25,R32,3,f0f1,Arthur Fils,,,FRA,,,,mq75,Kamil Majchrzak,,,POL,,,,6-7(5) 6-3 6-4,130
+ATP_2026_451_2026-02-16_0026,2026,2026-02-16,2026-451,Qatar ExxonMobil Open,Hard,32,A,26,R32,3,p09z,Alexei Popyrin,,,AUS,,,,ac39,Mubarak Alharrasi,,,QAT,,,,6-0 6-2,59
+ATP_2026_451_2026-02-16_0027,2026,2026-02-16,2026-451,Qatar ExxonMobil Open,Hard,32,A,27,R32,3,r0eb,Valentin Royer,,,FRA,,,,h996,Pierre-Hugues Herbert,,,FRA,,,,6-0 6-3,63
+ATP_2026_499_2026-02-16_0019,2026,2026-02-16,2026-499,Delray Beach Open,Hard,28,A,19,R32,3,m0qi,Alex Michelsen,,,USA,,,,va25,Valentin Vacherot,,,MON,,,,7-6(4) 6-4,88
+ATP_2026_499_2026-02-16_0020,2026,2026-02-16,2026-499,Delray Beach Open,Hard,28,A,20,R32,3,td51,Frances Tiafoe,,,USA,,,,h0bh,Rinky Hijikata,,,AUS,,,,6-4 6-4,73
+ATP_2026_499_2026-02-16_0021,2026,2026-02-16,2026-499,Delray Beach Open,Hard,28,A,21,R32,3,a0gc,Terence Atmane,,,FRA,,,,k0a3,Patrick Kypson,,,USA,,,,6-3 2-6 6-4,104
+ATP_2026_499_2026-02-16_0022,2026,2026-02-16,2026-499,Delray Beach Open,Hard,28,A,22,R32,3,gc88,Marcos Giron,,,USA,,,,sy67,Sho Shimabukuro,,,JPN,,,,6-3 7-5,86
+ATP_2026_499_2026-02-16_0023,2026,2026-02-16,2026-499,Delray Beach Open,Hard,28,A,23,R32,3,w0bh,Coleman Wong,,,HKG,,,,bt72,Nuno Borges,,,POR,,,,7-6(5) 4-6 6-3,128
+ATP_2026_6932_2026-02-16_0022,2026,2026-02-16,2026-6932,Rio Open presented by Claro,Clay,32,A,22,R32,3,l987,Dusan Lajovic,,,SRB,,,,ae14,Daniel Altmaier,,,GER,,,,6-4 7-6(7),122
+ATP_2026_6932_2026-02-16_0023,2026,2026-02-16,2026-6932,Rio Open presented by Claro,Clay,32,A,23,R32,3,b0id,Ignacio Buse,,,PER,,,,rd48,Igor Marcondes,,,BRA,,,,,162
+ATP_2026_6932_2026-02-16_0024,2026,2026-02-16,2026-6932,Rio Open presented by Claro,Clay,32,A,24,R32,3,h997,Yannick Hanfmann,,,GER,,,,r0a7,Joao Lucas Reis Da Silva,,,BRA,,,,7-6(3) 6-4,117
+ATP_2026_6932_2026-02-16_0025,2026,2026-02-16,2026-6932,Rio Open presented by Claro,Clay,32,A,25,R32,3,ki82,Vit Kopriva,,,CZE,,,,h0du,Gustavo Heide,,,BRA,,,,6-2 7-6(5),109
+ATP_2026_6932_2026-02-16_0026,2026,2026-02-16,2026-6932,Rio Open presented by Claro,Clay,32,A,26,R32,3,te30,Alejandro Tabilo,,,CHI,,,,n0am,Emilio Nava,,,USA,,,,6-3 6-3,63
+ATP_2026_6932_2026-02-16_0027,2026,2026-02-16,2026-6932,Rio Open presented by Claro,Clay,32,A,27,R32,3,t0a1,Thiago Agustin Tirante,,,ARG,,,,gd64,Cristian Garin,,,CHI,,,,7-5 6-3,114
+ATP_2026_451_2026-02-17_0012,2026,2026-02-17,2026-451,Qatar ExxonMobil Open,Hard,32,A,12,R32,3,a0e2,Carlos Alcaraz,,,ESP,,,,rc91,Arthur Rinderknech,,,FRA,,,,6-4 7-6(5),107
+ATP_2026_451_2026-02-17_0013,2026,2026-02-17,2026-451,Qatar ExxonMobil Open,Hard,32,A,13,R32,3,re44,Andrey Rublev,,,RUS,,,,d0c1,Jesper de Jong,,,NED,,,,6-4 6-3,79
+ATP_2026_451_2026-02-17_0014,2026,2026-02-17,2026-451,Qatar ExxonMobil Open,Hard,32,A,14,R32,3,ke29,Karen Khachanov,,,RUS,,,,m0hu,Shintaro Mochizuki,,,JPN,,,,6-1 3-6 6-4,115
+ATP_2026_451_2026-02-17_0015,2026,2026-02-17,2026-451,Qatar ExxonMobil Open,Hard,32,A,15,R32,3,l0bv,Jiri Lehecka,,,CZE,,,,b0cd,Jenson Brooksby,,,USA,,,,6-3 6-3,83
+ATP_2026_451_2026-02-17_0016,2026,2026-02-17,2026-451,Qatar ExxonMobil Open,Hard,32,A,16,R32,3,bu13,Zizou Bergs,,,BEL,,,,m0gz,Giovanni Mpetshi Perricard,,,FRA,,,,6-3 6-7(5) 6-4,135
+ATP_2026_451_2026-02-17_0017,2026,2026-02-17,2026-451,Qatar ExxonMobil Open,Hard,32,A,17,R32,3,f724,Marton Fucsovics,,,HUN,,,,hf80,Hady Habib,,,LBN,,,,6-3 6-3,71
+ATP_2026_451_2026-02-17_0018,2026,2026-02-17,2026-451,Qatar ExxonMobil Open,Hard,32,A,18,R32,3,hb64,Quentin Halys,,,FRA,,,,cd85,Pablo Carreno Busta,,,ESP,,,,4-6 7-5 6-3,144
+ATP_2026_451_2026-02-17_0019,2026,2026-02-17,2026-451,Qatar ExxonMobil Open,Hard,32,A,19,R32,3,m0ci,Fabian Marozsan,,,HUN,,,,hh26,Ugo Humbert,,,FRA,,,,6-3 6-1,58
+ATP_2026_451_2026-02-17_0020,2026,2026-02-17,2026-451,Qatar ExxonMobil Open,Hard,32,A,20,R32,3,te51,Stefanos Tsitsipas,,,GRE,,,,ea13,Moez Echargui,,,TUN,,,,6-4 6-4,85
+ATP_2026_451_2026-02-17_0021,2026,2026-02-17,2026-451,Qatar ExxonMobil Open,Hard,32,A,21,R32,3,z371,Zhizhen Zhang,,,CHN,,,,cf59,Roberto Carballes Baena,,,ESP,,,,6-4 6-4,75
+ATP_2026_499_2026-02-17_0012,2026,2026-02-17,2026-499,Delray Beach Open,Hard,28,A,12,R32,3,pl56,Tommy Paul,,,USA,,,,mw02,Corentin Moutet,,,FRA,,,,4-6 6-3 6-4,150
+ATP_2026_499_2026-02-17_0013,2026,2026-02-17,2026-499,Delray Beach Open,Hard,28,A,13,R32,3,n0ae,Brandon Nakashima,,,USA,,,,c977,Marin Cilic,,,CRO,,,,7-6(4) 7-6(5),133
+ATP_2026_499_2026-02-17_0014,2026,2026-02-17,2026-499,Delray Beach Open,Hard,28,A,14,R32,3,j0dz,Rafael Jodar,,,ESP,,,,q02l,Ethan Quinn,,,USA,,,,6-2 6-3,79
+ATP_2026_499_2026-02-17_0015,2026,2026-02-17,2026-499,Delray Beach Open,Hard,28,A,15,R32,3,ki95,Miomir Kecmanovic,,,SRB,,,,b0gg,Mattia Bellucci,,,ITA,,,,6-1 6-4,63
+ATP_2026_499_2026-02-17_0016,2026,2026-02-17,2026-499,Delray Beach Open,Hard,28,A,16,R32,3,k0ah,Sebastian Korda,,,USA,,,,mk66,Mackenzie McDonald,,,USA,,,,6-4 7-5,89
+ATP_2026_499_2026-02-17_0017,2026,2026-02-17,2026-499,Delray Beach Open,Hard,28,A,17,R32,3,s0k7,Zachary Svajda,,,USA,,,,k0az,Aleksandar Kovacevic,,,USA,,,,7-6(4) 6-3,88
+ATP_2026_499_2026-02-17_0018,2026,2026-02-17,2026-499,Delray Beach Open,Hard,28,A,18,R32,3,w09e,Adam Walton,,,AUS,,,,d0f6,Gabriel Diallo,,,CAN,,,,7-6(4) 6-3,91
+ATP_2026_6932_2026-02-17_0012,2026,2026-02-17,2026-6932,Rio Open presented by Claro,Clay,32,A,12,R32,3,c0au,Francisco Cerundolo,,,ARG,,,,n0bs,Mariano Navone,,,ARG,,,,6-3 6-4,92
+ATP_2026_6932_2026-02-17_0013,2026,2026-02-17,2026-6932,Rio Open presented by Claro,Clay,32,A,13,R32,3,c0c8,Juan Manuel Cerundolo,,,ARG,,,,d0fj,Luciano Darderi,,,ITA,,,,6-1 3-6 6-4,137
+ATP_2026_6932_2026-02-17_0014,2026,2026-02-17,2026-6932,Rio Open presented by Claro,Clay,32,A,14,R32,3,f0fv,Joao Fonseca,,,BRA,,,,mj08,Thiago Monteiro,,,BRA,,,,7-6(1) 6-1,94
+ATP_2026_6932_2026-02-17_0015,2026,2026-02-17,2026-6932,Rio Open presented by Claro,Clay,32,A,15,R32,3,f0f2,Jaime Faria,,,POR,,,,b0bi,Sebastian Baez,,,ARG,,,,7-5 6-1,96
+ATP_2026_6932_2026-02-17_0016,2026,2026-02-17,2026-6932,Rio Open presented by Claro,Clay,32,A,16,R32,3,b0fv,Roman Andres Burruchaga,,,ARG,,,,u182,Camilo Ugo Carabelli,,,ARG,,,,6-3 6-4,96
+ATP_2026_6932_2026-02-17_0017,2026,2026-02-17,2026-6932,Rio Open presented by Claro,Clay,32,A,17,R32,3,ea24,Tomas Martin Etcheverry,,,ARG,,,,c0df,Francisco Comesana,,,ARG,,,,3-6 6-3 6-4,157
+ATP_2026_6932_2026-02-17_0018,2026,2026-02-17,2026-6932,Rio Open presented by Claro,Clay,32,A,18,R32,3,bk40,Matteo Berrettini,,,ITA,,,,bs86,Tomas Barrios Vera,,,CHI,,,,7-6(1) 7-5,146
+ATP_2026_6932_2026-02-17_0019,2026,2026-02-17,2026-6932,Rio Open presented by Claro,Clay,32,A,19,R32,3,d923,Damir Dzumhur,,,BIH,,,,mo44,Pedro Martinez,,,ESP,,,,0-6 7-6(5) 6-4,159
+ATP_2026_6932_2026-02-17_0020,2026,2026-02-17,2026-6932,Rio Open presented by Claro,Clay,32,A,20,R32,3,g0fw,Vilius Gaubas,,,LTU,,,,m0wy,Guto Miguel,,,BRA,,,,6-3 2-6 6-2,132
+ATP_2026_6932_2026-02-17_0021,2026,2026-02-17,2026-6932,Rio Open presented by Claro,Clay,32,A,21,R32,3,p0ct,Francesco Passaro,,,ITA,,,,p0hw,Dino Prizmic,,,CRO,,,,6-3 6-4,106
+ATP_2026_451_2026-02-18_0010,2026,2026-02-18,2026-451,Qatar ExxonMobil Open,Hard,32,A,10,R16,3,l0bv,Jiri Lehecka,,,CZE,,,,bu13,Zizou Bergs,,,BEL,,,,6-2 6-1,70
+ATP_2026_451_2026-02-18_0011,2026,2026-02-18,2026-451,Qatar ExxonMobil Open,Hard,32,A,11,R16,3,f0f1,Arthur Fils,,,FRA,,,,hb64,Quentin Halys,,,FRA,,,,6-1 7-6(7),89
+ATP_2026_451_2026-02-18_0004,2026,2026-02-18,2026-451,Qatar ExxonMobil Open,Hard,32,A,4,R16,3,a0e2,Carlos Alcaraz,,,ESP,,,,r0eb,Valentin Royer,,,FRA,,,,6-2 7-5,96
+ATP_2026_451_2026-02-18_0005,2026,2026-02-18,2026-451,Qatar ExxonMobil Open,Hard,32,A,5,R16,3,s0ag,Jannik Sinner,,,ITA,,,,p09z,Alexei Popyrin,,,AUS,,,,6-3 7-5,85
+ATP_2026_451_2026-02-18_0006,2026,2026-02-18,2026-451,Qatar ExxonMobil Open,Hard,32,A,6,R16,3,te51,Stefanos Tsitsipas,,,GRE,,,,mm58,Daniil Medvedev,,,RUS,,,,6-3 6-4,77
+ATP_2026_451_2026-02-18_0007,2026,2026-02-18,2026-451,Qatar ExxonMobil Open,Hard,32,A,7,R16,3,re44,Andrey Rublev,,,RUS,,,,m0ci,Fabian Marozsan,,,HUN,,,,6-2 6-4,68
+ATP_2026_451_2026-02-18_0008,2026,2026-02-18,2026-451,Qatar ExxonMobil Open,Hard,32,A,8,R16,3,m0ni,Jakub Mensik,,,CZE,,,,z371,Zhizhen Zhang,,,CHN,,,,6-3 6-2,67
+ATP_2026_451_2026-02-18_0009,2026,2026-02-18,2026-451,Qatar ExxonMobil Open,Hard,32,A,9,R16,3,ke29,Karen Khachanov,,,RUS,,,,f724,Marton Fucsovics,,,HUN,,,,6-2 4-6 6-4,121
+ATP_2026_499_2026-02-18_0010,2026,2026-02-18,2026-499,Delray Beach Open,Hard,28,A,10,R16,3,w0bh,Coleman Wong,,,HKG,,,,n0ae,Brandon Nakashima,,,USA,,,,6-4 7-6(4),89
+ATP_2026_499_2026-02-18_0011,2026,2026-02-18,2026-499,Delray Beach Open,Hard,28,A,11,R16,3,k0ah,Sebastian Korda,,,USA,,,,m0qi,Alex Michelsen,,,USA,,,,6-3 7-6(6),106
+ATP_2026_499_2026-02-18_0008,2026,2026-02-18,2026-499,Delray Beach Open,Hard,28,A,8,R16,3,rh16,Casper Ruud,,,NOR,,,,gc88,Marcos Giron,,,USA,,,,4-6 7-6(6) 6-4,143
+ATP_2026_499_2026-02-18_0009,2026,2026-02-18,2026-499,Delray Beach Open,Hard,28,A,9,R16,3,c0e9,Flavio Cobolli,,,ITA,,,,a0gc,Terence Atmane,,,FRA,,,,7-5 6-4,101
+ATP_2026_6932_2026-02-18_0010,2026,2026-02-18,2026-6932,Rio Open presented by Claro,Clay,32,A,10,R16,3,ki82,Vit Kopriva,,,CZE,,,,b0fv,Roman Andres Burruchaga,,,ARG,,,,6-3 6-1,89
+ATP_2026_6932_2026-02-18_0011,2026,2026-02-18,2026-6932,Rio Open presented by Claro,Clay,32,A,11,R16,3,te30,Alejandro Tabilo,,,CHI,,,,p0ct,Francesco Passaro,,,ITA,,,,4-6 7-6(0) 6-2,142
+ATP_2026_6932_2026-02-18_0008,2026,2026-02-18,2026-6932,Rio Open presented by Claro,Clay,32,A,8,R16,3,t0a1,Thiago Agustin Tirante,,,ARG,,,,c0au,Francisco Cerundolo,,,ARG,,,,6-2 3-1 RET,74
+ATP_2026_6932_2026-02-18_0009,2026,2026-02-18,2026-6932,Rio Open presented by Claro,Clay,32,A,9,R16,3,c0c8,Juan Manuel Cerundolo,,,ARG,,,,h997,Yannick Hanfmann,,,GER,,,,6-4 6-7(1) 6-4,169
+ATP_2026_499_2026-02-19_0004,2026,2026-02-19,2026-499,Delray Beach Open,Hard,28,A,4,R16,3,fb98,Taylor Fritz,,,USA,,,,j0dz,Rafael Jodar,,,ESP,,,,7-6(4) 6-4,106
+ATP_2026_499_2026-02-19_0005,2026,2026-02-19,2026-499,Delray Beach Open,Hard,28,A,5,R16,3,t0ha,Learner Tien,,,USA,,,,ki95,Miomir Kecmanovic,,,SRB,,,,6-4 6-7(4) 7-6(5),136
+ATP_2026_499_2026-02-19_0006,2026,2026-02-19,2026-499,Delray Beach Open,Hard,28,A,6,R16,3,pl56,Tommy Paul,,,USA,,,,w09e,Adam Walton,,,AUS,,,,7-6(11) 6-3,98
+ATP_2026_499_2026-02-19_0007,2026,2026-02-19,2026-499,Delray Beach Open,Hard,28,A,7,R16,3,td51,Frances Tiafoe,,,USA,,,,s0k7,Zachary Svajda,,,USA,,,,6-4 3-6 7-5,141
+ATP_2026_6932_2026-02-19_0004,2026,2026-02-19,2026-6932,Rio Open presented by Claro,Clay,32,A,4,R16,3,b0id,Ignacio Buse,,,PER,,,,f0fv,Joao Fonseca,,,BRA,,,,5-7 6-3 6-4,146
+ATP_2026_6932_2026-02-19_0005,2026,2026-02-19,2026-6932,Rio Open presented by Claro,Clay,32,A,5,R16,3,ea24,Tomas Martin Etcheverry,,,ARG,,,,g0fw,Vilius Gaubas,,,LTU,,,,7-6(1) 6-4,127
+ATP_2026_6932_2026-02-19_0006,2026,2026-02-19,2026-6932,Rio Open presented by Claro,Clay,32,A,6,R16,3,bk40,Matteo Berrettini,,,ITA,,,,l987,Dusan Lajovic,,,SRB,,,,3-6 6-4 6-2,130
+ATP_2026_6932_2026-02-19_0007,2026,2026-02-19,2026-6932,Rio Open presented by Claro,Clay,32,A,7,R16,3,f0f2,Jaime Faria,,,POR,,,,d923,Damir Dzumhur,,,BIH,,,,7-6(1) 6-4,123
+ATP_2026_451_2026-02-20_0002,2026,2026-02-20,2026-451,Qatar ExxonMobil Open,Hard,32,A,2,SF,3,a0e2,Carlos Alcaraz,,,ESP,,,,re44,Andrey Rublev,,,RUS,,,,7-6(3) 6-4,123
+ATP_2026_451_2026-02-20_0003,2026,2026-02-20,2026-451,Qatar ExxonMobil Open,Hard,32,A,3,SF,3,f0f1,Arthur Fils,,,FRA,,,,m0ni,Jakub Mensik,,,CZE,,,,6-4 7-6(4),96
+ATP_2026_451_2026-02-21_0001,2026,2026-02-21,2026-451,Qatar ExxonMobil Open,Hard,32,A,1,F,3,a0e2,Carlos Alcaraz,,,ESP,,,,f0f1,Arthur Fils,,,FRA,,,,6-2 6-1,51
+ATP_2026_499_2026-02-21_0002,2026,2026-02-21,2026-499,Delray Beach Open,Hard,28,A,2,SF,3,k0ah,Sebastian Korda,,,USA,,,,c0e9,Flavio Cobolli,,,ITA,,,,7-6(1) 6-1,76
+ATP_2026_499_2026-02-21_0003,2026,2026-02-21,2026-499,Delray Beach Open,Hard,28,A,3,SF,3,pl56,Tommy Paul,,,USA,,,,t0ha,Learner Tien,,,USA,,,,4-6 6-4 6-3,135
+ATP_2026_6932_2026-02-21_0002,2026,2026-02-21,2026-6932,Rio Open presented by Claro,Clay,32,A,2,SF,3,ea24,Tomas Martin Etcheverry,,,ARG,,,,ki82,Vit Kopriva,,,CZE,,,,4-6 7-6(2) 7-6(4),238
+ATP_2026_6932_2026-02-21_0003,2026,2026-02-21,2026-6932,Rio Open presented by Claro,Clay,32,A,3,SF,3,te30,Alejandro Tabilo,,,CHI,,,,b0id,Ignacio Buse,,,PER,,,,6-3 6-3,73
+ATP_2026_499_2026-02-22_0001,2026,2026-02-22,2026-499,Delray Beach Open,Hard,28,A,1,F,3,k0ah,Sebastian Korda,,,USA,,,,pl56,Tommy Paul,,,USA,,,,6-4 6-3,83
+ATP_2026_6932_2026-02-22_0001,2026,2026-02-22,2026-6932,Rio Open presented by Claro,Clay,32,A,1,F,3,ea24,Tomas Martin Etcheverry,,,ARG,,,,te30,Alejandro Tabilo,,,CHI,,,,3-6 7-6(3) 6-4,184
+ATP_2026_495_2026-02-23_0024,2026,2026-02-23,2026-495,Dubai Duty Free Tennis Championships,Hard,32,A,24,R32,3,ag37,Felix Auger-Aliassime,,,CAN,,,,z371,Zhizhen Zhang,,,CHN,,,,6-3 7-6(4),111
+ATP_2026_495_2026-02-23_0025,2026,2026-02-23,2026-495,Dubai Duty Free Tennis Championships,Hard,32,A,25,R32,3,d0co,Jack Draper,,,GBR,,,,hb64,Quentin Halys,,,FRA,,,,7-6(8) 6-3,98
+ATP_2026_495_2026-02-23_0026,2026,2026-02-23,2026-495,Dubai Duty Free Tennis Championships,Hard,32,A,26,R32,3,m0gz,Giovanni Mpetshi Perricard,,,FRA,,,,ea13,Moez Echargui,,,TUN,,,,7-6(3) 6-7(3) 7-6(4),156
+ATP_2026_495_2026-02-23_0027,2026,2026-02-23,2026-495,Dubai Duty Free Tennis Championships,Hard,32,A,27,R32,3,w367,Stan Wawrinka,,,SUI,,,,hg94,Benjamin Hassan,,,LBN,,,,7-5 6-3,72
+ATP_2026_807_2026-02-23_0021,2026,2026-02-23,2026-807,Abierto Mexicano Telcel presentado por HSBC,Hard,32,A,21,R32,3,k0a3,Patrick Kypson,,,USA,,,,dh58,Alex de Minaur,,,AUS,,,,6-1 6-7(4) 7-6(4),159
+ATP_2026_807_2026-02-23_0022,2026,2026-02-23,2026-807,Abierto Mexicano Telcel presentado por HSBC,Hard,32,A,22,R32,3,dh50,Alejandro Davidovich Fokina,,,ESP,,,,ae14,Daniel Altmaier,,,GER,,,,7-5 6-3,95
+ATP_2026_807_2026-02-23_0023,2026,2026-02-23,2026-807,Abierto Mexicano Telcel presentado por HSBC,Hard,32,A,23,R32,3,va25,Valentin Vacherot,,,MON,,,,w0bh,Coleman Wong,,,HKG,,,,4-6 6-3 6-2,117
+ATP_2026_807_2026-02-23_0024,2026,2026-02-23,2026-807,Abierto Mexicano Telcel presentado por HSBC,Hard,32,A,24,R32,3,j0dz,Rafael Jodar,,,ESP,,,,n771,Cameron Norrie,,,GBR,,,,6-3 6-2,55
+ATP_2026_807_2026-02-23_0025,2026,2026-02-23,2026-807,Abierto Mexicano Telcel presentado por HSBC,Hard,32,A,25,R32,3,ki95,Miomir Kecmanovic,,,SRB,,,,s0n0,Tristan Schoolkate,,,AUS,,,,6-2 6-2,64
+ATP_2026_807_2026-02-23_0026,2026,2026-02-23,2026-807,Abierto Mexicano Telcel presentado por HSBC,Hard,32,A,26,R32,3,k0az,Aleksandar Kovacevic,,,USA,,,,w09e,Adam Walton,,,AUS,,,,7-6(1) 7-6(3),119
+ATP_2026_807_2026-02-23_0027,2026,2026-02-23,2026-807,Abierto Mexicano Telcel presentado por HSBC,Hard,32,A,27,R32,3,n0ae,Brandon Nakashima,,,USA,,,,y218,Elias Ymer,,,SWE,,,,6-3 6-4,79
+ATP_2026_8996_2026-02-23_0020,2026,2026-02-23,2026-8996,BCI Seguros Chile Open,Clay,28,A,20,R32,3,c0df,Francisco Comesana,,,ARG,,,,mo44,Pedro Martinez,,,ESP,,,,6-4 2-6 7-6(4),171
+ATP_2026_8996_2026-02-23_0021,2026,2026-02-23,2026-8996,BCI Seguros Chile Open,Clay,28,A,21,R32,3,h997,Yannick Hanfmann,,,GER,,,,l987,Dusan Lajovic,,,SRB,,,,6-0 6-3,74
+ATP_2026_8996_2026-02-23_0022,2026,2026-02-23,2026-8996,BCI Seguros Chile Open,Clay,28,A,22,R32,3,ph64,Andrea Pellegrino,,,ITA,,,,b0gy,Alex Barrena,,,ARG,,,,6-2 2-6 6-1,113
+ATP_2026_8996_2026-02-23_0023,2026,2026-02-23,2026-8996,BCI Seguros Chile Open,Clay,28,A,23,R32,3,p0hw,Dino Prizmic,,,CRO,,,,j551,Nicolas Jarry,,,CHI,,,,6-3 5-7 6-2,158
+ATP_2026_495_2026-02-24_0012,2026,2026-02-24,2026-495,Dubai Duty Free Tennis Championships,Hard,32,A,12,R32,3,bk92,Alexander Bublik,,,KAZ,,,,sl28,Jan-Lennard Struff,,,GER,,,,6-3 6-4,65
+ATP_2026_495_2026-02-24_0013,2026,2026-02-24,2026-495,Dubai Duty Free Tennis Championships,Hard,32,A,13,R32,3,mm58,Daniil Medvedev,,,RUS,,,,s0re,Juncheng Shang,,,CHN,,,,6-1 6-3,66
+ATP_2026_495_2026-02-24_0014,2026,2026-02-24,2026-495,Dubai Duty Free Tennis Championships,Hard,32,A,14,R32,3,re44,Andrey Rublev,,,RUS,,,,r0eb,Valentin Royer,,,FRA,,,,6-3 6-4,89
+ATP_2026_495_2026-02-24_0015,2026,2026-02-24,2026-495,Dubai Duty Free Tennis Championships,Hard,32,A,15,R32,3,m0ni,Jakub Mensik,,,CZE,,,,hb71,Hubert Hurkacz,,,POL,,,,6-4 7-6(7),88
+ATP_2026_495_2026-02-24_0016,2026,2026-02-24,2026-495,Dubai Duty Free Tennis Championships,Hard,32,A,16,R32,3,ke29,Karen Khachanov,,,RUS,,,,s0h2,Alexander Shevchenko,,,KAZ,,,,6-7(5) 6-2 6-3,133
+ATP_2026_495_2026-02-24_0017,2026,2026-02-24,2026-495,Dubai Duty Free Tennis Championships,Hard,32,A,17,R32,3,l0bv,Jiri Lehecka,,,CZE,,,,n0bg,Luca Nardi,,,ITA,,,,4-6 6-4 6-2,122
+ATP_2026_495_2026-02-24_0018,2026,2026-02-24,2026-495,Dubai Duty Free Tennis Championships,Hard,32,A,18,R32,3,b0cd,Jenson Brooksby,,,USA,,,,bu13,Zizou Bergs,,,BEL,,,,6-3 6-4,94
+ATP_2026_495_2026-02-24_0019,2026,2026-02-24,2026-495,Dubai Duty Free Tennis Championships,Hard,32,A,19,R32,3,cd85,Pablo Carreno Busta,,,ESP,,,,su55,Denis Shapovalov,,,CAN,,,,6-2 6-4,77
+ATP_2026_495_2026-02-24_0020,2026,2026-02-24,2026-495,Dubai Duty Free Tennis Championships,Hard,32,A,20,R32,3,gj37,Tallon Griekspoor,,,NED,,,,v0am,Otto Virtanen,,,FIN,,,,6-3 6-4,74
+ATP_2026_495_2026-02-24_0021,2026,2026-02-24,2026-495,Dubai Duty Free Tennis Championships,Hard,32,A,21,R32,3,hh26,Ugo Humbert,,,FRA,,,,te51,Stefanos Tsitsipas,,,GRE,,,,6-4 7-5,86
+ATP_2026_495_2026-02-24_0022,2026,2026-02-24,2026-495,Dubai Duty Free Tennis Championships,Hard,32,A,22,R32,3,p09z,Alexei Popyrin,,,AUS,,,,mq75,Kamil Majchrzak,,,POL,,,,3-6 6-3 7-5,112
+ATP_2026_495_2026-02-24_0023,2026,2026-02-24,2026-495,Dubai Duty Free Tennis Championships,Hard,32,A,23,R32,3,rc91,Arthur Rinderknech,,,FRA,,,,m0ci,Fabian Marozsan,,,HUN,,,,3-6 6-3 6-4,113
+ATP_2026_807_2026-02-24_0012,2026,2026-02-24,2026-807,Abierto Mexicano Telcel presentado por HSBC,Hard,32,A,12,R32,3,z355,Alexander Zverev,,,GER,,,,mw02,Corentin Moutet,,,FRA,,,,6-2 6-4,91
+ATP_2026_807_2026-02-24_0013,2026,2026-02-24,2026-807,Abierto Mexicano Telcel presentado por HSBC,Hard,32,A,13,R32,3,wb32,Yibing Wu,,,CHN,,,,rh16,Casper Ruud,,,NOR,,,,7-6(2) 7-6(1),125
+ATP_2026_807_2026-02-24_0014,2026,2026-02-24,2026-807,Abierto Mexicano Telcel presentado por HSBC,Hard,32,A,14,R32,3,c0e9,Flavio Cobolli,,,ITA,,,,p0j1,Rodrigo Pacheco Mendez,,,MEX,,,,7-6(3) 7-6(3),118
+ATP_2026_807_2026-02-24_0015,2026,2026-02-24,2026-807,Abierto Mexicano Telcel presentado por HSBC,Hard,32,A,15,R32,3,td51,Frances Tiafoe,,,USA,,,,bt72,Nuno Borges,,,POR,,,,6-4 6-4,91
+ATP_2026_807_2026-02-24_0016,2026,2026-02-24,2026-807,Abierto Mexicano Telcel presentado por HSBC,Hard,32,A,16,R32,3,a0gc,Terence Atmane,,,FRA,,,,d875,Grigor Dimitrov,,,BUL,,,,6-3 6-3,82
+ATP_2026_807_2026-02-24_0017,2026,2026-02-24,2026-807,Abierto Mexicano Telcel presentado por HSBC,Hard,32,A,17,R32,3,b0gg,Mattia Bellucci,,,ITA,,,,h0bh,Rinky Hijikata,,,AUS,,,,7-6(5) 6-3,125
+ATP_2026_807_2026-02-24_0018,2026,2026-02-24,2026-807,Abierto Mexicano Telcel presentado por HSBC,Hard,32,A,18,R32,3,mc65,Gael Monfils,,,FRA,,,,d923,Damir Dzumhur,,,BIH,,,,6-4 7-6(5),113
+ATP_2026_807_2026-02-24_0019,2026,2026-02-24,2026-807,Abierto Mexicano Telcel presentado por HSBC,Hard,32,A,19,R32,3,sy67,Sho Shimabukuro,,,JPN,,,,me82,Adrian Mannarino,,,FRA,,,,6-3 6-4,79
+ATP_2026_807_2026-02-24_0020,2026,2026-02-24,2026-807,Abierto Mexicano Telcel presentado por HSBC,Hard,32,A,20,R32,3,s0gd,Dalibor Svrcina,,,CZE,,,,d994,James Duckworth,,,AUS,,,,6-4 6-1,93
+ATP_2026_8996_2026-02-24_0012,2026,2026-02-24,2026-8996,BCI Seguros Chile Open,Clay,28,A,12,R32,3,n0am,Emilio Nava,,,USA,,,,bk40,Matteo Berrettini,,,ITA,,,,6-3 6-4,87
+ATP_2026_8996_2026-02-24_0013,2026,2026-02-24,2026-8996,BCI Seguros Chile Open,Clay,28,A,13,R32,3,te30,Alejandro Tabilo,,,CHI,,,,bs86,Tomas Barrios Vera,,,CHI,,,,7-5 6-3,100
+ATP_2026_8996_2026-02-24_0014,2026,2026-02-24,2026-8996,BCI Seguros Chile Open,Clay,28,A,14,R32,3,gd64,Cristian Garin,,,CHI,,,,c0c8,Juan Manuel Cerundolo,,,ARG,,,,3-6 6-3 6-3,141
+ATP_2026_8996_2026-02-24_0015,2026,2026-02-24,2026-8996,BCI Seguros Chile Open,Clay,28,A,15,R32,3,g0fw,Vilius Gaubas,,,LTU,,,,s0ek,Matias Soto,,,CHI,,,,6-2 6-3,96
+ATP_2026_8996_2026-02-24_0016,2026,2026-02-24,2026-8996,BCI Seguros Chile Open,Clay,28,A,16,R32,3,m0k4,Elmer Moller,,,DEN,,,,b0fv,Roman Andres Burruchaga,,,ARG,,,,7-6(4) 0-6 6-4,145
+ATP_2026_8996_2026-02-24_0017,2026,2026-02-24,2026-8996,BCI Seguros Chile Open,Clay,28,A,17,R32,3,n0bs,Mariano Navone,,,ARG,,,,ki82,Vit Kopriva,,,CZE,,,,6-3 6-0 3-1 RET,91
+ATP_2026_8996_2026-02-24_0018,2026,2026-02-24,2026-8996,BCI Seguros Chile Open,Clay,28,A,18,R32,3,t0a1,Thiago Agustin Tirante,,,ARG,,,,b0id,Ignacio Buse,,,PER,,,,2-6 7-6(0) 7-6(2),174
+ATP_2026_8996_2026-02-24_0019,2026,2026-02-24,2026-8996,BCI Seguros Chile Open,Clay,28,A,19,R32,3,v0dp,Adolfo Daniel Vallejo,,,PAR,,,,p0ct,Francesco Passaro,,,ITA,,,,6-3 3-3 RET,58
+ATP_2026_495_2026-02-25_0010,2026,2026-02-25,2026-495,Dubai Duty Free Tennis Championships,Hard,32,A,10,R16,3,b0cd,Jenson Brooksby,,,USA,,,,ke29,Karen Khachanov,,,RUS,,,,7-6(6) 6-4,103
+ATP_2026_495_2026-02-25_0011,2026,2026-02-25,2026-495,Dubai Duty Free Tennis Championships,Hard,32,A,11,R16,3,l0bv,Jiri Lehecka,,,CZE,,,,cd85,Pablo Carreno Busta,,,ESP,,,,7-6(6) 6-4,112
+ATP_2026_495_2026-02-25_0004,2026,2026-02-25,2026-495,Dubai Duty Free Tennis Championships,Hard,32,A,4,R16,3,ag37,Felix Auger-Aliassime,,,CAN,,,,m0gz,Giovanni Mpetshi Perricard,,,FRA,,,,6-4 6-4,82
+ATP_2026_495_2026-02-25_0005,2026,2026-02-25,2026-495,Dubai Duty Free Tennis Championships,Hard,32,A,5,R16,3,gj37,Tallon Griekspoor,,,NED,,,,bk92,Alexander Bublik,,,KAZ,,,,6-3 7-6(4),82
+ATP_2026_495_2026-02-25_0006,2026,2026-02-25,2026-495,Dubai Duty Free Tennis Championships,Hard,32,A,6,R16,3,mm58,Daniil Medvedev,,,RUS,,,,w367,Stan Wawrinka,,,SUI,,,,6-2 6-3,73
+ATP_2026_495_2026-02-25_0007,2026,2026-02-25,2026-495,Dubai Duty Free Tennis Championships,Hard,32,A,7,R16,3,rc91,Arthur Rinderknech,,,FRA,,,,d0co,Jack Draper,,,GBR,,,,7-5 6-7(4) 6-4,147
+ATP_2026_495_2026-02-25_0008,2026,2026-02-25,2026-495,Dubai Duty Free Tennis Championships,Hard,32,A,8,R16,3,re44,Andrey Rublev,,,RUS,,,,hh26,Ugo Humbert,,,FRA,,,,6-4 6-7(5) 6-3,143
+ATP_2026_495_2026-02-25_0009,2026,2026-02-25,2026-495,Dubai Duty Free Tennis Championships,Hard,32,A,9,R16,3,m0ni,Jakub Mensik,,,CZE,,,,p09z,Alexei Popyrin,,,AUS,,,,6-3 6-2,64
+ATP_2026_807_2026-02-25_0010,2026,2026-02-25,2026-807,Abierto Mexicano Telcel presentado por HSBC,Hard,32,A,10,R16,3,n0ae,Brandon Nakashima,,,USA,,,,k0a3,Patrick Kypson,,,USA,,,,6-4 6-4,95
+ATP_2026_807_2026-02-25_0011,2026,2026-02-25,2026-807,Abierto Mexicano Telcel presentado por HSBC,Hard,32,A,11,R16,3,wb32,Yibing Wu,,,CHN,,,,sy67,Sho Shimabukuro,,,JPN,,,,6-3 7-6(4),88
+ATP_2026_807_2026-02-25_0004,2026,2026-02-25,2026-807,Abierto Mexicano Telcel presentado por HSBC,Hard,32,A,4,R16,3,ki95,Miomir Kecmanovic,,,SRB,,,,z355,Alexander Zverev,,,GER,,,,6-3 6-7(3) 7-6(4),156
+ATP_2026_807_2026-02-25_0005,2026,2026-02-25,2026-807,Abierto Mexicano Telcel presentado por HSBC,Hard,32,A,5,R16,3,b0gg,Mattia Bellucci,,,ITA,,,,dh50,Alejandro Davidovich Fokina,,,ESP,,,,6-3 6-3,73
+ATP_2026_807_2026-02-25_0006,2026,2026-02-25,2026-807,Abierto Mexicano Telcel presentado por HSBC,Hard,32,A,6,R16,3,c0e9,Flavio Cobolli,,,ITA,,,,s0gd,Dalibor Svrcina,,,CZE,,,,6-4 6-4,110
+ATP_2026_807_2026-02-25_0007,2026,2026-02-25,2026-807,Abierto Mexicano Telcel presentado por HSBC,Hard,32,A,7,R16,3,va25,Valentin Vacherot,,,MON,,,,mc65,Gael Monfils,,,FRA,,,,6-3 6-3,69
+ATP_2026_807_2026-02-25_0008,2026,2026-02-25,2026-807,Abierto Mexicano Telcel presentado por HSBC,Hard,32,A,8,R16,3,td51,Frances Tiafoe,,,USA,,,,k0az,Aleksandar Kovacevic,,,USA,,,,6-4 3-6 7-6(7),139
+ATP_2026_807_2026-02-25_0009,2026,2026-02-25,2026-807,Abierto Mexicano Telcel presentado por HSBC,Hard,32,A,9,R16,3,a0gc,Terence Atmane,,,FRA,,,,j0dz,Rafael Jodar,,,ESP,,,,6-2 4-6 6-1,102
+ATP_2026_8996_2026-02-25_0010,2026,2026-02-25,2026-8996,BCI Seguros Chile Open,Clay,28,A,10,R16,3,ph64,Andrea Pellegrino,,,ITA,,,,c0df,Francisco Comesana,,,ARG,,,,7-6(3) 6-7(2) 6-3,171
+ATP_2026_8996_2026-02-25_0011,2026,2026-02-25,2026-8996,BCI Seguros Chile Open,Clay,28,A,11,R16,3,g0fw,Vilius Gaubas,,,LTU,,,,p0hw,Dino Prizmic,,,CRO,,,,5-7 7-5 6-3,182
+ATP_2026_8996_2026-02-25_0008,2026,2026-02-25,2026-8996,BCI Seguros Chile Open,Clay,28,A,8,R16,3,d0fj,Luciano Darderi,,,ITA,,,,n0bs,Mariano Navone,,,ARG,,,,6-3 3-6 6-4,147
+ATP_2026_8996_2026-02-25_0009,2026,2026-02-25,2026-8996,BCI Seguros Chile Open,Clay,28,A,9,R16,3,h997,Yannick Hanfmann,,,GER,,,,u182,Camilo Ugo Carabelli,,,ARG,,,,6-4 6-3,96
+ATP_2026_8996_2026-02-26_0004,2026,2026-02-26,2026-8996,BCI Seguros Chile Open,Clay,28,A,4,R16,3,c0au,Francisco Cerundolo,,,ARG,,,,m0k4,Elmer Moller,,,DEN,,,,6-2 6-2,70
+ATP_2026_8996_2026-02-26_0005,2026,2026-02-26,2026-8996,BCI Seguros Chile Open,Clay,28,A,5,R16,3,b0bi,Sebastian Baez,,,ARG,,,,gd64,Cristian Garin,,,CHI,,,,7-6(2) 1-6 7-5,153
+ATP_2026_8996_2026-02-26_0006,2026,2026-02-26,2026-8996,BCI Seguros Chile Open,Clay,28,A,6,R16,3,te30,Alejandro Tabilo,,,CHI,,,,t0a1,Thiago Agustin Tirante,,,ARG,,,,4-6 6-3 6-3,128
+ATP_2026_8996_2026-02-26_0007,2026,2026-02-26,2026-8996,BCI Seguros Chile Open,Clay,28,A,7,R16,3,n0am,Emilio Nava,,,USA,,,,v0dp,Adolfo Daniel Vallejo,,,PAR,,,,7-5 6-3,89
+ATP_2026_495_2026-02-27_0002,2026,2026-02-27,2026-495,Dubai Duty Free Tennis Championships,Hard,32,A,2,SF,3,mm58,Daniil Medvedev,,,RUS,,,,ag37,Felix Auger-Aliassime,,,CAN,,,,6-4 6-2,83
+ATP_2026_495_2026-02-27_0003,2026,2026-02-27,2026-495,Dubai Duty Free Tennis Championships,Hard,32,A,3,SF,3,gj37,Tallon Griekspoor,,,NED,,,,re44,Andrey Rublev,,,RUS,,,,7-5 7-6(6),106
+ATP_2026_807_2026-02-27_0002,2026,2026-02-27,2026-807,Abierto Mexicano Telcel presentado por HSBC,Hard,32,A,2,SF,3,c0e9,Flavio Cobolli,,,ITA,,,,ki95,Miomir Kecmanovic,,,SRB,,,,7-6(5) 3-6 6-4,147
+ATP_2026_807_2026-02-27_0003,2026,2026-02-27,2026-807,Abierto Mexicano Telcel presentado por HSBC,Hard,32,A,3,SF,3,td51,Frances Tiafoe,,,USA,,,,n0ae,Brandon Nakashima,,,USA,,,,3-6 7-6(6) 6-4,171
+ATP_2026_495_2026-02-28_0001,2026,2026-02-28,2026-495,Dubai Duty Free Tennis Championships,Hard,32,A,1,F,3,mm58,Daniil Medvedev,,,RUS,,,,gj37,Tallon Griekspoor,,,NED,,,,,
+ATP_2026_807_2026-02-28_0001,2026,2026-02-28,2026-807,Abierto Mexicano Telcel presentado por HSBC,Hard,32,A,1,F,3,c0e9,Flavio Cobolli,,,ITA,,,,td51,Frances Tiafoe,,,USA,,,,7-6(4) 6-4,130
+ATP_2026_8996_2026-02-28_0002,2026,2026-02-28,2026-8996,BCI Seguros Chile Open,Clay,28,A,2,SF,3,h997,Yannick Hanfmann,,,GER,,,,c0au,Francisco Cerundolo,,,ARG,,,,6-3 6-4,85
+ATP_2026_8996_2026-02-28_0003,2026,2026-02-28,2026-8996,BCI Seguros Chile Open,Clay,28,A,3,SF,3,d0fj,Luciano Darderi,,,ITA,,,,b0bi,Sebastian Baez,,,ARG,,,,6-4 6-3,89
+ATP_2026_8996_2026-03-01_0001,2026,2026-03-01,2026-8996,BCI Seguros Chile Open,Clay,28,A,1,F,3,d0fj,Luciano Darderi,,,ITA,,,,h997,Yannick Hanfmann,,,GER,,,,7-6(6) 7-5,108
+ATP_2026_404_2026-03-04_0076,2026,2026-03-04,2026-404,BNP Paribas Open,Hard,96,M,76,R128,3,bu13,Zizou Bergs,,,BEL,,,,sl28,Jan-Lennard Struff,,,GER,,,,6-3 6-4,73
+ATP_2026_404_2026-03-04_0077,2026,2026-03-04,2026-404,BNP Paribas Open,Hard,96,M,77,R128,3,bk40,Matteo Berrettini,,,ITA,,,,me82,Adrian Mannarino,,,FRA,,,,4-6 7-5 7-5,169
+ATP_2026_404_2026-03-04_0078,2026,2026-03-04,2026-404,BNP Paribas Open,Hard,96,M,78,R128,3,b0cd,Jenson Brooksby,,,USA,,,,p09z,Alexei Popyrin,,,AUS,,,,6-3 6-4,91
+ATP_2026_404_2026-03-04_0079,2026,2026-03-04,2026-404,BNP Paribas Open,Hard,96,M,79,R128,3,d0f6,Gabriel Diallo,,,CAN,,,,b0gg,Mattia Bellucci,,,ITA,,,,7-6(5) 6-4,133
+ATP_2026_404_2026-03-04_0080,2026,2026-03-04,2026-404,BNP Paribas Open,Hard,96,M,80,R128,3,f0fv,Joao Fonseca,,,BRA,,,,c0jp,Raphael Collignon,,,BEL,,,,7-6(2) 6-4,103
+ATP_2026_404_2026-03-04_0081,2026,2026-03-04,2026-404,BNP Paribas Open,Hard,96,M,81,R128,3,f724,Marton Fucsovics,,,HUN,,,,o483,Christopher O'Connell,,,AUS,,,,7-5 6-3,90
+ATP_2026_404_2026-03-04_0082,2026,2026-03-04,2026-404,BNP Paribas Open,Hard,96,M,82,R128,3,gc88,Marcos Giron,,,USA,,,,n0bs,Mariano Navone,,,ARG,,,,4-6 7-5 6-3,140
+ATP_2026_404_2026-03-04_0083,2026,2026-03-04,2026-404,BNP Paribas Open,Hard,96,M,83,R128,3,ki95,Miomir Kecmanovic,,,SRB,,,,ae14,Daniel Altmaier,,,GER,,,,6-3 1-0 RET,61
+ATP_2026_404_2026-03-04_0084,2026,2026-03-04,2026-404,BNP Paribas Open,Hard,96,M,84,R128,3,mc65,Gael Monfils,,,FRA,,,,gk06,Alexis Galarneau,,,CAN,,,,6-3 6-4,82
+ATP_2026_404_2026-03-04_0085,2026,2026-03-04,2026-404,BNP Paribas Open,Hard,96,M,85,R128,3,o522,Reilly Opelka,,,USA,,,,q02l,Ethan Quinn,,,USA,,,,7-5 7-6(3),101
+ATP_2026_404_2026-03-04_0086,2026,2026-03-04,2026-404,BNP Paribas Open,Hard,96,M,86,R128,3,p0hw,Dino Prizmic,,,CRO,,,,s0n0,Tristan Schoolkate,,,AUS,,,,7-6(5) 3-6 7-5,150
+ATP_2026_404_2026-03-04_0087,2026,2026-03-04,2026-404,BNP Paribas Open,Hard,96,M,87,R128,3,su55,Denis Shapovalov,,,CAN,,,,te51,Stefanos Tsitsipas,,,GRE,,,,6-2 3-6 6-4,107
+ATP_2026_404_2026-03-04_0088,2026,2026-03-04,2026-404,BNP Paribas Open,Hard,96,M,88,R128,3,s0k7,Zachary Svajda,,,USA,,,,c977,Marin Cilic,,,CRO,,,,7-6(5) 6-4,106
+ATP_2026_404_2026-03-04_0089,2026,2026-03-04,2026-404,BNP Paribas Open,Hard,96,M,89,R128,3,s0gd,Dalibor Svrcina,,,CZE,,,,d994,James Duckworth,,,AUS,,,,6-2 6-4,92
+ATP_2026_404_2026-03-04_0090,2026,2026-03-04,2026-404,BNP Paribas Open,Hard,96,M,90,R128,3,u182,Camilo Ugo Carabelli,,,ARG,,,,d0dt,Martin Damm,,,USA,,,,7-6(5) 6-3,111
+ATP_2026_404_2026-03-04_0091,2026,2026-03-04,2026-404,BNP Paribas Open,Hard,96,M,91,R128,3,w09e,Adam Walton,,,AUS,,,,hb64,Quentin Halys,,,FRA,,,,6-3 6-3,77
+ATP_2026_404_2026-03-05_0060,2026,2026-03-05,2026-404,BNP Paribas Open,Hard,96,M,60,R128,3,b0bi,Sebastian Baez,,,ARG,,,,t0ap,Chun-Hsin Tseng,,,TPE,,,,6-3 6-2,76
+ATP_2026_404_2026-03-05_0061,2026,2026-03-05,2026-404,BNP Paribas Open,Hard,96,M,61,R128,3,bd06,Roberto Bautista Agut,,,ESP,,,,m0ci,Fabian Marozsan,,,HUN,,,,6-4 6-7(2) 6-4,141
+ATP_2026_404_2026-03-05_0062,2026,2026-03-05,2026-404,BNP Paribas Open,Hard,96,M,62,R128,3,bm95,Benjamin Bonzi,,,FRA,,,,r0eb,Valentin Royer,,,FRA,,,,6-4 6-3,77
+ATP_2026_404_2026-03-05_0063,2026,2026-03-05,2026-404,BNP Paribas Open,Hard,96,M,63,R128,3,bt72,Nuno Borges,,,POR,,,,n0am,Emilio Nava,,,USA,,,,7-6(9) 7-5,111
+ATP_2026_404_2026-03-05_0064,2026,2026-03-05,2026-404,BNP Paribas Open,Hard,96,M,64,R128,3,c0c8,Juan Manuel Cerundolo,,,ARG,,,,v812,Botic van de Zandschulp,,,NED,,,,7-6(3) 6-7(5) 6-3,162
+ATP_2026_404_2026-03-05_0065,2026,2026-03-05,2026-404,BNP Paribas Open,Hard,96,M,65,R128,3,d875,Grigor Dimitrov,,,BUL,,,,a0gc,Terence Atmane,,,FRA,,,,6-4 5-7 6-4,146
+ATP_2026_404_2026-03-05_0066,2026,2026-03-05,2026-404,BNP Paribas Open,Hard,96,M,66,R128,3,f0by,Jacob Fearnley,,,GBR,,,,d923,Damir Dzumhur,,,BIH,,,,6-3 6-3,83
+ATP_2026_404_2026-03-05_0067,2026,2026-03-05,2026-404,BNP Paribas Open,Hard,96,M,67,R128,3,h0bh,Rinky Hijikata,,,AUS,,,,m0if,Francesco Maestrelli,,,ITA,,,,7-6(5) 6-4,107
+ATP_2026_404_2026-03-05_0068,2026,2026-03-05,2026-404,BNP Paribas Open,Hard,96,M,68,R128,3,ki82,Vit Kopriva,,,CZE,,,,z0bz,Michael Zheng,,,USA,,,,7-6(1) 7-5,129
+ATP_2026_404_2026-03-05_0069,2026,2026-03-05,2026-404,BNP Paribas Open,Hard,96,M,69,R128,3,k0ah,Sebastian Korda,,,USA,,,,c0df,Francisco Comesana,,,ARG,,,,7-5 6-0,78
+ATP_2026_404_2026-03-05_0070,2026,2026-03-05,2026-404,BNP Paribas Open,Hard,96,M,70,R128,3,k0az,Aleksandar Kovacevic,,,USA,,,,hb71,Hubert Hurkacz,,,POL,,,,7-6(6) 7-6(4),112
+ATP_2026_404_2026-03-05_0071,2026,2026-03-05,2026-404,BNP Paribas Open,Hard,96,M,71,R128,3,mq75,Kamil Majchrzak,,,POL,,,,m0gz,Giovanni Mpetshi Perricard,,,FRA,,,,6-3 1-6 7-5,107
+ATP_2026_404_2026-03-05_0072,2026,2026-03-05,2026-404,BNP Paribas Open,Hard,96,M,72,R128,3,mk66,Mackenzie McDonald,,,USA,,,,a0fc,Matteo Arnaldi,,,ITA,,,,6-0 6-1,62
+ATP_2026_404_2026-03-05_0073,2026,2026-03-05,2026-404,BNP Paribas Open,Hard,96,M,73,R128,3,m0qi,Alex Michelsen,,,USA,,,,m0n7,Daniel Merida,,,ESP,,,,6-3 6-4,69
+ATP_2026_404_2026-03-05_0074,2026,2026-03-05,2026-404,BNP Paribas Open,Hard,96,M,74,R128,3,s0h2,Alexander Shevchenko,,,KAZ,,,,sy67,Sho Shimabukuro,,,JPN,,,,6-4 3-6 6-2,131
+ATP_2026_404_2026-03-05_0075,2026,2026-03-05,2026-404,BNP Paribas Open,Hard,96,M,75,R128,3,te30,Alejandro Tabilo,,,CHI,,,,j0dz,Rafael Jodar,,,ESP,,,,6-1 6-2,59
+ATP_2026_404_2026-03-06_0046,2026,2026-03-06,2026-404,BNP Paribas Open,Hard,96,M,46,R64,3,s0ag,Jannik Sinner,,,ITA,,,,s0gd,Dalibor Svrcina,,,CZE,,,,6-1 6-1,65
+ATP_2026_404_2026-03-06_0047,2026,2026-03-06,2026-404,BNP Paribas Open,Hard,96,M,47,R64,3,z355,Alexander Zverev,,,GER,,,,bk40,Matteo Berrettini,,,ITA,,,,6-3 6-4,72
+ATP_2026_404_2026-03-06_0048,2026,2026-03-06,2026-404,BNP Paribas Open,Hard,96,M,48,R64,3,f724,Marton Fucsovics,,,HUN,,,,m0ej,Lorenzo Musetti,,,ITA,,,,7-5 6-1,89
+ATP_2026_404_2026-03-06_0049,2026,2026-03-06,2026-404,BNP Paribas Open,Hard,96,M,49,R64,3,s0s1,Ben Shelton,,,USA,,,,o522,Reilly Opelka,,,USA,,,,6-7(3) 7-6(4) 6-3,133
+ATP_2026_404_2026-03-06_0050,2026,2026-03-06,2026-404,BNP Paribas Open,Hard,96,M,50,R64,3,ag37,Felix Auger-Aliassime,,,CAN,,,,mc65,Gael Monfils,,,FRA,,,,6-7(5) 6-3 6-4,137
+ATP_2026_404_2026-03-06_0051,2026,2026-03-06,2026-404,BNP Paribas Open,Hard,96,M,51,R64,3,m0ni,Jakub Mensik,,,CZE,,,,gc88,Marcos Giron,,,USA,,,,7-5 7-6(4),104
+ATP_2026_404_2026-03-06_0052,2026,2026-03-06,2026-404,BNP Paribas Open,Hard,96,M,52,R64,3,c0e9,Flavio Cobolli,,,ITA,,,,ki95,Miomir Kecmanovic,,,SRB,,,,3-6 6-3 6-4,117
+ATP_2026_404_2026-03-06_0053,2026,2026-03-06,2026-404,BNP Paribas Open,Hard,96,M,53,R64,3,dh50,Alejandro Davidovich Fokina,,,ESP,,,,s0k7,Zachary Svajda,,,USA,,,,7-6(0) 6-2,79
+ATP_2026_404_2026-03-06_0054,2026,2026-03-06,2026-404,BNP Paribas Open,Hard,96,M,54,R64,3,td51,Frances Tiafoe,,,USA,,,,b0cd,Jenson Brooksby,,,USA,,,,6-4 6-2,83
+ATP_2026_404_2026-03-06_0055,2026,2026-03-06,2026-404,BNP Paribas Open,Hard,96,M,55,R64,3,pl56,Tommy Paul,,,USA,,,,bu13,Zizou Bergs,,,BEL,,,,6-1 6-2,68
+ATP_2026_404_2026-03-06_0056,2026,2026-03-06,2026-404,BNP Paribas Open,Hard,96,M,56,R64,3,t0ha,Learner Tien,,,USA,,,,w09e,Adam Walton,,,AUS,,,,7-6(3) 7-6(8),105
+ATP_2026_404_2026-03-06_0057,2026,2026-03-06,2026-404,BNP Paribas Open,Hard,96,M,57,R64,3,n0ae,Brandon Nakashima,,,USA,,,,u182,Camilo Ugo Carabelli,,,ARG,,,,6-3 6-4,73
+ATP_2026_404_2026-03-06_0058,2026,2026-03-06,2026-404,BNP Paribas Open,Hard,96,M,58,R64,3,su55,Denis Shapovalov,,,CAN,,,,ea24,Tomas Martin Etcheverry,,,ARG,,,,6-3 2-6 7-6(5),159
+ATP_2026_404_2026-03-06_0059,2026,2026-03-06,2026-404,BNP Paribas Open,Hard,96,M,59,R64,3,f0f1,Arthur Fils,,,FRA,,,,p0hw,Dino Prizmic,,,CRO,,,,6-2 3-2 RET,66
+ATP_2026_404_2026-03-07_0028,2026,2026-03-07,2026-404,BNP Paribas Open,Hard,96,M,28,R64,3,a0e2,Carlos Alcaraz,,,ESP,,,,d875,Grigor Dimitrov,,,BUL,,,,6-2 6-3,67
+ATP_2026_404_2026-03-07_0029,2026,2026-03-07,2026-404,BNP Paribas Open,Hard,96,M,29,R64,3,d643,Novak Djokovic,,,SRB,,,,mq75,Kamil Majchrzak,,,POL,,,,4-6 6-1 6-2,133
+ATP_2026_404_2026-03-07_0030,2026,2026-03-07,2026-404,BNP Paribas Open,Hard,96,M,30,R64,3,dh58,Alex de Minaur,,,AUS,,,,k0ah,Sebastian Korda,,,USA,,,,4-6 6-4 6-4,140
+ATP_2026_404_2026-03-07_0031,2026,2026-03-07,2026-404,BNP Paribas Open,Hard,96,M,31,R64,3,fb98,Taylor Fritz,,,USA,,,,f0by,Jacob Fearnley,,,GBR,,,,6-3 6-7(8) 6-1,134
+ATP_2026_404_2026-03-07_0032,2026,2026-03-07,2026-404,BNP Paribas Open,Hard,96,M,32,R64,3,bk92,Alexander Bublik,,,KAZ,,,,ki82,Vit Kopriva,,,CZE,,,,3-6 7-6(3) 6-2,126
+ATP_2026_404_2026-03-07_0033,2026,2026-03-07,2026-404,BNP Paribas Open,Hard,96,M,33,R64,3,mm58,Daniil Medvedev,,,RUS,,,,te30,Alejandro Tabilo,,,CHI,,,,6-4 6-2,71
+ATP_2026_404_2026-03-07_0034,2026,2026-03-07,2026-404,BNP Paribas Open,Hard,96,M,34,R64,3,rh16,Casper Ruud,,,NOR,,,,s0h2,Alexander Shevchenko,,,KAZ,,,,6-1 7-6(4),87
+ATP_2026_404_2026-03-07_0035,2026,2026-03-07,2026-404,BNP Paribas Open,Hard,96,M,35,R64,3,d0co,Jack Draper,,,GBR,,,,bd06,Roberto Bautista Agut,,,ESP,,,,3-6 6-3 6-2,106
+ATP_2026_404_2026-03-07_0036,2026,2026-03-07,2026-404,BNP Paribas Open,Hard,96,M,36,R64,3,f0fv,Joao Fonseca,,,BRA,,,,ke29,Karen Khachanov,,,RUS,,,,4-6 7-6(7) 6-4,136
+ATP_2026_404_2026-03-07_0037,2026,2026-03-07,2026-404,BNP Paribas Open,Hard,96,M,37,R64,3,d0f6,Gabriel Diallo,,,CAN,,,,re44,Andrey Rublev,,,RUS,,,,6-7(4) 7-6(1) 6-3,172
+ATP_2026_404_2026-03-07_0038,2026,2026-03-07,2026-404,BNP Paribas Open,Hard,96,M,38,R64,3,c0au,Francisco Cerundolo,,,ARG,,,,bm95,Benjamin Bonzi,,,FRA,,,,6-4 5-7 7-6(5),149
+ATP_2026_404_2026-03-07_0039,2026,2026-03-07,2026-404,BNP Paribas Open,Hard,96,M,39,R64,3,h0bh,Rinky Hijikata,,,AUS,,,,d0fj,Luciano Darderi,,,ITA,,,,4-6 6-2 6-4,129
+ATP_2026_404_2026-03-07_0040,2026,2026-03-07,2026-404,BNP Paribas Open,Hard,96,M,40,R64,3,b0bi,Sebastian Baez,,,ARG,,,,l0bv,Jiri Lehecka,,,CZE,,,,6-4 6-1,71
+ATP_2026_404_2026-03-07_0041,2026,2026-03-07,2026-404,BNP Paribas Open,Hard,96,M,41,R64,3,va25,Valentin Vacherot,,,MON,,,,bt72,Nuno Borges,,,POR,,,,7-5 7-5,94
+ATP_2026_404_2026-03-07_0042,2026,2026-03-07,2026-404,BNP Paribas Open,Hard,96,M,42,R64,3,rc91,Arthur Rinderknech,,,FRA,,,,c0c8,Juan Manuel Cerundolo,,,ARG,,,,,
+ATP_2026_404_2026-03-07_0043,2026,2026-03-07,2026-404,BNP Paribas Open,Hard,96,M,43,R64,3,n771,Cameron Norrie,,,GBR,,,,mk66,Mackenzie McDonald,,,USA,,,,6-2 6-3,82
+ATP_2026_404_2026-03-07_0044,2026,2026-03-07,2026-404,BNP Paribas Open,Hard,96,M,44,R64,3,k0az,Aleksandar Kovacevic,,,USA,,,,mw02,Corentin Moutet,,,FRA,,,,6-1 6-4,101
+ATP_2026_404_2026-03-07_0045,2026,2026-03-07,2026-404,BNP Paribas Open,Hard,96,M,45,R64,3,m0qi,Alex Michelsen,,,USA,,,,hh26,Ugo Humbert,,,FRA,,,,7-5 6-7(5) 7-6(6),166
+ATP_2026_404_2026-03-08_0020,2026,2026-03-08,2026-404,BNP Paribas Open,Hard,96,M,20,R32,3,s0ag,Jannik Sinner,,,ITA,,,,su55,Denis Shapovalov,,,CAN,,,,6-3 6-2,72
+ATP_2026_404_2026-03-08_0021,2026,2026-03-08,2026-404,BNP Paribas Open,Hard,96,M,21,R32,3,z355,Alexander Zverev,,,GER,,,,n0ae,Brandon Nakashima,,,USA,,,,7-6(2) 5-7 6-4,151
+ATP_2026_404_2026-03-08_0022,2026,2026-03-08,2026-404,BNP Paribas Open,Hard,96,M,22,R32,3,t0ha,Learner Tien,,,USA,,,,s0s1,Ben Shelton,,,USA,,,,7-6(3) 4-6 6-3,130
+ATP_2026_404_2026-03-08_0023,2026,2026-03-08,2026-404,BNP Paribas Open,Hard,96,M,23,R32,3,ag37,Felix Auger-Aliassime,,,CAN,,,,d0f6,Gabriel Diallo,,,CAN,,,,6-7(5) 6-3 6-3,147
+ATP_2026_404_2026-03-08_0024,2026,2026-03-08,2026-404,BNP Paribas Open,Hard,96,M,24,R32,3,dh50,Alejandro Davidovich Fokina,,,ESP,,,,m0ni,Jakub Mensik,,,CZE,,,,,125
+ATP_2026_404_2026-03-08_0025,2026,2026-03-08,2026-404,BNP Paribas Open,Hard,96,M,25,R32,3,td51,Frances Tiafoe,,,USA,,,,c0e9,Flavio Cobolli,,,ITA,,,,6-1 6-2,68
+ATP_2026_404_2026-03-08_0026,2026,2026-03-08,2026-404,BNP Paribas Open,Hard,96,M,26,R32,3,f0fv,Joao Fonseca,,,BRA,,,,pl56,Tommy Paul,,,USA,,,,6-2 6-3,82
+ATP_2026_404_2026-03-08_0027,2026,2026-03-08,2026-404,BNP Paribas Open,Hard,96,M,27,R32,3,f0f1,Arthur Fils,,,FRA,,,,f724,Marton Fucsovics,,,HUN,,,,6-3 7-5,84
+ATP_2026_404_2026-03-09_0012,2026,2026-03-09,2026-404,BNP Paribas Open,Hard,96,M,12,R32,3,a0e2,Carlos Alcaraz,,,ESP,,,,rc91,Arthur Rinderknech,,,FRA,,,,6-7(6) 6-3 6-2,138
+ATP_2026_404_2026-03-09_0013,2026,2026-03-09,2026-404,BNP Paribas Open,Hard,96,M,13,R32,3,d643,Novak Djokovic,,,SRB,,,,k0az,Aleksandar Kovacevic,,,USA,,,,6-4 1-6 6-4,123
+ATP_2026_404_2026-03-09_0014,2026,2026-03-09,2026-404,BNP Paribas Open,Hard,96,M,14,R32,3,n771,Cameron Norrie,,,GBR,,,,dh58,Alex de Minaur,,,AUS,,,,6-4 6-4,99
+ATP_2026_404_2026-03-09_0015,2026,2026-03-09,2026-404,BNP Paribas Open,Hard,96,M,15,R32,3,m0qi,Alex Michelsen,,,USA,,,,fb98,Taylor Fritz,,,USA,,,,6-4 7-6(6),100
+ATP_2026_404_2026-03-09_0016,2026,2026-03-09,2026-404,BNP Paribas Open,Hard,96,M,16,R32,3,h0bh,Rinky Hijikata,,,AUS,,,,bk92,Alexander Bublik,,,KAZ,,,,6-7(3) 7-6(3) 6-3,156
+ATP_2026_404_2026-03-09_0017,2026,2026-03-09,2026-404,BNP Paribas Open,Hard,96,M,17,R32,3,mm58,Daniil Medvedev,,,RUS,,,,b0bi,Sebastian Baez,,,ARG,,,,6-4 6-0,79
+ATP_2026_404_2026-03-09_0018,2026,2026-03-09,2026-404,BNP Paribas Open,Hard,96,M,18,R32,3,rh16,Casper Ruud,,,NOR,,,,va25,Valentin Vacherot,,,MON,,,,3-6 6-3 6-4,120
+ATP_2026_404_2026-03-09_0019,2026,2026-03-09,2026-404,BNP Paribas Open,Hard,96,M,19,R32,3,d0co,Jack Draper,,,GBR,,,,c0au,Francisco Cerundolo,,,ARG,,,,6-1 7-5,79
+ATP_2026_404_2026-03-10_0010,2026,2026-03-10,2026-404,BNP Paribas Open,Hard,96,M,10,R16,3,f0f1,Arthur Fils,,,FRA,,,,ag37,Felix Auger-Aliassime,,,CAN,,,,6-3 7-6(9),112
+ATP_2026_404_2026-03-10_0011,2026,2026-03-10,2026-404,BNP Paribas Open,Hard,96,M,11,R16,3,t0ha,Learner Tien,,,USA,,,,dh50,Alejandro Davidovich Fokina,,,ESP,,,,4-6 6-1 7-6(4),129
+ATP_2026_404_2026-03-10_0008,2026,2026-03-10,2026-404,BNP Paribas Open,Hard,96,M,8,R16,3,s0ag,Jannik Sinner,,,ITA,,,,f0fv,Joao Fonseca,,,BRA,,,,7-6(6) 7-6(4),122
+ATP_2026_404_2026-03-10_0009,2026,2026-03-10,2026-404,BNP Paribas Open,Hard,96,M,9,R16,3,z355,Alexander Zverev,,,GER,,,,td51,Frances Tiafoe,,,USA,,,,6-3 6-4,90
+ATP_2026_404_2026-03-11_0004,2026,2026-03-11,2026-404,BNP Paribas Open,Hard,96,M,4,R16,3,a0e2,Carlos Alcaraz,,,ESP,,,,rh16,Casper Ruud,,,NOR,,,,6-1 7-6(2),90
+ATP_2026_404_2026-03-11_0005,2026,2026-03-11,2026-404,BNP Paribas Open,Hard,96,M,5,R16,3,d0co,Jack Draper,,,GBR,,,,d643,Novak Djokovic,,,SRB,,,,4-6 6-4 7-6(5),156
+ATP_2026_404_2026-03-11_0006,2026,2026-03-11,2026-404,BNP Paribas Open,Hard,96,M,6,R16,3,mm58,Daniil Medvedev,,,RUS,,,,m0qi,Alex Michelsen,,,USA,,,,6-2 6-4,88
+ATP_2026_404_2026-03-11_0007,2026,2026-03-11,2026-404,BNP Paribas Open,Hard,96,M,7,R16,3,n771,Cameron Norrie,,,GBR,,,,h0bh,Rinky Hijikata,,,AUS,,,,6-4 6-2,77
+ATP_2026_404_2026-03-14_0002,2026,2026-03-14,2026-404,BNP Paribas Open,Hard,96,M,2,SF,3,mm58,Daniil Medvedev,,,RUS,,,,a0e2,Carlos Alcaraz,,,ESP,,,,6-3 7-6(3),97
+ATP_2026_404_2026-03-14_0003,2026,2026-03-14,2026-404,BNP Paribas Open,Hard,96,M,3,SF,3,s0ag,Jannik Sinner,,,ITA,,,,z355,Alexander Zverev,,,GER,,,,6-2 6-4,83
+ATP_2026_404_2026-03-15_0001,2026,2026-03-15,2026-404,BNP Paribas Open,Hard,96,M,1,F,3,s0ag,Jannik Sinner,,,ITA,,,,mm58,Daniil Medvedev,,,RUS,,,,7-6(6) 7-6(4),116
+ATP_2026_403_2026-03-19_0068,2026,2026-03-19,2026-403,Miami Open presented by Itau,Hard,96,M,68,R128,3,bd06,Roberto Bautista Agut,,,ESP,,,,d994,James Duckworth,,,AUS,,,,7-6(3) 7-6(4),126
+ATP_2026_403_2026-03-19_0069,2026,2026-03-19,2026-403,Miami Open presented by Itau,Hard,96,M,69,R128,3,bu13,Zizou Bergs,,,BEL,,,,b0cd,Jenson Brooksby,,,USA,,,,7-5 6-2,88
+ATP_2026_403_2026-03-19_0070,2026,2026-03-19,2026-403,Miami Open presented by Itau,Hard,96,M,70,R128,3,bk40,Matteo Berrettini,,,ITA,,,,mp20,Alexandre Muller,,,FRA,,,,6-4 6-2,82
+ATP_2026_403_2026-03-19_0071,2026,2026-03-19,2026-403,Miami Open presented by Itau,Hard,96,M,71,R128,3,b0no,Darwin Blanch,,,USA,,,,sl28,Jan-Lennard Struff,,,GER,,,,6-3 3-6 6-3,85
+ATP_2026_403_2026-03-19_0072,2026,2026-03-19,2026-403,Miami Open presented by Itau,Hard,96,M,72,R128,3,c977,Marin Cilic,,,CRO,,,,p09z,Alexei Popyrin,,,AUS,,,,6-4 6-4,97
+ATP_2026_403_2026-03-19_0073,2026,2026-03-19,2026-403,Miami Open presented by Itau,Hard,96,M,73,R128,3,c0jp,Raphael Collignon,,,BEL,,,,d875,Grigor Dimitrov,,,BUL,,,,7-6(3) 4-6 7-6(6),152
+ATP_2026_403_2026-03-19_0074,2026,2026-03-19,2026-403,Miami Open presented by Itau,Hard,96,M,74,R128,3,d0dt,Martin Damm,,,USA,,,,f0by,Jacob Fearnley,,,GBR,,,,6-0 0-0 RET,24
+ATP_2026_403_2026-03-19_0075,2026,2026-03-19,2026-403,Miami Open presented by Itau,Hard,96,M,75,R128,3,d923,Damir Dzumhur,,,BIH,,,,b0id,Ignacio Buse,,,PER,,,,6-7(6) 7-6(6) 6-1,157
+ATP_2026_403_2026-03-19_0076,2026,2026-03-19,2026-403,Miami Open presented by Itau,Hard,96,M,76,R128,3,f0fv,Joao Fonseca,,,BRA,,,,m0ci,Fabian Marozsan,,,HUN,,,,6-4 3-6 6-2,110
+ATP_2026_403_2026-03-19_0077,2026,2026-03-19,2026-403,Miami Open presented by Itau,Hard,96,M,77,R128,3,hb64,Quentin Halys,,,FRA,,,,d0dp,Liam Draxl,,,CAN,,,,6-7(4) 6-1 6-1,127
+ATP_2026_403_2026-03-19_0078,2026,2026-03-19,2026-403,Miami Open presented by Itau,Hard,96,M,78,R128,3,j0dz,Rafael Jodar,,,ESP,,,,h997,Yannick Hanfmann,,,GER,,,,6-4 4-6 6-1,113
+ATP_2026_403_2026-03-19_0079,2026,2026-03-19,2026-403,Miami Open presented by Itau,Hard,96,M,79,R128,3,k0o4,Moise Kouame,,,FRA,,,,s0k7,Zachary Svajda,,,USA,,,,5-7 6-4 6-4,138
+ATP_2026_403_2026-03-19_0080,2026,2026-03-19,2026-403,Miami Open presented by Itau,Hard,96,M,80,R128,3,l0il,Martin Landaluce,,,ESP,,,,gc88,Marcos Giron,,,USA,,,,6-3 7-6(6),99
+ATP_2026_403_2026-03-19_0081,2026,2026-03-19,2026-403,Miami Open presented by Itau,Hard,96,M,81,R128,3,m0fh,Tomas Machac,,,CZE,,,,n0am,Emilio Nava,,,USA,,,,2-6 6-4 6-1,92
+ATP_2026_403_2026-03-19_0082,2026,2026-03-19,2026-403,Miami Open presented by Itau,Hard,96,M,82,R128,3,mq75,Kamil Majchrzak,,,POL,,,,ki95,Miomir Kecmanovic,,,SRB,,,,4-6 6-3 6-1,119
+ATP_2026_403_2026-03-19_0083,2026,2026-03-19,2026-403,Miami Open presented by Itau,Hard,96,M,83,R128,3,me82,Adrian Mannarino,,,FRA,,,,z371,Zhizhen Zhang,,,CHN,,,,6-3 6-2,65
+ATP_2026_403_2026-03-19_0084,2026,2026-03-19,2026-403,Miami Open presented by Itau,Hard,96,M,84,R128,3,m0qi,Alex Michelsen,,,USA,,,,b0gg,Mattia Bellucci,,,ITA,,,,6-2 6-1,65
+ATP_2026_403_2026-03-19_0085,2026,2026-03-19,2026-403,Miami Open presented by Itau,Hard,96,M,85,R128,3,n0bs,Mariano Navone,,,ARG,,,,bg23,Nikoloz Basilashvili,,,GEO,,,,7-6(7) 6-3,99
+ATP_2026_403_2026-03-19_0086,2026,2026-03-19,2026-403,Miami Open presented by Itau,Hard,96,M,86,R128,3,o522,Reilly Opelka,,,USA,,,,bt72,Nuno Borges,,,POR,,,,6-7(6) 6-2 7-6(5),121
+ATP_2026_403_2026-03-19_0087,2026,2026-03-19,2026-403,Miami Open presented by Itau,Hard,96,M,87,R128,3,q02l,Ethan Quinn,,,USA,,,,hb71,Hubert Hurkacz,,,POL,,,,6-2 6-4,67
+ATP_2026_403_2026-03-19_0088,2026,2026-03-19,2026-403,Miami Open presented by Itau,Hard,96,M,88,R128,3,te30,Alejandro Tabilo,,,CHI,,,,c0df,Francisco Comesana,,,ARG,,,,6-4 6-2,77
+ATP_2026_403_2026-03-19_0089,2026,2026-03-19,2026-403,Miami Open presented by Itau,Hard,96,M,89,R128,3,te51,Stefanos Tsitsipas,,,GRE,,,,f0dm,Arthur Fery,,,GBR,,,,6-1 7-6(4),93
+ATP_2026_403_2026-03-19_0090,2026,2026-03-19,2026-403,Miami Open presented by Itau,Hard,96,M,90,R128,3,u182,Camilo Ugo Carabelli,,,ARG,,,,m0gz,Giovanni Mpetshi Perricard,,,FRA,,,,2-6 6-3 7-6(3),113
+ATP_2026_403_2026-03-19_0091,2026,2026-03-19,2026-403,Miami Open presented by Itau,Hard,96,M,91,R128,3,v812,Botic van de Zandschulp,,,NED,,,,su55,Denis Shapovalov,,,CAN,,,,7-5 6-3,91
+ATP_2026_403_2026-03-20_0046,2026,2026-03-20,2026-403,Miami Open presented by Itau,Hard,96,M,46,R64,3,a0e2,Carlos Alcaraz,,,ESP,,,,f0fv,Joao Fonseca,,,BRA,,,,6-4 6-4,95
+ATP_2026_403_2026-03-20_0047,2026,2026-03-20,2026-403,Miami Open presented by Itau,Hard,96,M,47,R64,3,te51,Stefanos Tsitsipas,,,GRE,,,,dh58,Alex de Minaur,,,AUS,,,,6-3 7-6(3),86
+ATP_2026_403_2026-03-20_0048,2026,2026-03-20,2026-403,Miami Open presented by Itau,Hard,96,M,48,R64,3,fb98,Taylor Fritz,,,USA,,,,v812,Botic van de Zandschulp,,,NED,,,,6-3 6-7(2) 6-3,122
+ATP_2026_403_2026-03-20_0049,2026,2026-03-20,2026-403,Miami Open presented by Itau,Hard,96,M,49,R64,3,bk40,Matteo Berrettini,,,ITA,,,,bk92,Alexander Bublik,,,KAZ,,,,6-4 6-4,88
+ATP_2026_403_2026-03-20_0050,2026,2026-03-20,2026-403,Miami Open presented by Itau,Hard,96,M,50,R64,3,q02l,Ethan Quinn,,,USA,,,,rh16,Casper Ruud,,,NOR,,,,6-4 7-6(7),112
+ATP_2026_403_2026-03-20_0051,2026,2026-03-20,2026-403,Miami Open presented by Itau,Hard,96,M,51,R64,3,c0jp,Raphael Collignon,,,BEL,,,,c0e9,Flavio Cobolli,,,ITA,,,,7-5 6-3,95
+ATP_2026_403_2026-03-20_0052,2026,2026-03-20,2026-403,Miami Open presented by Itau,Hard,96,M,52,R64,3,ke29,Karen Khachanov,,,RUS,,,,bd06,Roberto Bautista Agut,,,ESP,,,,6-3 6-3,74
+ATP_2026_403_2026-03-20_0053,2026,2026-03-20,2026-403,Miami Open presented by Itau,Hard,96,M,53,R64,3,l0il,Martin Landaluce,,,ESP,,,,d0fj,Luciano Darderi,,,ITA,,,,6-3 6-7(4) 6-4,144
+ATP_2026_403_2026-03-20_0054,2026,2026-03-20,2026-403,Miami Open presented by Itau,Hard,96,M,54,R64,3,l0bv,Jiri Lehecka,,,CZE,,,,k0o4,Moise Kouame,,,FRA,,,,6-2 7-5,96
+ATP_2026_403_2026-03-20_0055,2026,2026-03-20,2026-403,Miami Open presented by Itau,Hard,96,M,55,R64,3,pl56,Tommy Paul,,,USA,,,,me82,Adrian Mannarino,,,FRA,,,,6-2 2-6 6-4,128
+ATP_2026_403_2026-03-20_0056,2026,2026-03-20,2026-403,Miami Open presented by Itau,Hard,96,M,56,R64,3,va25,Valentin Vacherot,,,MON,,,,n0bs,Mariano Navone,,,ARG,,,,6-3 6-4,84
+ATP_2026_403_2026-03-20_0057,2026,2026-03-20,2026-403,Miami Open presented by Itau,Hard,96,M,57,R64,3,o522,Reilly Opelka,,,USA,,,,d0co,Jack Draper,,,GBR,,,,7-6(3) 7-6(0),93
+ATP_2026_403_2026-03-20_0058,2026,2026-03-20,2026-403,Miami Open presented by Itau,Hard,96,M,58,R64,3,f0f1,Arthur Fils,,,FRA,,,,b0no,Darwin Blanch,,,USA,,,,6-2 6-3,66
+ATP_2026_403_2026-03-20_0059,2026,2026-03-20,2026-403,Miami Open presented by Itau,Hard,96,M,59,R64,3,k0ah,Sebastian Korda,,,USA,,,,u182,Camilo Ugo Carabelli,,,ARG,,,,6-0 6-3,69
+ATP_2026_403_2026-03-20_0060,2026,2026-03-20,2026-403,Miami Open presented by Itau,Hard,96,M,60,R128,3,a0gc,Terence Atmane,,,FRA,,,,ae14,Daniel Altmaier,,,GER,,,,6-4 6-2,67
+ATP_2026_403_2026-03-20_0061,2026,2026-03-20,2026-403,Miami Open presented by Itau,Hard,96,M,61,R128,3,c0h0,Arthur Cazaux,,,FRA,,,,bs86,Tomas Barrios Vera,,,CHI,,,,7-5 6-4,96
+ATP_2026_403_2026-03-20_0062,2026,2026-03-20,2026-403,Miami Open presented by Itau,Hard,96,M,62,R128,3,d0f6,Gabriel Diallo,,,CAN,,,,wb32,Yibing Wu,,,CHN,,,,6-2 7-6(3),91
+ATP_2026_403_2026-03-20_0063,2026,2026-03-20,2026-403,Miami Open presented by Itau,Hard,96,M,63,R128,3,f724,Marton Fucsovics,,,HUN,,,,o483,Christopher O'Connell,,,AUS,,,,7-6(6) 6-3,106
+ATP_2026_403_2026-03-20_0064,2026,2026-03-20,2026-403,Miami Open presented by Itau,Hard,96,M,64,R128,3,s0uv,Rei Sakamoto,,,JPN,,,,k0az,Aleksandar Kovacevic,,,USA,,,,6-4 3-6 7-6(7),179
+ATP_2026_403_2026-03-20_0065,2026,2026-03-20,2026-403,Miami Open presented by Itau,Hard,96,M,65,R128,3,s0h2,Alexander Shevchenko,,,KAZ,,,,a0fc,Matteo Arnaldi,,,ITA,,,,7-6(5) 6-7(5) 6-2,148
+ATP_2026_403_2026-03-20_0066,2026,2026-03-20,2026-403,Miami Open presented by Itau,Hard,96,M,66,R128,3,t0a1,Thiago Agustin Tirante,,,ARG,,,,r0eb,Valentin Royer,,,FRA,,,,7-5 6-7(9) 7-6(5),204
+ATP_2026_403_2026-03-20_0067,2026,2026-03-20,2026-403,Miami Open presented by Itau,Hard,96,M,67,R128,3,w09e,Adam Walton,,,AUS,,,,b0bi,Sebastian Baez,,,ARG,,,,6-2 6-2,67
+ATP_2026_403_2026-03-21_0028,2026,2026-03-21,2026-403,Miami Open presented by Itau,Hard,96,M,28,R64,3,s0ag,Jannik Sinner,,,ITA,,,,d923,Damir Dzumhur,,,BIH,,,,6-3 6-3,71
+ATP_2026_403_2026-03-21_0029,2026,2026-03-21,2026-403,Miami Open presented by Itau,Hard,96,M,29,R64,3,z355,Alexander Zverev,,,GER,,,,d0dt,Martin Damm,,,USA,,,,6-2 6-4,70
+ATP_2026_403_2026-03-21_0030,2026,2026-03-21,2026-403,Miami Open presented by Itau,Hard,96,M,30,R64,3,ag37,Felix Auger-Aliassime,,,CAN,,,,f724,Marton Fucsovics,,,HUN,,,,7-6(3) 7-5,130
+ATP_2026_403_2026-03-21_0031,2026,2026-03-21,2026-403,Miami Open presented by Itau,Hard,96,M,31,R64,3,s0h2,Alexander Shevchenko,,,KAZ,,,,s0s1,Ben Shelton,,,USA,,,,6-7(3) 7-6(3) 6-3,142
+ATP_2026_403_2026-03-21_0032,2026,2026-03-21,2026-403,Miami Open presented by Itau,Hard,96,M,32,R64,3,mm58,Daniil Medvedev,,,RUS,,,,s0uv,Rei Sakamoto,,,JPN,,,,6-7(10) 6-3 6-1,124
+ATP_2026_403_2026-03-21_0033,2026,2026-03-21,2026-403,Miami Open presented by Itau,Hard,96,M,33,R64,3,m0ni,Jakub Mensik,,,CZE,,,,w09e,Adam Walton,,,AUS,,,,3-6 6-2 6-4,113
+ATP_2026_403_2026-03-21_0034,2026,2026-03-21,2026-403,Miami Open presented by Itau,Hard,96,M,34,R64,3,te30,Alejandro Tabilo,,,CHI,,,,re44,Andrey Rublev,,,RUS,,,,6-7(5) 6-2 6-4,127
+ATP_2026_403_2026-03-21_0035,2026,2026-03-21,2026-403,Miami Open presented by Itau,Hard,96,M,35,R64,3,hb64,Quentin Halys,,,FRA,,,,dh50,Alejandro Davidovich Fokina,,,ESP,,,,7-6(8) 6-4,110
+ATP_2026_403_2026-03-21_0036,2026,2026-03-21,2026-403,Miami Open presented by Itau,Hard,96,M,36,R64,3,c0au,Francisco Cerundolo,,,ARG,,,,t0a1,Thiago Agustin Tirante,,,ARG,,,,6-4 6-2,85
+ATP_2026_403_2026-03-21_0037,2026,2026-03-21,2026-403,Miami Open presented by Itau,Hard,96,M,37,R64,3,td51,Frances Tiafoe,,,USA,,,,c0h0,Arthur Cazaux,,,FRA,,,,7-6(1) 6-1,91
+ATP_2026_403_2026-03-21_0038,2026,2026-03-21,2026-403,Miami Open presented by Itau,Hard,96,M,38,R64,3,mq75,Kamil Majchrzak,,,POL,,,,t0ha,Learner Tien,,,USA,,,,6-2 4-6 6-2,102
+ATP_2026_403_2026-03-21_0039,2026,2026-03-21,2026-403,Miami Open presented by Itau,Hard,96,M,39,R64,3,m0qi,Alex Michelsen,,,USA,,,,n771,Cameron Norrie,,,GBR,,,,7-5 6-7(4) 6-4,156
+ATP_2026_403_2026-03-21_0040,2026,2026-03-21,2026-403,Miami Open presented by Itau,Hard,96,M,40,R64,3,a0gc,Terence Atmane,,,FRA,,,,rc91,Arthur Rinderknech,,,FRA,,,,7-6(4) 6-3,91
+ATP_2026_403_2026-03-21_0041,2026,2026-03-21,2026-403,Miami Open presented by Itau,Hard,96,M,41,R64,3,c977,Marin Cilic,,,CRO,,,,n0ae,Brandon Nakashima,,,USA,,,,2-6 6-4 7-6(7),145
+ATP_2026_403_2026-03-21_0042,2026,2026-03-21,2026-403,Miami Open presented by Itau,Hard,96,M,42,R64,3,ea24,Tomas Martin Etcheverry,,,ARG,,,,bu13,Zizou Bergs,,,BEL,,,,7-6(5) 7-6(3),158
+ATP_2026_403_2026-03-21_0043,2026,2026-03-21,2026-403,Miami Open presented by Itau,Hard,96,M,43,R64,3,mw02,Corentin Moutet,,,FRA,,,,m0fh,Tomas Machac,,,CZE,,,,6-0 1-6 6-4,109
+ATP_2026_403_2026-03-21_0044,2026,2026-03-21,2026-403,Miami Open presented by Itau,Hard,96,M,44,R64,3,hh26,Ugo Humbert,,,FRA,,,,d0f6,Gabriel Diallo,,,CAN,,,,6-1 6-4,68
+ATP_2026_403_2026-03-21_0045,2026,2026-03-21,2026-403,Miami Open presented by Itau,Hard,96,M,45,R64,3,j0dz,Rafael Jodar,,,ESP,,,,v832,Aleksandar Vukic,,,AUS,,,,6-1 6-2,56
+ATP_2026_403_2026-03-22_0020,2026,2026-03-22,2026-403,Miami Open presented by Itau,Hard,96,M,20,R32,3,k0ah,Sebastian Korda,,,USA,,,,a0e2,Carlos Alcaraz,,,ESP,,,,6-3 5-7 6-4,139
+ATP_2026_403_2026-03-22_0021,2026,2026-03-22,2026-403,Miami Open presented by Itau,Hard,96,M,21,R32,3,fb98,Taylor Fritz,,,USA,,,,o522,Reilly Opelka,,,USA,,,,6-3 6-4,63
+ATP_2026_403_2026-03-22_0022,2026,2026-03-22,2026-403,Miami Open presented by Itau,Hard,96,M,22,R32,3,l0il,Martin Landaluce,,,ESP,,,,ke29,Karen Khachanov,,,RUS,,,,6-3 7-6(2),93
+ATP_2026_403_2026-03-22_0023,2026,2026-03-22,2026-403,Miami Open presented by Itau,Hard,96,M,23,R32,3,l0bv,Jiri Lehecka,,,CZE,,,,q02l,Ethan Quinn,,,USA,,,,6-3 7-6(6),94
+ATP_2026_403_2026-03-22_0024,2026,2026-03-22,2026-403,Miami Open presented by Itau,Hard,96,M,24,R32,3,pl56,Tommy Paul,,,USA,,,,c0jp,Raphael Collignon,,,BEL,,,,6-2 3-6 7-6(5),140
+ATP_2026_403_2026-03-22_0025,2026,2026-03-22,2026-403,Miami Open presented by Itau,Hard,96,M,25,R32,3,va25,Valentin Vacherot,,,MON,,,,bk40,Matteo Berrettini,,,ITA,,,,7-6(5) 6-4,91
+ATP_2026_403_2026-03-22_0026,2026,2026-03-22,2026-403,Miami Open presented by Itau,Hard,96,M,26,R32,3,f0f1,Arthur Fils,,,FRA,,,,te51,Stefanos Tsitsipas,,,GRE,,,,6-0 6-1,55
+ATP_2026_403_2026-03-22_0027,2026,2026-03-22,2026-403,Miami Open presented by Itau,Hard,96,M,27,R32,3,ea24,Tomas Martin Etcheverry,,,ARG,,,,j0dz,Rafael Jodar,,,ESP,,,,7-5 6-4,110
+ATP_2026_403_2026-03-23_0012,2026,2026-03-23,2026-403,Miami Open presented by Itau,Hard,96,M,12,R32,3,s0ag,Jannik Sinner,,,ITA,,,,mw02,Corentin Moutet,,,FRA,,,,6-1 6-4,72
+ATP_2026_403_2026-03-23_0013,2026,2026-03-23,2026-403,Miami Open presented by Itau,Hard,96,M,13,R32,3,z355,Alexander Zverev,,,GER,,,,c977,Marin Cilic,,,CRO,,,,6-2 5-7 6-4,157
+ATP_2026_403_2026-03-23_0014,2026,2026-03-23,2026-403,Miami Open presented by Itau,Hard,96,M,14,R32,3,a0gc,Terence Atmane,,,FRA,,,,ag37,Felix Auger-Aliassime,,,CAN,,,,6-3 1-6 6-3,113
+ATP_2026_403_2026-03-23_0015,2026,2026-03-23,2026-403,Miami Open presented by Itau,Hard,96,M,15,R32,3,c0au,Francisco Cerundolo,,,ARG,,,,mm58,Daniil Medvedev,,,RUS,,,,6-0 4-6 7-5,137
+ATP_2026_403_2026-03-23_0016,2026,2026-03-23,2026-403,Miami Open presented by Itau,Hard,96,M,16,R32,3,td51,Frances Tiafoe,,,USA,,,,m0ni,Jakub Mensik,,,CZE,,,,7-6(4) 4-6 7-6(11),172
+ATP_2026_403_2026-03-23_0017,2026,2026-03-23,2026-403,Miami Open presented by Itau,Hard,96,M,17,R32,3,hh26,Ugo Humbert,,,FRA,,,,s0h2,Alexander Shevchenko,,,KAZ,,,,6-4 7-6(2),81
+ATP_2026_403_2026-03-23_0018,2026,2026-03-23,2026-403,Miami Open presented by Itau,Hard,96,M,18,R32,3,hb64,Quentin Halys,,,FRA,,,,mq75,Kamil Majchrzak,,,POL,,,,7-6(4) 6-1,78
+ATP_2026_403_2026-03-23_0019,2026,2026-03-23,2026-403,Miami Open presented by Itau,Hard,96,M,19,R32,3,m0qi,Alex Michelsen,,,USA,,,,te30,Alejandro Tabilo,,,CHI,,,,3-6 6-3 6-4,119
+ATP_2026_403_2026-03-24_0010,2026,2026-03-24,2026-403,Miami Open presented by Itau,Hard,96,M,10,R16,3,f0f1,Arthur Fils,,,FRA,,,,va25,Valentin Vacherot,,,MON,,,,6-4 6-7(4) 6-4,133
+ATP_2026_403_2026-03-24_0011,2026,2026-03-24,2026-403,Miami Open presented by Itau,Hard,96,M,11,R16,3,l0il,Martin Landaluce,,,ESP,,,,k0ah,Sebastian Korda,,,USA,,,,2-6 7-6(6) 6-4,147
+ATP_2026_403_2026-03-24_0004,2026,2026-03-24,2026-403,Miami Open presented by Itau,Hard,96,M,4,R16,3,s0ag,Jannik Sinner,,,ITA,,,,m0qi,Alex Michelsen,,,USA,,,,7-5 7-6(4),102
+ATP_2026_403_2026-03-24_0005,2026,2026-03-24,2026-403,Miami Open presented by Itau,Hard,96,M,5,R16,3,z355,Alexander Zverev,,,GER,,,,hb64,Quentin Halys,,,FRA,,,,7-6(4) 7-6(1),105
+ATP_2026_403_2026-03-24_0006,2026,2026-03-24,2026-403,Miami Open presented by Itau,Hard,96,M,6,R16,3,l0bv,Jiri Lehecka,,,CZE,,,,fb98,Taylor Fritz,,,USA,,,,6-4 6-7(4) 6-2,145
+ATP_2026_403_2026-03-24_0007,2026,2026-03-24,2026-403,Miami Open presented by Itau,Hard,96,M,7,R16,3,c0au,Francisco Cerundolo,,,ARG,,,,hh26,Ugo Humbert,,,FRA,,,,6-4 6-3,77
+ATP_2026_403_2026-03-24_0008,2026,2026-03-24,2026-403,Miami Open presented by Itau,Hard,96,M,8,R16,3,td51,Frances Tiafoe,,,USA,,,,a0gc,Terence Atmane,,,FRA,,,,6-4 1-6 6-4,113
+ATP_2026_403_2026-03-24_0009,2026,2026-03-24,2026-403,Miami Open presented by Itau,Hard,96,M,9,R16,3,pl56,Tommy Paul,,,USA,,,,ea24,Tomas Martin Etcheverry,,,ARG,,,,6-1 6-3,74
+ATP_2026_403_2026-03-27_0002,2026,2026-03-27,2026-403,Miami Open presented by Itau,Hard,96,M,2,SF,3,s0ag,Jannik Sinner,,,ITA,,,,z355,Alexander Zverev,,,GER,,,,6-3 7-6(4),113
+ATP_2026_403_2026-03-27_0003,2026,2026-03-27,2026-403,Miami Open presented by Itau,Hard,96,M,3,SF,3,l0bv,Jiri Lehecka,,,CZE,,,,f0f1,Arthur Fils,,,FRA,,,,6-2 6-2,75
+ATP_2026_403_2026-03-29_0001,2026,2026-03-29,2026-403,Miami Open presented by Itau,Hard,96,M,1,F,3,s0ag,Jannik Sinner,,,ITA,,,,l0bv,Jiri Lehecka,,,CZE,,,,6-4 6-4,94
+ATP_2026_360_2026-03-30_0021,2026,2026-03-30,2026-360,Grand Prix Hassan II,Clay,28,A,21,R32,3,h997,Yannick Hanfmann,,,GER,,,,d0c1,Jesper de Jong,,,NED,,,,7-6(6) 6-4,101
+ATP_2026_360_2026-03-30_0022,2026,2026-03-30,2026-360,Grand Prix Hassan II,Clay,28,A,22,R32,3,b0d6,Taha Baadi,,,MAR,,,,v832,Aleksandar Vukic,,,AUS,,,,6-2 3-6 6-1,109
+ATP_2026_360_2026-03-30_0023,2026,2026-03-30,2026-360,Grand Prix Hassan II,Clay,28,A,23,R32,3,b0qq,Karim Bennani,,,MAR,,,,hb64,Quentin Halys,,,FRA,,,,6-4 6-7(5) 6-2,137
+ATP_2026_717_2026-03-30_0019,2026,2026-03-30,2026-717,Fayez Sarofim & Co. U.S. Men's Clay Court Championship,Clay,28,A,19,R32,3,mk66,Mackenzie McDonald,,,USA,,,,b0cd,Jenson Brooksby,,,USA,,,,6-4 6-2,79
+ATP_2026_717_2026-03-30_0020,2026,2026-03-30,2026-717,Fayez Sarofim & Co. U.S. Men's Clay Court Championship,Clay,28,A,20,R32,3,bi81,Alex Bolt,,,AUS,,,,wb32,Yibing Wu,,,CHN,,,,7-6(6) 6-2,89
+ATP_2026_717_2026-03-30_0021,2026,2026-03-30,2026-717,Fayez Sarofim & Co. U.S. Men's Clay Court Championship,Clay,28,A,21,R32,3,t0a1,Thiago Agustin Tirante,,,ARG,,,,s0ze,Colton Smith,,,USA,,,,6-0 6-3,71
+ATP_2026_717_2026-03-30_0022,2026,2026-03-30,2026-717,Fayez Sarofim & Co. U.S. Men's Clay Court Championship,Clay,28,A,22,R32,3,v0dp,Adolfo Daniel Vallejo,,,PAR,,,,s0k7,Zachary Svajda,,,USA,,,,6-1 6-4,61
+ATP_2026_717_2026-03-30_0023,2026,2026-03-30,2026-717,Fayez Sarofim & Co. U.S. Men's Clay Court Championship,Clay,28,A,23,R32,3,z371,Zhizhen Zhang,,,CHN,,,,p0ht,Jack Pinnington Jones,,,GBR,,,,6-1 6-3,63
+ATP_2026_360_2026-03-31_0013,2026,2026-03-31,2026-360,Grand Prix Hassan II,Clay,28,A,13,R32,3,mq75,Kamil Majchrzak,,,POL,,,,c0c8,Juan Manuel Cerundolo,,,ARG,,,,7-6(3) 3-6 6-3,154
+ATP_2026_360_2026-03-31_0014,2026,2026-03-31,2026-360,Grand Prix Hassan II,Clay,28,A,14,R32,3,b0id,Ignacio Buse,,,PER,,,,bk40,Matteo Berrettini,,,ITA,,,,7-6(5) 6-7(2) 6-4,181
+ATP_2026_360_2026-03-31_0015,2026,2026-03-31,2026-360,Grand Prix Hassan II,Clay,28,A,15,R32,3,b0gg,Mattia Bellucci,,,ITA,,,,b0pu,Reda Bennani,,,MAR,,,,6-3 3-6 6-4,149
+ATP_2026_360_2026-03-31_0016,2026,2026-03-31,2026-360,Grand Prix Hassan II,Clay,28,A,16,R32,3,j0dz,Rafael Jodar,,,ESP,,,,l987,Dusan Lajovic,,,SRB,,,,6-3 6-4,72
+ATP_2026_360_2026-03-31_0017,2026,2026-03-31,2026-360,Grand Prix Hassan II,Clay,28,A,17,R32,3,mp20,Alexandre Muller,,,FRA,,,,c0nb,Federico Cina,,,ITA,,,,6-2 6-3,70
+ATP_2026_360_2026-03-31_0018,2026,2026-03-31,2026-360,Grand Prix Hassan II,Clay,28,A,18,R32,3,ta29,Marco Trungelliti,,,ARG,,,,r0go,Henrique Rocha,,,POR,,,,7-6(5) 6-2,96
+ATP_2026_360_2026-03-31_0019,2026,2026-03-31,2026-360,Grand Prix Hassan II,Clay,28,A,19,R32,3,u182,Camilo Ugo Carabelli,,,ARG,,,,s0gr,Timofey Skatov,,,KAZ,,,,6-7(2) 6-3 6-4,166
+ATP_2026_360_2026-03-31_0020,2026,2026-03-31,2026-360,Grand Prix Hassan II,Clay,28,A,20,R32,3,v0dz,Luca Van Assche,,,FRA,,,,g09o,Hugo Gaston,,,FRA,,,,6-4 7-6(5),146
+ATP_2026_4462_2026-03-31_0012,2026,2026-03-31,2026-4462,Tiriac Open presented by UniCredit Bank,Clay,28,A,12,R32,3,b0bi,Sebastian Baez,,,ARG,,,,g0fw,Vilius Gaubas,,,LTU,,,,6-3 6-1,80
+ATP_2026_4462_2026-03-31_0013,2026,2026-03-31,2026-4462,Tiriac Open presented by UniCredit Bank,Clay,28,A,13,R32,3,ae14,Daniel Altmaier,,,GER,,,,mo44,Pedro Martinez,,,ESP,,,,6-1 6-4,97
+ATP_2026_4462_2026-03-31_0014,2026,2026-03-31,2026-4462,Tiriac Open presented by UniCredit Bank,Clay,28,A,14,R32,3,n0bs,Mariano Navone,,,ARG,,,,o483,Christopher O'Connell,,,AUS,,,,6-4 7-6(8),121
+ATP_2026_4462_2026-03-31_0015,2026,2026-03-31,2026-4462,Tiriac Open presented by UniCredit Bank,Clay,28,A,15,R32,3,v812,Botic van de Zandschulp,,,NED,,,,m0if,Francesco Maestrelli,,,ITA,,,,6-3 6-2,70
+ATP_2026_4462_2026-03-31_0016,2026,2026-03-31,2026-4462,Tiriac Open presented by UniCredit Bank,Clay,28,A,16,R32,3,d0dw,Titouan Droguet,,,FRA,,,,bd06,Roberto Bautista Agut,,,ESP,,,,6-1 1-6 6-1,101
+ATP_2026_4462_2026-03-31_0017,2026,2026-03-31,2026-4462,Tiriac Open presented by UniCredit Bank,Clay,28,A,17,R32,3,d923,Damir Dzumhur,,,BIH,,,,j09x,Filip Cristian Jianu,,,ROU,,,,6-3 4-6 7-6(4),161
+ATP_2026_4462_2026-03-31_0018,2026,2026-03-31,2026-4462,Tiriac Open presented by UniCredit Bank,Clay,28,A,18,R32,3,m0n7,Daniel Merida,,,ESP,,,,v0am,Otto Virtanen,,,FIN,,,,7-6(4) 5-7 7-5,171
+ATP_2026_4462_2026-03-31_0019,2026,2026-03-31,2026-4462,Tiriac Open presented by UniCredit Bank,Clay,28,A,19,R32,3,mv14,Alex Molcan,,,SVK,,,,a0fc,Matteo Arnaldi,,,ITA,,,,6-3 6-1,72
+ATP_2026_4462_2026-03-31_0020,2026,2026-03-31,2026-4462,Tiriac Open presented by UniCredit Bank,Clay,28,A,20,R32,3,m0k4,Elmer Moller,,,DEN,,,,b0c0,Adrian Boitan,,,ROU,,,,6-3 7-5,101
+ATP_2026_4462_2026-03-31_0021,2026,2026-03-31,2026-4462,Tiriac Open presented by UniCredit Bank,Clay,28,A,21,R32,3,p0hw,Dino Prizmic,,,CRO,,,,bg23,Nikoloz Basilashvili,,,GEO,,,,6-4 6-2,89
+ATP_2026_4462_2026-03-31_0022,2026,2026-03-31,2026-4462,Tiriac Open presented by UniCredit Bank,Clay,28,A,22,R32,3,s0kt,Stefanos Sakellaridis,,,GRE,,,,ch12,Jan Choinski,,,GBR,,,,6-3 6-4,86
+ATP_2026_4462_2026-03-31_0023,2026,2026-03-31,2026-4462,Tiriac Open presented by UniCredit Bank,Clay,28,A,23,R32,3,s0h2,Alexander Shevchenko,,,KAZ,,,,t0jz,Radu David Turcanu,,,ROU,,,,6-2 6-4,75
+ATP_2026_717_2026-03-31_0013,2026,2026-03-31,2026-717,Fayez Sarofim & Co. U.S. Men's Clay Court Championship,Clay,28,A,13,R32,3,n0ae,Brandon Nakashima,,,USA,,,,d0dt,Martin Damm,,,USA,,,,7-6(0) 6-2,91
+ATP_2026_717_2026-03-31_0014,2026,2026-03-31,2026-717,Fayez Sarofim & Co. U.S. Men's Clay Court Championship,Clay,28,A,14,R32,3,ea24,Tomas Martin Etcheverry,,,ARG,,,,gj16,Federico Agustin Gomez,,,ARG,,,,1-6 6-1 6-4,117
+ATP_2026_717_2026-03-31_0015,2026,2026-03-31,2026-717,Fayez Sarofim & Co. U.S. Men's Clay Court Championship,Clay,28,A,15,R32,3,m0qi,Alex Michelsen,,,USA,,,,w0bh,Coleman Wong,,,HKG,,,,6-4 6-2,85
+ATP_2026_717_2026-03-31_0016,2026,2026-03-31,2026-717,Fayez Sarofim & Co. U.S. Men's Clay Court Championship,Clay,28,A,16,R32,3,b0nn,Nishesh Basavareddy,,,USA,,,,d0dp,Liam Draxl,,,CAN,,,,6-3 2-6 6-4,146
+ATP_2026_717_2026-03-31_0017,2026,2026-03-31,2026-717,Fayez Sarofim & Co. U.S. Men's Clay Court Championship,Clay,28,A,17,R32,3,h0bh,Rinky Hijikata,,,AUS,,,,k0az,Aleksandar Kovacevic,,,USA,,,,6-4 6-2,83
+ATP_2026_717_2026-03-31_0018,2026,2026-03-31,2026-717,Fayez Sarofim & Co. U.S. Men's Clay Court Championship,Clay,28,A,18,R32,3,p09z,Alexei Popyrin,,,AUS,,,,k0a3,Patrick Kypson,,,USA,,,,4-6 6-4 6-3,127
+ATP_2026_360_2026-04-01_0010,2026,2026-04-01,2026-360,Grand Prix Hassan II,Clay,28,A,10,R16,3,ta29,Marco Trungelliti,,,ARG,,,,mq75,Kamil Majchrzak,,,POL,,,,7-6(4) 6-3,107
+ATP_2026_360_2026-04-01_0011,2026,2026-04-01,2026-360,Grand Prix Hassan II,Clay,28,A,11,R16,3,h997,Yannick Hanfmann,,,GER,,,,b0qq,Karim Bennani,,,MAR,,,,6-4 6-7(3) 6-2,133
+ATP_2026_360_2026-04-01_0012,2026,2026-04-01,2026-360,Grand Prix Hassan II,Clay,28,A,12,R32,3,ki82,Vit Kopriva,,,CZE,,,,m0jf,Hamad Medjedovic,,,SRB,,,,6-7(4) 7-5 6-2,145
+ATP_2026_360_2026-04-01_0008,2026,2026-04-01,2026-360,Grand Prix Hassan II,Clay,28,A,8,R16,3,d0fj,Luciano Darderi,,,ITA,,,,b0gg,Mattia Bellucci,,,ITA,,,,6-4 6-2,79
+ATP_2026_360_2026-04-01_0009,2026,2026-04-01,2026-360,Grand Prix Hassan II,Clay,28,A,9,R16,3,mw02,Corentin Moutet,,,FRA,,,,b0d6,Taha Baadi,,,MAR,,,,6-0 6-2,65
+ATP_2026_4462_2026-04-01_0010,2026,2026-04-01,2026-4462,Tiriac Open presented by UniCredit Bank,Clay,28,A,10,R16,3,n0bs,Mariano Navone,,,ARG,,,,m0k4,Elmer Moller,,,DEN,,,,6-2 6-1,78
+ATP_2026_4462_2026-04-01_0011,2026,2026-04-01,2026-4462,Tiriac Open presented by UniCredit Bank,Clay,28,A,11,R16,3,v812,Botic van de Zandschulp,,,NED,,,,s0h2,Alexander Shevchenko,,,KAZ,,,,7-5 6-1,86
+ATP_2026_4462_2026-04-01_0008,2026,2026-04-01,2026-4462,Tiriac Open presented by UniCredit Bank,Clay,28,A,8,R16,3,mv14,Alex Molcan,,,SVK,,,,d0f6,Gabriel Diallo,,,CAN,,,,6-2 6-2,88
+ATP_2026_4462_2026-04-01_0009,2026,2026-04-01,2026-4462,Tiriac Open presented by UniCredit Bank,Clay,28,A,9,R16,3,d923,Damir Dzumhur,,,BIH,,,,bt72,Nuno Borges,,,POR,,,,7-6(1) 6-4,102
+ATP_2026_717_2026-04-01_0010,2026,2026-04-01,2026-717,Fayez Sarofim & Co. U.S. Men's Clay Court Championship,Clay,28,A,10,R16,3,ea24,Tomas Martin Etcheverry,,,ARG,,,,bi81,Alex Bolt,,,AUS,,,,6-7(5) 6-0 6-3,133
+ATP_2026_717_2026-04-01_0011,2026,2026-04-01,2026-717,Fayez Sarofim & Co. U.S. Men's Clay Court Championship,Clay,28,A,11,R16,3,t0a1,Thiago Agustin Tirante,,,ARG,,,,mk66,Mackenzie McDonald,,,USA,,,,6-2 6-0,67
+ATP_2026_717_2026-04-01_0012,2026,2026-04-01,2026-717,Fayez Sarofim & Co. U.S. Men's Clay Court Championship,Clay,28,A,12,R32,3,b0fv,Roman Andres Burruchaga,,,ARG,,,,w09e,Adam Walton,,,AUS,,,,6-2 6-3,85
+ATP_2026_717_2026-04-01_0008,2026,2026-04-01,2026-717,Fayez Sarofim & Co. U.S. Men's Clay Court Championship,Clay,28,A,8,R16,3,s0s1,Ben Shelton,,,USA,,,,z371,Zhizhen Zhang,,,CHN,,,,7-6(5) 7-6(3),113
+ATP_2026_717_2026-04-01_0009,2026,2026-04-01,2026-717,Fayez Sarofim & Co. U.S. Men's Clay Court Championship,Clay,28,A,9,R16,3,pl56,Tommy Paul,,,USA,,,,v0dp,Adolfo Daniel Vallejo,,,PAR,,,,3-6 6-4 6-4,145
+ATP_2026_360_2026-04-02_0004,2026,2026-04-02,2026-360,Grand Prix Hassan II,Clay,28,A,4,R16,3,v0dz,Luca Van Assche,,,FRA,,,,gj37,Tallon Griekspoor,,,NED,,,,6-4 1-6 6-3,124
+ATP_2026_360_2026-04-02_0005,2026,2026-04-02,2026-360,Grand Prix Hassan II,Clay,28,A,5,R16,3,j0dz,Rafael Jodar,,,ESP,,,,m0fh,Tomas Machac,,,CZE,,,,6-4 4-6 6-3,121
+ATP_2026_360_2026-04-02_0006,2026,2026-04-02,2026-360,Grand Prix Hassan II,Clay,28,A,6,R16,3,mp20,Alexandre Muller,,,FRA,,,,ki82,Vit Kopriva,,,CZE,,,,6-3 7-6(3),109
+ATP_2026_360_2026-04-02_0007,2026,2026-04-02,2026-360,Grand Prix Hassan II,Clay,28,A,7,R16,3,u182,Camilo Ugo Carabelli,,,ARG,,,,b0id,Ignacio Buse,,,PER,,,,6-3 3-6 7-5,150
+ATP_2026_4462_2026-04-02_0006,2026,2026-04-02,2026-4462,Tiriac Open presented by UniCredit Bank,Clay,28,A,6,R16,3,m0ci,Fabian Marozsan,,,HUN,,,,s0kt,Stefanos Sakellaridis,,,GRE,,,,7-6(3) 7-5,108
+ATP_2026_4462_2026-04-02_0007,2026,2026-04-02,2026-4462,Tiriac Open presented by UniCredit Bank,Clay,28,A,7,R16,3,ae14,Daniel Altmaier,,,GER,,,,p0hw,Dino Prizmic,,,CRO,,,,3-6 7-6(1) 7-6(7),198
+ATP_2026_717_2026-04-02_0004,2026,2026-04-02,2026-717,Fayez Sarofim & Co. U.S. Men's Clay Court Championship,Clay,28,A,4,R16,3,td51,Frances Tiafoe,,,USA,,,,h0bh,Rinky Hijikata,,,AUS,,,,6-4 3-6 6-2,149
+ATP_2026_717_2026-04-02_0005,2026,2026-04-02,2026-717,Fayez Sarofim & Co. U.S. Men's Clay Court Championship,Clay,28,A,5,R16,3,t0ha,Learner Tien,,,USA,,,,b0nn,Nishesh Basavareddy,,,USA,,,,6-3 3-6 6-1,121
+ATP_2026_717_2026-04-02_0006,2026,2026-04-02,2026-717,Fayez Sarofim & Co. U.S. Men's Clay Court Championship,Clay,28,A,6,R16,3,b0fv,Roman Andres Burruchaga,,,ARG,,,,n0ae,Brandon Nakashima,,,USA,,,,6-4 2-6 6-4,128
+ATP_2026_717_2026-04-02_0007,2026,2026-04-02,2026-717,Fayez Sarofim & Co. U.S. Men's Clay Court Championship,Clay,28,A,7,R16,3,p09z,Alexei Popyrin,,,AUS,,,,m0qi,Alex Michelsen,,,USA,,,,6-0 4-6 6-1,102
+ATP_2026_4462_2026-04-03_0004,2026,2026-04-03,2026-4462,Tiriac Open presented by UniCredit Bank,Clay,28,A,4,R16,3,m0n7,Daniel Merida,,,ESP,,,,me82,Adrian Mannarino,,,FRA,,,,4-6 6-2 6-2,113
+ATP_2026_4462_2026-04-03_0005,2026,2026-04-03,2026-4462,Tiriac Open presented by UniCredit Bank,Clay,28,A,5,R16,3,d0dw,Titouan Droguet,,,FRA,,,,b0bi,Sebastian Baez,,,ARG,,,,6-4 6-4,85
+ATP_2026_360_2026-04-04_0002,2026,2026-04-04,2026-360,Grand Prix Hassan II,Clay,28,A,2,SF,3,ta29,Marco Trungelliti,,,ARG,,,,d0fj,Luciano Darderi,,,ITA,,,,6-4 7-6(2),130
+ATP_2026_360_2026-04-04_0003,2026,2026-04-04,2026-360,Grand Prix Hassan II,Clay,28,A,3,SF,3,j0dz,Rafael Jodar,,,ESP,,,,u182,Camilo Ugo Carabelli,,,ARG,,,,6-2 6-1,64
+ATP_2026_4462_2026-04-04_0002,2026,2026-04-04,2026-4462,Tiriac Open presented by UniCredit Bank,Clay,28,A,2,SF,3,m0n7,Daniel Merida,,,ESP,,,,m0ci,Fabian Marozsan,,,HUN,,,,6-7(4) 6-3 6-1,129
+ATP_2026_4462_2026-04-04_0003,2026,2026-04-04,2026-4462,Tiriac Open presented by UniCredit Bank,Clay,28,A,3,SF,3,n0bs,Mariano Navone,,,ARG,,,,v812,Botic van de Zandschulp,,,NED,,,,5-7 7-6(3) 7-5,211
+ATP_2026_717_2026-04-04_0002,2026,2026-04-04,2026-717,Fayez Sarofim & Co. U.S. Men's Clay Court Championship,Clay,28,A,2,SF,3,pl56,Tommy Paul,,,USA,,,,td51,Frances Tiafoe,,,USA,,,,7-5 4-6 7-6(7),165
+ATP_2026_717_2026-04-04_0003,2026,2026-04-04,2026-717,Fayez Sarofim & Co. U.S. Men's Clay Court Championship,Clay,28,A,3,SF,3,b0fv,Roman Andres Burruchaga,,,ARG,,,,t0a1,Thiago Agustin Tirante,,,ARG,,,,6-1 6-1,62
+ATP_2026_360_2026-04-05_0001,2026,2026-04-05,2026-360,Grand Prix Hassan II,Clay,28,A,1,F,3,j0dz,Rafael Jodar,,,ESP,,,,ta29,Marco Trungelliti,,,ARG,,,,,69
+ATP_2026_410_2026-04-05_0037,2026,2026-04-05,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,37,R64,3,hh26,Ugo Humbert,,,FRA,,,,k0o4,Moise Kouame,,,FRA,,,,6-3 7-5,107
+ATP_2026_410_2026-04-05_0038,2026,2026-04-05,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,38,R64,3,mc65,Gael Monfils,,,FRA,,,,gj37,Tallon Griekspoor,,,NED,,,,6-7(7) 6-1 6-4,136
+ATP_2026_410_2026-04-05_0039,2026,2026-04-05,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,39,R64,3,n771,Cameron Norrie,,,GBR,,,,ki95,Miomir Kecmanovic,,,SRB,,,,6-2 4-6 7-6(0),168
+ATP_2026_410_2026-04-05_0040,2026,2026-04-05,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,40,R64,3,te30,Alejandro Tabilo,,,CHI,,,,f724,Marton Fucsovics,,,HUN,,,,6-4 6-3,83
+ATP_2026_4462_2026-04-05_0001,2026,2026-04-05,2026-4462,Tiriac Open presented by UniCredit Bank,Clay,28,A,1,F,3,n0bs,Mariano Navone,,,ARG,,,,m0n7,Daniel Merida,,,ESP,,,,6-2 4-6 7-5,137
+ATP_2026_717_2026-04-05_0001,2026,2026-04-05,2026-717,Fayez Sarofim & Co. U.S. Men's Clay Court Championship,Clay,28,A,1,F,3,pl56,Tommy Paul,,,USA,,,,b0fv,Roman Andres Burruchaga,,,ARG,,,,,161
+ATP_2026_410_2026-04-06_0025,2026,2026-04-06,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,25,R64,3,c0e9,Flavio Cobolli,,,ITA,,,,c0df,Francisco Comesana,,,ARG,,,,7-5 2-6 6-3,151
+ATP_2026_410_2026-04-06_0026,2026,2026-04-06,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,26,R64,3,l0bv,Jiri Lehecka,,,CZE,,,,n0am,Emilio Nava,,,USA,,,,7-6(1) 6-7(8) 6-2,182
+ATP_2026_410_2026-04-06_0027,2026,2026-04-06,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,27,R64,3,rc91,Arthur Rinderknech,,,FRA,,,,ke29,Karen Khachanov,,,RUS,,,,7-5 6-2,91
+ATP_2026_410_2026-04-06_0028,2026,2026-04-06,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,28,R64,3,re44,Andrey Rublev,,,RUS,,,,bt72,Nuno Borges,,,POR,,,,6-4 1-6 6-1,94
+ATP_2026_410_2026-04-06_0029,2026,2026-04-06,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,29,R64,3,c0au,Francisco Cerundolo,,,ARG,,,,te51,Stefanos Tsitsipas,,,GRE,,,,7-5 6-4,106
+ATP_2026_410_2026-04-06_0030,2026,2026-04-06,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,30,R64,3,b0bi,Sebastian Baez,,,ARG,,,,w367,Stan Wawrinka,,,SUI,,,,7-5 7-5,107
+ATP_2026_410_2026-04-06_0031,2026,2026-04-06,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,31,R64,3,bu13,Zizou Bergs,,,BEL,,,,me82,Adrian Mannarino,,,FRA,,,,6-4 6-3,81
+ATP_2026_410_2026-04-06_0032,2026,2026-04-06,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,32,R64,3,b0pg,Alexander Blockx,,,BEL,,,,su55,Denis Shapovalov,,,CAN,,,,6-4 4-6 6-3,106
+ATP_2026_410_2026-04-06_0033,2026,2026-04-06,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,33,R64,3,f0fv,Joao Fonseca,,,BRA,,,,d0f6,Gabriel Diallo,,,CAN,,,,6-2 6-3,86
+ATP_2026_410_2026-04-06_0034,2026,2026-04-06,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,34,R64,3,gd64,Cristian Garin,,,CHI,,,,a0fc,Matteo Arnaldi,,,ITA,,,,6-2 6-4,89
+ATP_2026_410_2026-04-06_0035,2026,2026-04-06,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,35,R64,3,m0fh,Tomas Machac,,,CZE,,,,ae14,Daniel Altmaier,,,GER,,,,6-4 1-6 6-3,139
+ATP_2026_410_2026-04-06_0036,2026,2026-04-06,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,36,R64,3,va25,Valentin Vacherot,,,MON,,,,c0c8,Juan Manuel Cerundolo,,,ARG,,,,5-7 6-2 6-1,145
+ATP_2026_410_2026-04-07_0013,2026,2026-04-07,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,13,R32,3,a0e2,Carlos Alcaraz,,,ESP,,,,b0bi,Sebastian Baez,,,ARG,,,,6-1 6-3,70
+ATP_2026_410_2026-04-07_0014,2026,2026-04-07,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,14,R32,3,s0ag,Jannik Sinner,,,ITA,,,,hh26,Ugo Humbert,,,FRA,,,,6-3 6-0,65
+ATP_2026_410_2026-04-07_0015,2026,2026-04-07,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,15,R32,3,dh58,Alex de Minaur,,,AUS,,,,n771,Cameron Norrie,,,GBR,,,,7-6(5) 2-6 6-2,145
+ATP_2026_410_2026-04-07_0016,2026,2026-04-07,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,16,R32,3,bk92,Alexander Bublik,,,KAZ,,,,mc65,Gael Monfils,,,FRA,,,,6-4 6-4,76
+ATP_2026_410_2026-04-07_0017,2026,2026-04-07,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,17,R64,3,rh16,Casper Ruud,,,NOR,,,,p09z,Alexei Popyrin,,,AUS,,,,6-3 6-4,94
+ATP_2026_410_2026-04-07_0018,2026,2026-04-07,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,18,R64,3,hb71,Hubert Hurkacz,,,POL,,,,d0fj,Luciano Darderi,,,ITA,,,,7-6(4) 5-7 6-1,138
+ATP_2026_410_2026-04-07_0019,2026,2026-04-07,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,19,R64,3,a0gc,Terence Atmane,,,FRA,,,,q02l,Ethan Quinn,,,USA,,,,6-1 6-4,62
+ATP_2026_410_2026-04-07_0020,2026,2026-04-07,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,20,R64,3,bk40,Matteo Berrettini,,,ITA,,,,bd06,Roberto Bautista Agut,,,ESP,,,,4-0 RET,23
+ATP_2026_410_2026-04-07_0021,2026,2026-04-07,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,21,R64,3,c977,Marin Cilic,,,CRO,,,,s0h2,Alexander Shevchenko,,,KAZ,,,,6-1 6-3,87
+ATP_2026_410_2026-04-07_0022,2026,2026-04-07,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,22,R64,3,ea24,Tomas Martin Etcheverry,,,ARG,,,,d875,Grigor Dimitrov,,,BUL,,,,6-4 2-6 6-3,116
+ATP_2026_410_2026-04-07_0023,2026,2026-04-07,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,23,R64,3,m0ci,Fabian Marozsan,,,HUN,,,,d923,Damir Dzumhur,,,BIH,,,,6-2 6-1,66
+ATP_2026_410_2026-04-07_0024,2026,2026-04-07,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,24,R64,3,mw02,Corentin Moutet,,,FRA,,,,mp20,Alexandre Muller,,,FRA,,,,6-4 6-1,81
+ATP_2026_410_2026-04-08_0001,2026,2026-04-08,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,1,R32,3,z355,Alexander Zverev,,,GER,,,,gd64,Cristian Garin,,,CHI,,,,4-6 6-4 7-5,171
+ATP_2026_410_2026-04-08_0010,2026,2026-04-08,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,10,R32,3,ea24,Tomas Martin Etcheverry,,,ARG,,,,a0gc,Terence Atmane,,,FRA,,,,3-6 6-3 6-2,118
+ATP_2026_410_2026-04-08_0011,2026,2026-04-08,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,11,R32,3,f0fv,Joao Fonseca,,,BRA,,,,rc91,Arthur Rinderknech,,,FRA,,,,7-5 4-6 6-3,153
+ATP_2026_410_2026-04-08_0012,2026,2026-04-08,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,12,R32,3,hb71,Hubert Hurkacz,,,POL,,,,m0ci,Fabian Marozsan,,,HUN,,,,6-2 6-3,71
+ATP_2026_410_2026-04-08_0002,2026,2026-04-08,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,2,R32,3,va25,Valentin Vacherot,,,MON,,,,m0ej,Lorenzo Musetti,,,ITA,,,,7-6(6) 7-5,129
+ATP_2026_410_2026-04-08_0003,2026,2026-04-08,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,3,R32,3,ag37,Felix Auger-Aliassime,,,CAN,,,,c977,Marin Cilic,,,CRO,,,,7-6(4) 6-3,121
+ATP_2026_410_2026-04-08_0004,2026,2026-04-08,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,4,R32,3,bk40,Matteo Berrettini,,,ITA,,,,mm58,Daniil Medvedev,,,RUS,,,,6-0 6-0,50
+ATP_2026_410_2026-04-08_0005,2026,2026-04-08,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,5,R32,3,rh16,Casper Ruud,,,NOR,,,,mw02,Corentin Moutet,,,FRA,,,,7-5 6-3,104
+ATP_2026_410_2026-04-08_0006,2026,2026-04-08,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,6,R32,3,b0pg,Alexander Blockx,,,BEL,,,,c0e9,Flavio Cobolli,,,ITA,,,,6-3 6-3,86
+ATP_2026_410_2026-04-08_0007,2026,2026-04-08,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,7,R32,3,l0bv,Jiri Lehecka,,,CZE,,,,te30,Alejandro Tabilo,,,CHI,,,,4-6 7-6(4) 6-3,160
+ATP_2026_410_2026-04-08_0008,2026,2026-04-08,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,8,R32,3,bu13,Zizou Bergs,,,BEL,,,,re44,Andrey Rublev,,,RUS,,,,6-4 6-1,77
+ATP_2026_410_2026-04-08_0009,2026,2026-04-08,2026-410,Rolex Monte-Carlo Masters,Clay,56,M,9,R32,3,m0fh,Tomas Machac,,,CZE,,,,c0au,Francisco Cerundolo,,,ARG,,,,7-6(2) 6-3,109

@@ -1,0 +1,75 @@
+{
+  "model_name": "ranked carry-forward Elo",
+  "model_version": "v2",
+  "description": "Overall plus surface-blended rolling Elo with rank-based initialization and name-based carry-forward for unranked returning players.",
+  "match_count": 24945,
+  "date_range": "2017-01-01 to 2026-12-31",
+  "surfaces": {
+    "Carpet": 8,
+    "Clay": 7420,
+    "Grass": 2546,
+    "Hard": 14918,
+    "Unknown": 53
+  },
+  "metrics": {
+    "log_loss": 0.630685,
+    "brier_score": 0.220606,
+    "favorite_accuracy": 0.638044,
+    "grade": "usable but rough"
+  },
+  "by_surface": {
+    "Carpet": {
+      "matches": 8,
+      "log_loss": 0.6173,
+      "brier_score": 0.2144,
+      "favorite_accuracy": 0.75
+    },
+    "Clay": {
+      "matches": 7420,
+      "log_loss": 0.6448,
+      "brier_score": 0.2271,
+      "favorite_accuracy": 0.6225
+    },
+    "Grass": {
+      "matches": 2546,
+      "log_loss": 0.6336,
+      "brier_score": 0.2218,
+      "favorite_accuracy": 0.6335
+    },
+    "Hard": {
+      "matches": 14918,
+      "log_loss": 0.623,
+      "brier_score": 0.2171,
+      "favorite_accuracy": 0.6463
+    },
+    "Unknown": {
+      "matches": 53,
+      "log_loss": 0.6787,
+      "brier_score": 0.2433,
+      "favorite_accuracy": 0.6792
+    }
+  },
+  "favorite_probability_buckets": {
+    "0.5-0.6": {
+      "matches": 9871,
+      "favorite_win_rate": 0.5405
+    },
+    "0.6-0.7": {
+      "matches": 7745,
+      "favorite_win_rate": 0.6368
+    },
+    "0.7-0.8": {
+      "matches": 4904,
+      "favorite_win_rate": 0.7339
+    },
+    "0.8-0.9": {
+      "matches": 2110,
+      "favorite_win_rate": 0.837
+    },
+    "0.9-1.0": {
+      "matches": 315,
+      "favorite_win_rate": 0.9016
+    }
+  },
+  "plain_english_summary": "I tested the ranked carry-forward Elo version on 24,945 matches and it graded out as 'usable but rough' with log loss 0.630685, Brier score 0.220606, and favorite accuracy 63.80%."
+}

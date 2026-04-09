@@ -1,0 +1,170 @@
+{
+  "base": {
+    "matches": 12143,
+    "log_loss": 0.615292,
+    "brier": 0.213814,
+    "acc": 0.656345
+  },
+  "top_results": [
+    {
+      "alpha10": 0.95,
+      "alpha25": 1.0,
+      "matches": 12143,
+      "log_loss": 0.615581,
+      "brier": 0.213924,
+      "acc": 0.656345
+    },
+    {
+      "alpha10": 0.95,
+      "alpha25": 0.95,
+      "matches": 12143,
+      "log_loss": 0.61565,
+      "brier": 0.213944,
+      "acc": 0.656345
+    },
+    {
+      "alpha10": 0.95,
+      "alpha25": 0.9,
+      "matches": 12143,
+      "log_loss": 0.615792,
+      "brier": 0.213992,
+      "acc": 0.656345
+    },
+    {
+      "alpha10": 0.95,
+      "alpha25": 0.85,
+      "matches": 12143,
+      "log_loss": 0.616001,
+      "brier": 0.21407,
+      "acc": 0.656345
+    },
+    {
+      "alpha10": 0.9,
+      "alpha25": 1.0,
+      "matches": 12143,
+      "log_loss": 0.616012,
+      "brier": 0.21408,
+      "acc": 0.656345
+    },
+    {
+      "alpha10": 0.9,
+      "alpha25": 0.95,
+      "matches": 12143,
+      "log_loss": 0.616081,
+      "brier": 0.214099,
+      "acc": 0.656345
+    },
+    {
+      "alpha10": 0.9,
+      "alpha25": 0.9,
+      "matches": 12143,
+      "log_loss": 0.616222,
+      "brier": 0.214148,
+      "acc": 0.656345
+    },
+    {
+      "alpha10": 0.95,
+      "alpha25": 0.8,
+      "matches": 12143,
+      "log_loss": 0.616275,
+      "brier": 0.214177,
+      "acc": 0.656345
+    },
+    {
+      "alpha10": 0.9,
+      "alpha25": 0.85,
+      "matches": 12143,
+      "log_loss": 0.616432,
+      "brier": 0.214226,
+      "acc": 0.656345
+    },
+    {
+      "alpha10": 0.85,
+      "alpha25": 1.0,
+      "matches": 12143,
+      "log_loss": 0.616561,
+      "brier": 0.214282,
+      "acc": 0.656345
+    },
+    {
+      "alpha10": 0.85,
+      "alpha25": 0.95,
+      "matches": 12143,
+      "log_loss": 0.61663,
+      "brier": 0.214301,
+      "acc": 0.656345
+    },
+    {
+      "alpha10": 0.9,
+      "alpha25": 0.8,
+      "matches": 12143,
+      "log_loss": 0.616706,
+      "brier": 0.214333,
+      "acc": 0.656345
+    },
+    {
+      "alpha10": 0.85,
+      "alpha25": 0.9,
+      "matches": 12143,
+      "log_loss": 0.616772,
+      "brier": 0.21435,
+      "acc": 0.656345
+    },
+    {
+      "alpha10": 0.85,
+      "alpha25": 0.85,
+      "matches": 12143,
+      "log_loss": 0.616982,
+      "brier": 0.214428,
+      "acc": 0.656345
+    },
+    {
+      "alpha10": 0.8,
+      "alpha25": 1.0,
+      "matches": 12143,
+      "log_loss": 0.617217,
+      "brier": 0.21453,
+      "acc": 0.656345
+    },
+    {
+      "alpha10": 0.85,
+      "alpha25": 0.8,
+      "matches": 12143,
+      "log_loss": 0.617255,
+      "brier": 0.214535,
+      "acc": 0.656345
+    },
+    {
+      "alpha10": 0.8,
+      "alpha25": 0.95,
+      "matches": 12143,
+      "log_loss": 0.617286,
+      "brier": 0.21455,
+      "acc": 0.656345
+    },
+    {
+      "alpha10": 0.8,
+      "alpha25": 0.9,
+      "matches": 12143,
+      "log_loss": 0.617428,
+      "brier": 0.214598,
+      "acc": 0.656345
+    },
+    {
+      "alpha10": 0.8,
+      "alpha25": 0.85,
+      "matches": 12143,
+      "log_loss": 0.617637,
+      "brier": 0.214676,
+      "acc": 0.656345
+    },
+    {
+      "alpha10": 0.8,
+      "alpha25": 0.8,
+      "matches": 12143,
+      "log_loss": 0.617911,
+      "brier": 0.214783,
+      "acc": 0.656345
+    }
+  ]
+}

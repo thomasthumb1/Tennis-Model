@@ -1,0 +1,29 @@
+{
+  "neutral_elo": 1200.0,
+  "profiles": {
+    "strong": {
+      "annual_decay_rate": 0.14,
+      "matches": 24945,
+      "log_loss": 0.630685,
+      "brier_score": 0.220606,
+      "favorite_accuracy": 0.638044
+    },
+    "very_strong": {
+      "annual_decay_rate": 0.2,
+      "matches": 24945,
+      "log_loss": 0.63069,
+      "brier_score": 0.220533,
+      "favorite_accuracy": 0.640088
+    },
+    "extreme": {
+      "annual_decay_rate": 0.28,
+      "matches": 24945,
+      "log_loss": 0.632035,
+      "brier_score": 0.221023,
+      "favorite_accuracy": 0.639848
+    }
+  },
+  "notes": "Boundary test for stronger age decay.",
+  "best_by_log_loss": "strong",
+  "best_by_brier_score": "very_strong"
+}

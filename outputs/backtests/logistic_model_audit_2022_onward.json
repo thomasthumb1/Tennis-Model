@@ -1,0 +1,1173 @@
+{
+  "model_name": "pure_python_logistic_regression",
+  "train_start_season": 2022,
+  "match_count": 12143,
+  "learned_model": {
+    "overall": {
+      "matches": 12143,
+      "log_loss": 0.616874,
+      "brier_score": 0.214382,
+      "favorite_accuracy": 0.654533
+    },
+    "by_surface": {
+      "Clay": {
+        "matches": 3591,
+        "log_loss": 0.618027,
+        "brier_score": 0.215207,
+        "favorite_accuracy": 0.650515
+      },
+      "Grass": {
+        "matches": 1255,
+        "log_loss": 0.622316,
+        "brier_score": 0.216692,
+        "favorite_accuracy": 0.657371
+      },
+      "Hard": {
+        "matches": 7244,
+        "log_loss": 0.615154,
+        "brier_score": 0.213499,
+        "favorite_accuracy": 0.655577
+      },
+      "Unknown": {
+        "matches": 53,
+        "log_loss": 0.644892,
+        "brier_score": 0.224426,
+        "favorite_accuracy": 0.716981
+      }
+    },
+    "by_favorite_bucket": {
+      "50-55%": {
+        "matches": 2556,
+        "log_loss": 0.691566,
+        "brier_score": 0.24921,
+        "favorite_accuracy": 0.526995
+      },
+      "55-60%": {
+        "matches": 2325,
+        "log_loss": 0.683852,
+        "brier_score": 0.245365,
+        "favorite_accuracy": 0.568172
+      },
+      "60-70%": {
+        "matches": 3770,
+        "log_loss": 0.640707,
+        "brier_score": 0.224283,
+        "favorite_accuracy": 0.659682
+      },
+      "70-80%": {
+        "matches": 2378,
+        "log_loss": 0.544136,
+        "brier_score": 0.179322,
+        "favorite_accuracy": 0.76577
+      },
+      "80-90%": {
+        "matches": 988,
+        "log_loss": 0.393348,
+        "brier_score": 0.115962,
+        "favorite_accuracy": 0.866397
+      },
+      "90%+": {
+        "matches": 126,
+        "log_loss": 0.278173,
+        "brier_score": 0.073324,
+        "favorite_accuracy": 0.920635
+      }
+    },
+    "by_tourney_level": {
+      "A": {
+        "matches": 6314,
+        "log_loss": 0.632369,
+        "brier_score": 0.221409,
+        "favorite_accuracy": 0.632404
+      },
+      "D": {
+        "matches": 688,
+        "log_loss": 0.599242,
+        "brier_score": 0.206384,
+        "favorite_accuracy": 0.678779
+      },
+      "F": {
+        "matches": 60,
+        "log_loss": 0.707603,
+        "brier_score": 0.255231,
+        "favorite_accuracy": 0.516667
+      },
+      "G": {
+        "matches": 2139,
+        "log_loss": 0.558434,
+        "brier_score": 0.187937,
+        "favorite_accuracy": 0.728845
+      },
+      "M": {
+        "matches": 2878,
+        "log_loss": 0.631376,
+        "brier_score": 0.220807,
+        "favorite_accuracy": 0.643502
+      },
+      "O": {
+        "matches": 64,
+        "log_loss": 0.493611,
+        "brier_score": 0.163672,
+        "favorite_accuracy": 0.71875
+      }
+    },
+    "by_best_of": {
+      "3": {
+        "matches": 9959,
+        "log_loss": 0.62907,
+        "brier_score": 0.219905,
+        "favorite_accuracy": 0.638819
+      },
+      "5": {
+        "matches": 2184,
+        "log_loss": 0.561256,
+        "brier_score": 0.189198,
+        "favorite_accuracy": 0.72619
+      }
+    },
+    "by_winner_rank_bucket": {
+      "1-10": {
+        "matches": 2010,
+        "log_loss": 0.326515,
+        "brier_score": 0.085188,
+        "favorite_accuracy": 0.950249
+      },
+      "101+": {
+        "matches": 2429,
+        "log_loss": 0.871647,
+        "brier_score": 0.329792,
+        "favorite_accuracy": 0.341293
+      },
+      "11-25": {
+        "matches": 2082,
+        "log_loss": 0.478756,
+        "brier_score": 0.15002,
+        "favorite_accuracy": 0.842459
+      },
+      "26-50": {
+        "matches": 2408,
+        "log_loss": 0.598086,
+        "brier_score": 0.204762,
+        "favorite_accuracy": 0.715116
+      },
+      "51-100": {
+        "matches": 3185,
+        "log_loss": 0.709325,
+        "brier_score": 0.256798,
+        "favorite_accuracy": 0.539403
+      },
+      "unranked": {
+        "matches": 29,
+        "log_loss": 0.724433,
+        "brier_score": 0.263348,
+        "favorite_accuracy": 0.517241
+      }
+    },
+    "by_loser_rank_bucket": {
+      "1-10": {
+        "matches": 721,
+        "log_loss": 1.056531,
+        "brier_score": 0.407756,
+        "favorite_accuracy": 0.217753
+      },
+      "101+": {
+        "matches": 3795,
+        "log_loss": 0.461911,
+        "brier_score": 0.144231,
+        "favorite_accuracy": 0.851383
+      },
+      "11-25": {
+        "matches": 1348,
+        "log_loss": 0.822035,
+        "brier_score": 0.308863,
+        "favorite_accuracy": 0.39095
+      },
+      "26-50": {
+        "matches": 2365,
+        "log_loss": 0.678628,
+        "brier_score": 0.243561,
+        "favorite_accuracy": 0.539958
+      },
+      "51-100": {
+        "matches": 3835,
+        "log_loss": 0.581598,
+        "brier_score": 0.198079,
+        "favorite_accuracy": 0.701173
+      },
+      "unranked": {
+        "matches": 79,
+        "log_loss": 0.411318,
+        "brier_score": 0.125175,
+        "favorite_accuracy": 0.848101
+      }
+    },
+    "by_season": {
+      "2022": {
+        "matches": 2917,
+        "log_loss": 0.609734,
+        "brier_score": 0.211022,
+        "favorite_accuracy": 0.661296
+      },
+      "2023": {
+        "matches": 2986,
+        "log_loss": 0.625015,
+        "brier_score": 0.218121,
+        "favorite_accuracy": 0.647019
+      },
+      "2024": {
+        "matches": 3076,
+        "log_loss": 0.623319,
+        "brier_score": 0.217187,
+        "favorite_accuracy": 0.646944
+      },
+      "2025": {
+        "matches": 2393,
+        "log_loss": 0.61581,
+        "brier_score": 0.214087,
+        "favorite_accuracy": 0.652737
+      },
+      "2026": {
+        "matches": 771,
+        "log_loss": 0.589941,
+        "brier_score": 0.202336,
+        "favorite_accuracy": 0.693904
+      }
+    }
+  },
+  "baseline_model": {
+    "overall": {
+      "matches": 12143,
+      "log_loss": 0.630444,
+      "brier_score": 0.220528,
+      "favorite_accuracy": 0.639792
+    },
+    "by_surface": {
+      "Clay": {
+        "matches": 3591,
+        "log_loss": 0.638839,
+        "brier_score": 0.224257,
+        "favorite_accuracy": 0.631022
+      },
+      "Grass": {
+        "matches": 1255,
+        "log_loss": 0.637045,
+        "brier_score": 0.223214,
+        "favorite_accuracy": 0.636653
+      },
+      "Hard": {
+        "matches": 7244,
+        "log_loss": 0.624727,
+        "brier_score": 0.218026,
+        "favorite_accuracy": 0.644395
+      },
+      "Unknown": {
+        "matches": 53,
+        "log_loss": 0.686592,
+        "brier_score": 0.246292,
+        "favorite_accuracy": 0.679245
+      }
+    },
+    "by_favorite_bucket": {
+      "50-55%": {
+        "matches": 2946,
+        "log_loss": 0.691655,
+        "brier_score": 0.249255,
+        "favorite_accuracy": 0.528174
+      },
+      "55-60%": {
+        "matches": 2627,
+        "log_loss": 0.679557,
+        "brier_score": 0.243238,
+        "favorite_accuracy": 0.581271
+      },
+      "60-70%": {
+        "matches": 3853,
+        "log_loss": 0.63491,
+        "brier_score": 0.221549,
+        "favorite_accuracy": 0.664677
+      },
+      "70-80%": {
+        "matches": 2020,
+        "log_loss": 0.565319,
+        "brier_score": 0.189112,
+        "favorite_accuracy": 0.744554
+      },
+      "80-90%": {
+        "matches": 639,
+        "log_loss": 0.359957,
+        "brier_score": 0.102102,
+        "favorite_accuracy": 0.887324
+      },
+      "90%+": {
+        "matches": 58,
+        "log_loss": 0.248325,
+        "brier_score": 0.063907,
+        "favorite_accuracy": 0.931034
+      }
+    },
+    "by_tourney_level": {
+      "A": {
+        "matches": 6314,
+        "log_loss": 0.646017,
+        "brier_score": 0.227524,
+        "favorite_accuracy": 0.620526
+      },
+      "D": {
+        "matches": 688,
+        "log_loss": 0.629683,
+        "brier_score": 0.220386,
+        "favorite_accuracy": 0.656977
+      },
+      "F": {
+        "matches": 60,
+        "log_loss": 0.69072,
+        "brier_score": 0.248363,
+        "favorite_accuracy": 0.533333
+      },
+      "G": {
+        "matches": 2139,
+        "log_loss": 0.57554,
+        "brier_score": 0.195705,
+        "favorite_accuracy": 0.715755
+      },
+      "M": {
+        "matches": 2878,
+        "log_loss": 0.637797,
+        "brier_score": 0.223876,
+        "favorite_accuracy": 0.622655
+      },
+      "O": {
+        "matches": 64,
+        "log_loss": 0.550066,
+        "brier_score": 0.184907,
+        "favorite_accuracy": 0.6875
+      }
+    },
+    "by_best_of": {
+      "3": {
+        "matches": 9959,
+        "log_loss": 0.642019,
+        "brier_score": 0.22576,
+        "favorite_accuracy": 0.623757
+      },
+      "5": {
+        "matches": 2184,
+        "log_loss": 0.577662,
+        "brier_score": 0.196671,
+        "favorite_accuracy": 0.712912
+      }
+    },
+    "by_winner_rank_bucket": {
+      "1-10": {
+        "matches": 2010,
+        "log_loss": 0.372158,
+        "brier_score": 0.103488,
+        "favorite_accuracy": 0.940299
+      },
+      "101+": {
+        "matches": 2429,
+        "log_loss": 0.821172,
+        "brier_score": 0.307772,
+        "favorite_accuracy": 0.404282
+      },
+      "11-25": {
+        "matches": 2082,
+        "log_loss": 0.52294,
+        "brier_score": 0.169747,
+        "favorite_accuracy": 0.805956
+      },
+      "26-50": {
+        "matches": 2408,
+        "log_loss": 0.635862,
+        "brier_score": 0.2226,
+        "favorite_accuracy": 0.650748
+      },
+      "51-100": {
+        "matches": 3185,
+        "log_loss": 0.714166,
+        "brier_score": 0.259485,
+        "favorite_accuracy": 0.511774
+      },
+      "unranked": {
+        "matches": 29,
+        "log_loss": 0.630287,
+        "brier_score": 0.220341,
+        "favorite_accuracy": 0.758621
+      }
+    },
+    "by_loser_rank_bucket": {
+      "1-10": {
+        "matches": 721,
+        "log_loss": 0.963144,
+        "brier_score": 0.371202,
+        "favorite_accuracy": 0.237171
+      },
+      "101+": {
+        "matches": 3795,
+        "log_loss": 0.527798,
+        "brier_score": 0.173694,
+        "favorite_accuracy": 0.775758
+      },
+      "11-25": {
+        "matches": 1348,
+        "log_loss": 0.778751,
+        "brier_score": 0.289478,
+        "favorite_accuracy": 0.410979
+      },
+      "26-50": {
+        "matches": 2365,
+        "log_loss": 0.659338,
+        "brier_score": 0.234274,
+        "favorite_accuracy": 0.574207
+      },
+      "51-100": {
+        "matches": 3835,
+        "log_loss": 0.600195,
+        "brier_score": 0.206126,
+        "favorite_accuracy": 0.700391
+      },
+      "unranked": {
+        "matches": 79,
+        "log_loss": 0.597725,
+        "brier_score": 0.20631,
+        "favorite_accuracy": 0.708861
+      }
+    },
+    "by_season": {
+      "2022": {
+        "matches": 2917,
+        "log_loss": 0.626994,
+        "brier_score": 0.218764,
+        "favorite_accuracy": 0.643812
+      },
+      "2023": {
+        "matches": 2986,
+        "log_loss": 0.63904,
+        "brier_score": 0.224312,
+        "favorite_accuracy": 0.631279
+      },
+      "2024": {
+        "matches": 3076,
+        "log_loss": 0.633995,
+        "brier_score": 0.222169,
+        "favorite_accuracy": 0.638166
+      },
+      "2025": {
+        "matches": 2393,
+        "log_loss": 0.625931,
+        "brier_score": 0.218804,
+        "favorite_accuracy": 0.638529
+      },
+      "2026": {
+        "matches": 771,
+        "log_loss": 0.610045,
+        "brier_score": 0.211355,
+        "favorite_accuracy": 0.667964
+      }
+    }
+  },
+  "top_coefficients_by_test_season": {
+    "2022": {
+      "rank_points_gap": 0.140127,
+      "overall_elo_gap": 0.127432,
+      "log_rank_gap": 0.12695,
+      "blended_elo_gap": 0.117754,
+      "surface_elo_gap": 0.110485,
+      "bo3_rank_points_gap": 0.077406,
+      "age_gap": -0.06728,
+      "rank_gap": 0.059304,
+      "bo3_blended_elo_gap": 0.05189,
+      "form_gap_3": 0.034255
+    },
+    "2023": {
+      "rank_points_gap": 0.138932,
+      "overall_elo_gap": 0.128658,
+      "log_rank_gap": 0.125402,
+      "blended_elo_gap": 0.116772,
+      "surface_elo_gap": 0.107923,
+      "bo3_rank_points_gap": 0.078211,
+      "age_gap": -0.071841,
+      "rank_gap": 0.064345,
+      "bo3_blended_elo_gap": 0.052486,
+      "surface_form_gap_25": 0.034991
+    },
+    "2024": {
+      "rank_points_gap": 0.137192,
+      "overall_elo_gap": 0.125281,
+      "log_rank_gap": 0.124735,
+      "blended_elo_gap": 0.114868,
+      "surface_elo_gap": 0.106384,
+      "bo3_rank_points_gap": 0.079829,
+      "age_gap": -0.06934,
+      "rank_gap": 0.063324,
+      "bo3_blended_elo_gap": 0.052647,
+      "surface_form_gap_25": 0.032913
+    },
+    "2025": {
+      "rank_points_gap": 0.132717,
+      "overall_elo_gap": 0.127829,
+      "log_rank_gap": 0.122263,
+      "blended_elo_gap": 0.115718,
+      "surface_elo_gap": 0.10617,
+      "bo3_rank_points_gap": 0.076019,
+      "age_gap": -0.072411,
+      "rank_gap": 0.057434,
+      "bo3_blended_elo_gap": 0.054555,
+      "surface_form_gap_25": 0.035452
+    },
+    "2026": {
+      "rank_points_gap": 0.135955,
+      "log_rank_gap": 0.128747,
+      "overall_elo_gap": 0.128387,
+      "blended_elo_gap": 0.118105,
+      "surface_elo_gap": 0.107982,
+      "bo3_rank_points_gap": 0.07664,
+      "age_gap": -0.069853,
+      "rank_gap": 0.058452,
+      "bo3_blended_elo_gap": 0.056405,
+      "form_gap_10": 0.031912
+    }
+  },
+  "most_overconfident_learned_predictions": [
+    {
+      "match_date": "2024-02-02",
+      "tourney_name": "Davis Cup WG1 PO: NOR vs LAT",
+      "surface": "Hard",
+      "best_of": "3",
+      "winner_name": "Casper Ruud",
+      "loser_name": "Martins Rocens",
+      "winner_rank": "11",
+      "loser_rank": "1752",
+      "score": "6-1 6-1",
+      "learned_winner_prob": 0.984732,
+      "baseline_winner_prob": 0.864583,
+      "prob_delta": 0.120149
+    },
+    {
+      "match_date": "2024-10-21",
+      "tourney_name": "Vienna",
+      "surface": "Hard",
+      "best_of": "3",
+      "winner_name": "Alexander Zverev",
+      "loser_name": "Joel Schwaerzler",
+      "winner_rank": "7",
+      "loser_rank": "1155",
+      "score": "6-2 6-2",
+      "learned_winner_prob": 0.978455,
+      "baseline_winner_prob": 0.930508,
+      "prob_delta": 0.047947
+    },
+    {
+      "match_date": "2024-09-14",
+      "tourney_name": "Davis Cup WG1 R1: SRB vs GRE",
+      "surface": "Hard",
+      "best_of": "3",
+      "winner_name": "Novak Djokovic",
+      "loser_name": "Ioannis Xilas",
+      "winner_rank": "1",
+      "loser_rank": "1284",
+      "score": "6-0 6-1",
+      "learned_winner_prob": 0.974095,
+      "baseline_winner_prob": 0.940142,
+      "prob_delta": 0.033953
+    },
+    {
+      "match_date": "2023-02-27",
+      "tourney_name": "Acapulco",
+      "surface": "Hard",
+      "best_of": "3",
+      "winner_name": "Alex De Minaur",
+      "loser_name": "Rodrigo Pacheco Mendez",
+      "winner_rank": "22",
+      "loser_rank": "1244",
+      "score": "6-1 6-2",
+      "learned_winner_prob": 0.971144,
+      "baseline_winner_prob": 0.882988,
+      "prob_delta": 0.088156
+    },
+    {
+      "match_date": "2024-07-29",
+      "tourney_name": "Paris Olympics",
+      "surface": "Clay",
+      "best_of": "3",
+      "winner_name": "Novak Djokovic",
+      "loser_name": "Matthew Ebden",
+      "winner_rank": "1",
+      "loser_rank": "970",
+      "score": "6-0 6-1",
+      "learned_winner_prob": 0.969741,
+      "baseline_winner_prob": 0.798619,
+      "prob_delta": 0.171122
+    },
+    {
+      "match_date": "2024-07-29",
+      "tourney_name": "Paris Olympics",
+      "surface": "Clay",
+      "best_of": "3",
+      "winner_name": "Jan Lennard Struff",
+      "loser_name": "Francisco Cabral",
+      "winner_rank": "25",
+      "loser_rank": "1473",
+      "score": "6-2 6-2",
+      "learned_winner_prob": 0.965814,
+      "baseline_winner_prob": 0.881312,
+      "prob_delta": 0.084502
+    },
+    {
+      "match_date": "2025-06-30",
+      "tourney_name": "Wimbledon",
+      "surface": "Grass",
+      "best_of": "5",
+      "winner_name": "Carlos Alcaraz",
+      "loser_name": "Fabio Fognini",
+      "winner_rank": "1",
+      "loser_rank": "",
+      "score": "7-5 6-7(5) 7-5 2-6 6-1",
+      "learned_winner_prob": 0.963828,
+      "baseline_winner_prob": 0.829035,
+      "prob_delta": 0.134793
+    },
+    {
+      "match_date": "2023-02-20",
+      "tourney_name": "Rio De Janeiro",
+      "surface": "Clay",
+      "best_of": "3",
+      "winner_name": "Carlos Alcaraz",
+      "loser_name": "Mateus Alves",
+      "winner_rank": "2",
+      "loser_rank": "556",
+      "score": "6-4 6-4",
+      "learned_winner_prob": 0.962285,
+      "baseline_winner_prob": 0.922263,
+      "prob_delta": 0.040022
+    },
+    {
+      "match_date": "2022-01-03",
+      "tourney_name": "Atp Cup",
+      "surface": "Hard",
+      "best_of": "3",
+      "winner_name": "Hubert Hurkacz",
+      "loser_name": "Aristotelis Thanos",
+      "winner_rank": "9",
+      "loser_rank": "1078",
+      "score": "6-1 6-2",
+      "learned_winner_prob": 0.952084,
+      "baseline_winner_prob": 0.884755,
+      "prob_delta": 0.067329
+    },
+    {
+      "match_date": "2023-02-27",
+      "tourney_name": "Acapulco",
+      "surface": "Hard",
+      "best_of": "3",
+      "winner_name": "Frances Tiafoe",
+      "loser_name": "Feliciano Lopez",
+      "winner_rank": "15",
+      "loser_rank": "1035",
+      "score": "6-2 7-6(6)",
+      "learned_winner_prob": 0.952082,
+      "baseline_winner_prob": 0.727172,
+      "prob_delta": 0.22491
+    },
+    {
+      "match_date": "2025-02-03",
+      "tourney_name": "Rotterdam",
+      "surface": "Hard",
+      "best_of": "3",
+      "winner_name": "Carlos Alcaraz",
+      "loser_name": "Andrea Vavassori",
+      "winner_rank": "1",
+      "loser_rank": "613",
+      "score": "6-2 6-1",
+      "learned_winner_prob": 0.951545,
+      "baseline_winner_prob": 0.903127,
+      "prob_delta": 0.048418
+    },
+    {
+      "match_date": "2023-08-28",
+      "tourney_name": "Us Open",
+      "surface": "Hard",
+      "best_of": "5",
+      "winner_name": "Daniil Medvedev",
+      "loser_name": "Attila Balazs",
+      "winner_rank": "3",
+      "loser_rank": "1018",
+      "score": "6-1 6-1 6-0",
+      "learned_winner_prob": 0.950586,
+      "baseline_winner_prob": 0.857649,
+      "prob_delta": 0.092937
+    },
+    {
+      "match_date": "2023-09-27",
+      "tourney_name": "Beijing",
+      "surface": "Hard",
+      "best_of": "3",
+      "winner_name": "Alejandro Davidovich Fokina",
+      "loser_name": "Yi Zhou",
+      "winner_rank": "25",
+      "loser_rank": "905",
+      "score": "6-2 6-2",
+      "learned_winner_prob": 0.94801,
+      "baseline_winner_prob": 0.864568,
+      "prob_delta": 0.083442
+    },
+    {
+      "match_date": "2025-02-17",
+      "tourney_name": "Doha",
+      "surface": "Hard",
+      "best_of": "3",
+      "winner_name": "Carlos Alcaraz",
+      "loser_name": "Luca Nardi",
+      "winner_rank": "1",
+      "loser_rank": "140",
+      "score": "6-1 4-6 6-3",
+      "learned_winner_prob": 0.946839,
+      "baseline_winner_prob": 0.909701,
+      "prob_delta": 0.037138
+    },
+    {
+      "match_date": "2023-02-27",
+      "tourney_name": "Dubai",
+      "surface": "Hard",
+      "best_of": "3",
+      "winner_name": "Daniil Medvedev",
+      "loser_name": "Matteo Arnaldi",
+      "winner_rank": "7",
+      "loser_rank": "111",
+      "score": "6-4 6-2",
+      "learned_winner_prob": 0.944984,
+      "baseline_winner_prob": 0.948628,
+      "prob_delta": -0.003644
+    }
+  ],
+  "most_overconfident_baseline_predictions": [
+    {
+      "match_date": "2023-02-27",
+      "tourney_name": "Dubai",
+      "surface": "Hard",
+      "best_of": "3",
+      "winner_name": "Daniil Medvedev",
+      "loser_name": "Matteo Arnaldi",
+      "winner_rank": "7",
+      "loser_rank": "111",
+      "score": "6-4 6-2",
+      "learned_winner_prob": 0.944984,
+      "baseline_winner_prob": 0.948628,
+      "prob_delta": -0.003644
+    },
+    {
+      "match_date": "2025-06-30",
+      "tourney_name": "Wimbledon",
+      "surface": "Grass",
+      "best_of": "5",
+      "winner_name": "Carlos Alcaraz",
+      "loser_name": "Oliver Tarvet",
+      "winner_rank": "1",
+      "loser_rank": "336",
+      "score": "6-1 6-4 6-4",
+      "learned_winner_prob": 0.912349,
+      "baseline_winner_prob": 0.947731,
+      "prob_delta": -0.035382
+    },
+    {
+      "match_date": "2024-01-15",
+      "tourney_name": "Australian Open",
+      "surface": "Hard",
+      "best_of": "5",
+      "winner_name": "Novak Djokovic",
+      "loser_name": "Dino Prizmic",
+      "winner_rank": "1",
+      "loser_rank": "178",
+      "score": "6-2 6-7(5) 6-3 6-4",
+      "learned_winner_prob": 0.911682,
+      "baseline_winner_prob": 0.943045,
+      "prob_delta": -0.031363
+    },
+    {
+      "match_date": "2025-01-12",
+      "tourney_name": "Australian Open",
+      "surface": "Hard",
+      "best_of": "5",
+      "winner_name": "Novak Djokovic",
+      "loser_name": "Jaime Faria",
+      "winner_rank": "4",
+      "loser_rank": "143",
+      "score": "6-1 6-7(4) 6-3 6-2",
+      "learned_winner_prob": 0.853245,
+      "baseline_winner_prob": 0.940408,
+      "prob_delta": -0.087163
+    },
+    {
+      "match_date": "2024-09-14",
+      "tourney_name": "Davis Cup WG1 R1: SRB vs GRE",
+      "surface": "Hard",
+      "best_of": "3",
+      "winner_name": "Novak Djokovic",
+      "loser_name": "Ioannis Xilas",
+      "winner_rank": "1",
+      "loser_rank": "1284",
+      "score": "6-0 6-1",
+      "learned_winner_prob": 0.974095,
+      "baseline_winner_prob": 0.940142,
+      "prob_delta": 0.033953
+    },
+    {
+      "match_date": "2025-01-12",
+      "tourney_name": "Australian Open",
+      "surface": "Hard",
+      "best_of": "5",
+      "winner_name": "Novak Djokovic",
+      "loser_name": "Nishesh Basavareddy",
+      "winner_rank": "4",
+      "loser_rank": "181",
+      "score": "4-6 6-3 6-4 6-2",
+      "learned_winner_prob": 0.910919,
+      "baseline_winner_prob": 0.937805,
+      "prob_delta": -0.026886
+    },
+    {
+      "match_date": "2024-07-01",
+      "tourney_name": "Wimbledon",
+      "surface": "Grass",
+      "best_of": "5",
+      "winner_name": "Novak Djokovic",
+      "loser_name": "Jacob Fearnley",
+      "winner_rank": "1",
+      "loser_rank": "645",
+      "score": "6-3 6-4 5-7 7-5",
+      "learned_winner_prob": 0.933304,
+      "baseline_winner_prob": 0.936043,
+      "prob_delta": -0.002739
+    },
+    {
+      "match_date": "2022-08-29",
+      "tourney_name": "Us Open",
+      "surface": "Hard",
+      "best_of": "5",
+      "winner_name": "Rafael Nadal",
+      "loser_name": "Rinky Hijikata",
+      "winner_rank": "3",
+      "loser_rank": "198",
+      "score": "4-6 6-2 6-3 6-3",
+      "learned_winner_prob": 0.889704,
+      "baseline_winner_prob": 0.933415,
+      "prob_delta": -0.043711
+    },
+    {
+      "match_date": "2022-08-01",
+      "tourney_name": "Los Cabos",
+      "surface": "Hard",
+      "best_of": "3",
+      "winner_name": "Daniil Medvedev",
+      "loser_name": "Rinky Hijikata",
+      "winner_rank": "1",
+      "loser_rank": "224",
+      "score": "6-4 6-3",
+      "learned_winner_prob": 0.927312,
+      "baseline_winner_prob": 0.933407,
+      "prob_delta": -0.006095
+    },
+    {
+      "match_date": "2025-01-12",
+      "tourney_name": "Australian Open",
+      "surface": "Hard",
+      "best_of": "5",
+      "winner_name": "Jannik Sinner",
+      "loser_name": "Tristan Schoolkate",
+      "winner_rank": "2",
+      "loser_rank": "116",
+      "score": "4-6 6-4 6-1 6-3",
+      "learned_winner_prob": 0.913687,
+      "baseline_winner_prob": 0.932001,
+      "prob_delta": -0.018314
+    },
+    {
+      "match_date": "2025-05-25",
+      "tourney_name": "Roland Garros",
+      "surface": "Clay",
+      "best_of": "5",
+      "winner_name": "Casper Ruud",
+      "loser_name": "Albert Ramos-Vinolas",
+      "winner_rank": "12",
+      "loser_rank": "435",
+      "score": "6-3 6-4 6-2",
+      "learned_winner_prob": 0.944901,
+      "baseline_winner_prob": 0.930738,
+      "prob_delta": 0.014163
+    },
+    {
+      "match_date": "2024-10-21",
+      "tourney_name": "Vienna",
+      "surface": "Hard",
+      "best_of": "3",
+      "winner_name": "Alexander Zverev",
+      "loser_name": "Joel Schwaerzler",
+      "winner_rank": "7",
+      "loser_rank": "1155",
+      "score": "6-2 6-2",
+      "learned_winner_prob": 0.978455,
+      "baseline_winner_prob": 0.930508,
+      "prob_delta": 0.047947
+    },
+    {
+      "match_date": "2023-04-17",
+      "tourney_name": "Banja Luka",
+      "surface": "Clay",
+      "best_of": "3",
+      "winner_name": "Novak Djokovic",
+      "loser_name": "Luca Van Assche",
+      "winner_rank": "1",
+      "loser_rank": "87",
+      "score": "6-7(4) 6-3 6-2",
+      "learned_winner_prob": 0.899364,
+      "baseline_winner_prob": 0.929046,
+      "prob_delta": -0.029682
+    },
+    {
+      "match_date": "2023-04-10",
+      "tourney_name": "Monte Carlo Masters",
+      "surface": "Clay",
+      "best_of": "3",
+      "winner_name": "Novak Djokovic",
+      "loser_name": "Ivan Gakhov",
+      "winner_rank": "1",
+      "loser_rank": "198",
+      "score": "7-6(5) 6-2",
+      "learned_winner_prob": 0.934814,
+      "baseline_winner_prob": 0.928164,
+      "prob_delta": 0.00665
+    },
+    {
+      "match_date": "2026-03-21",
+      "tourney_name": "Miami Open presented by Itau",
+      "surface": "Hard",
+      "best_of": "3",
+      "winner_name": "Jannik Sinner",
+      "loser_name": "Damir Dzumhur",
+      "winner_rank": "2",
+      "loser_rank": "81",
+      "score": "6-3 6-3",
+      "learned_winner_prob": 0.941337,
+      "baseline_winner_prob": 0.926235,
+      "prob_delta": 0.015102
+    }
+  ],
+  "most_surprising_learned_upsets": [
+    {
+      "match_date": "2025-02-03",
+      "tourney_name": "Rotterdam",
+      "surface": "Hard",
+      "best_of": "3",
+      "winner_name": "Andrea Vavassori",
+      "loser_name": "Felix Auger-Aliassime",
+      "winner_rank": "613",
+      "loser_rank": "7",
+      "score": "6-7(3) 6-4",
+      "learned_winner_prob": 0.047262,
+      "baseline_winner_prob": 0.086112,
+      "prob_delta": -0.03885
+    },
+    {
+      "match_date": "2024-02-02",
+      "tourney_name": "Davis Cup WG2 PO: CHN vs SLO",
+      "surface": "Hard",
+      "best_of": "3",
+      "winner_name": "Sebastian Dominko",
+      "loser_name": "Zhizhen Zhang",
+      "winner_rank": "1099",
+      "loser_rank": "58",
+      "score": "6-3 6-4",
+      "learned_winner_prob": 0.062625,
+      "baseline_winner_prob": 0.216405,
+      "prob_delta": -0.15378
+    },
+    {
+      "match_date": "2024-03-04",
+      "tourney_name": "Indian Wells Masters",
+      "surface": "Hard",
+      "best_of": "3",
+      "winner_name": "Luca Nardi",
+      "loser_name": "Novak Djokovic",
+      "winner_rank": "118",
+      "loser_rank": "1",
+      "score": "6-4 3-6 6-3",
+      "learned_winner_prob": 0.074448,
+      "baseline_winner_prob": 0.076447,
+      "prob_delta": -0.001999
+    },
+    {
+      "match_date": "2025-03-19",
+      "tourney_name": "ATP Masters 1000 Miami",
+      "surface": "Hard",
+      "best_of": "3",
+      "winner_name": "David Goffin",
+      "loser_name": "Carlos Alcaraz",
+      "winner_rank": "177",
+      "loser_rank": "1",
+      "score": "5-7 6-4 6-3",
+      "learned_winner_prob": 0.07497,
+      "baseline_winner_prob": 0.144308,
+      "prob_delta": -0.069338
+    },
+    {
+      "match_date": "2026-02-23",
+      "tourney_name": "Abierto Mexicano Telcel presentado por HSBC",
+      "surface": "Hard",
+      "best_of": "3",
+      "winner_name": "Patrick Kypson",
+      "loser_name": "Alex de Minaur",
+      "winner_rank": "95",
+      "loser_rank": "6",
+      "score": "6-1 6-7(4) 7-6(4)",
+      "learned_winner_prob": 0.080691,
+      "baseline_winner_prob": 0.137088,
+      "prob_delta": -0.056397
+    },
+    {
+      "match_date": "2024-02-19",
+      "tourney_name": "Rio De Janeiro",
+      "surface": "Clay",
+      "best_of": "3",
+      "winner_name": "Joao Fonseca",
+      "loser_name": "Arthur Fils",
+      "winner_rank": "727",
+      "loser_rank": "36",
+      "score": "6-0 6-4",
+      "learned_winner_prob": 0.086865,
+      "baseline_winner_prob": 0.230814,
+      "prob_delta": -0.143949
+    },
+    {
+      "match_date": "2023-10-16",
+      "tourney_name": "Tokyo",
+      "surface": "Hard",
+      "best_of": "3",
+      "winner_name": "Shintaro Mochizuki",
+      "loser_name": "Taylor Fritz",
+      "winner_rank": "215",
+      "loser_rank": "10",
+      "score": "0-6 6-4 7-6(2)",
+      "learned_winner_prob": 0.088155,
+      "baseline_winner_prob": 0.113423,
+      "prob_delta": -0.025268
+    },
+    {
+      "match_date": "2023-05-08",
+      "tourney_name": "Rome Masters",
+      "surface": "Clay",
+      "best_of": "3",
+      "winner_name": "Fabian Marozsan",
+      "loser_name": "Carlos Alcaraz",
+      "winner_rank": "135",
+      "loser_rank": "2",
+      "score": "6-3 7-6(4)",
+      "learned_winner_prob": 0.088306,
+      "baseline_winner_prob": 0.093768,
+      "prob_delta": -0.005462
+    },
+    {
+      "match_date": "2022-02-21",
+      "tourney_name": "Dubai",
+      "surface": "Hard",
+      "best_of": "3",
+      "winner_name": "Jiri Vesely",
+      "loser_name": "Novak Djokovic",
+      "winner_rank": "123",
+      "loser_rank": "1",
+      "score": "6-4 7-6(4)",
+      "learned_winner_prob": 0.089299,
+      "baseline_winner_prob": 0.11795,
+      "prob_delta": -0.028651
+    },
+    {
+      "match_date": "2024-09-14",
+      "tourney_name": "Davis Cup WG1 R1: SRB vs GRE",
+      "surface": "Hard",
+      "best_of": "3",
+      "winner_name": "Demetris Azoides",
+      "loser_name": "Dusan Lajovic",
+      "winner_rank": "1263",
+      "loser_rank": "52",
+      "score": "1-6 3-2 RET",
+      "learned_winner_prob": 0.094965,
+      "baseline_winner_prob": 0.205816,
+      "prob_delta": -0.110851
+    },
+    {
+      "match_date": "2024-10-02",
+      "tourney_name": "Shanghai Masters",
+      "surface": "Hard",
+      "best_of": "3",
+      "winner_name": "Yi Zhou",
+      "loser_name": "Yoshihito Nishioka",
+      "winner_rank": "902",
+      "loser_rank": "47",
+      "score": "2-4 RET",
+      "learned_winner_prob": 0.108234,
+      "baseline_winner_prob": 0.220529,
+      "prob_delta": -0.112295
+    },
+    {
+      "match_date": "2023-01-02",
+      "tourney_name": "Adelaide 1",
+      "surface": "Hard",
+      "best_of": "3",
+      "winner_name": "Alexei Popyrin",
+      "loser_name": "Felix Auger Aliassime",
+      "winner_rank": "120",
+      "loser_rank": "6",
+      "score": "6-4 7-6(5)",
+      "learned_winner_prob": 0.11046,
+      "baseline_winner_prob": 0.18877,
+      "prob_delta": -0.07831
+    },
+    {
+      "match_date": "2022-09-19",
+      "tourney_name": "Metz",
+      "surface": "Hard",
+      "best_of": "3",
+      "winner_name": "Stan Wawrinka",
+      "loser_name": "Daniil Medvedev",
+      "winner_rank": "284",
+      "loser_rank": "4",
+      "score": "6-4 6-7(7) 6-3",
+      "learned_winner_prob": 0.113862,
+      "baseline_winner_prob": 0.253223,
+      "prob_delta": -0.139361
+    },
+    {
+      "match_date": "2025-02-17",
+      "tourney_name": "Doha",
+      "surface": "Hard",
+      "best_of": "3",
+      "winner_name": "Matteo Berrettini",
+      "loser_name": "Novak Djokovic",
+      "winner_rank": "90",
+      "loser_rank": "4",
+      "score": "7-6(4) 6-2",
+      "learned_winner_prob": 0.115244,
+      "baseline_winner_prob": 0.175731,
+      "prob_delta": -0.060487
+    },
+    {
+      "match_date": "2022-02-21",
+      "tourney_name": "Acapulco",
+      "surface": "Hard",
+      "best_of": "3",
+      "winner_name": "Peter Gojowczyk",
+      "loser_name": "Alexander Zverev",
+      "winner_rank": "95",
+      "loser_rank": "3",
+      "score": "W/O",
+      "learned_winner_prob": 0.118392,
+      "baseline_winner_prob": 0.166616,
+      "prob_delta": -0.048224
+    }
+  ],
+  "findings": [
+    "Clay is still the weakest major surface for the learned model: clay log loss is 0.618027 vs hard at 0.615154.",
+    "The top end is still a little aggressive: in the 90%+ bucket, favorites convert at 92.06%.",
+    "The learned model adds the most value on Unknown so far, improving log loss there by 0.041700 versus the baseline.",
+    "The learned model is strongest in Grand Slams relative to ATP tour events: Slam log loss is 0.558434 vs ATP-level 0.632369."
+  ]
+}

@@ -1,0 +1,485 @@
+{
+  "model_name": "hybrid_logistic_context",
+  "match_count": 12143,
+  "train_start_season": 2022,
+  "learned_model": {
+    "overall": {
+      "matches": 12143,
+      "log_loss": 0.615292,
+      "brier_score": 0.213814,
+      "favorite_accuracy": 0.656345
+    },
+    "by_surface": {
+      "Clay": {
+        "matches": 3591,
+        "log_loss": 0.617077,
+        "brier_score": 0.214825,
+        "favorite_accuracy": 0.653578
+      },
+      "Grass": {
+        "matches": 1255,
+        "log_loss": 0.616604,
+        "brier_score": 0.214365,
+        "favorite_accuracy": 0.657371
+      },
+      "Hard": {
+        "matches": 7244,
+        "log_loss": 0.613976,
+        "brier_score": 0.213131,
+        "favorite_accuracy": 0.657234
+      },
+      "Unknown": {
+        "matches": 53,
+        "log_loss": 0.643093,
+        "brier_score": 0.225589,
+        "favorite_accuracy": 0.698113
+      }
+    },
+    "by_favorite_bucket": {
+      "50-55%": {
+        "matches": 2429,
+        "log_loss": 0.68912,
+        "brier_score": 0.247989,
+        "favorite_accuracy": 0.54755
+      },
+      "55-60%": {
+        "matches": 2252,
+        "log_loss": 0.686388,
+        "brier_score": 0.246634,
+        "favorite_accuracy": 0.554618
+      },
+      "60-70%": {
+        "matches": 3736,
+        "log_loss": 0.643676,
+        "brier_score": 0.225759,
+        "favorite_accuracy": 0.651231
+      },
+      "70-80%": {
+        "matches": 2485,
+        "log_loss": 0.557528,
+        "brier_score": 0.185449,
+        "favorite_accuracy": 0.752918
+      },
+      "80-90%": {
+        "matches": 1080,
+        "log_loss": 0.389995,
+        "brier_score": 0.114793,
+        "favorite_accuracy": 0.867593
+      },
+      "90%+": {
+        "matches": 161,
+        "log_loss": 0.251208,
+        "brier_score": 0.064024,
+        "favorite_accuracy": 0.931677
+      }
+    },
+    "by_tourney_level": {
+      "A": {
+        "matches": 6314,
+        "log_loss": 0.632367,
+        "brier_score": 0.221393,
+        "favorite_accuracy": 0.63573
+      },
+      "D": {
+        "matches": 688,
+        "log_loss": 0.596319,
+        "brier_score": 0.205573,
+        "favorite_accuracy": 0.670058
+      },
+      "F": {
+        "matches": 60,
+        "log_loss": 0.7226,
+        "brier_score": 0.261905,
+        "favorite_accuracy": 0.533333
+      },
+      "G": {
+        "matches": 2139,
+        "log_loss": 0.549562,
+        "brier_score": 0.18466,
+        "favorite_accuracy": 0.725573
+      },
+      "M": {
+        "matches": 2878,
+        "log_loss": 0.631763,
+        "brier_score": 0.220968,
+        "favorite_accuracy": 0.647672
+      },
+      "O": {
+        "matches": 64,
+        "log_loss": 0.490232,
+        "brier_score": 0.162353,
+        "favorite_accuracy": 0.734375
+      }
+    },
+    "by_best_of": {
+      "best_of_3": {
+        "matches": 9959,
+        "log_loss": 0.629072,
+        "brier_score": 0.219927,
+        "favorite_accuracy": 0.641731
+      },
+      "best_of_5": {
+        "matches": 2184,
+        "log_loss": 0.552456,
+        "brier_score": 0.185941,
+        "favorite_accuracy": 0.722985
+      }
+    },
+    "by_loser_rank_bucket": {
+      "1-10": {
+        "matches": 721,
+        "log_loss": 1.042307,
+        "brier_score": 0.401983,
+        "favorite_accuracy": 0.23301
+      },
+      "101+": {
+        "matches": 3795,
+        "log_loss": 0.448169,
+        "brier_score": 0.138811,
+        "favorite_accuracy": 0.856126
+      },
+      "11-25": {
+        "matches": 1348,
+        "log_loss": 0.821043,
+        "brier_score": 0.307823,
+        "favorite_accuracy": 0.389466
+      },
+      "26-50": {
+        "matches": 2365,
+        "log_loss": 0.686993,
+        "brier_score": 0.246947,
+        "favorite_accuracy": 0.539958
+      },
+      "51-100": {
+        "matches": 3835,
+        "log_loss": 0.588202,
+        "brier_score": 0.201058,
+        "favorite_accuracy": 0.699087
+      },
+      "unranked": {
+        "matches": 79,
+        "log_loss": 0.404091,
+        "brier_score": 0.122688,
+        "favorite_accuracy": 0.886076
+      }
+    },
+    "by_winner_rank_bucket": {
+      "1-10": {
+        "matches": 2010,
+        "log_loss": 0.329551,
+        "brier_score": 0.086858,
+        "favorite_accuracy": 0.951244
+      },
+      "101+": {
+        "matches": 2429,
+        "log_loss": 0.887732,
+        "brier_score": 0.336289,
+        "favorite_accuracy": 0.337999
+      },
+      "11-25": {
+        "matches": 2082,
+        "log_loss": 0.475195,
+        "brier_score": 0.149044,
+        "favorite_accuracy": 0.842459
+      },
+      "26-50": {
+        "matches": 2408,
+        "log_loss": 0.587538,
+        "brier_score": 0.200424,
+        "favorite_accuracy": 0.718854
+      },
+      "51-100": {
+        "matches": 3185,
+        "log_loss": 0.699244,
+        "brier_score": 0.252461,
+        "favorite_accuracy": 0.545369
+      },
+      "unranked": {
+        "matches": 29,
+        "log_loss": 0.743178,
+        "brier_score": 0.27225,
+        "favorite_accuracy": 0.517241
+      }
+    }
+  },
+  "baseline_model": {
+    "overall": {
+      "matches": 12143,
+      "log_loss": 0.630444,
+      "brier_score": 0.220528,
+      "favorite_accuracy": 0.639792
+    },
+    "by_surface": {
+      "Clay": {
+        "matches": 3591,
+        "log_loss": 0.638839,
+        "brier_score": 0.224257,
+        "favorite_accuracy": 0.631022
+      },
+      "Grass": {
+        "matches": 1255,
+        "log_loss": 0.637045,
+        "brier_score": 0.223214,
+        "favorite_accuracy": 0.636653
+      },
+      "Hard": {
+        "matches": 7244,
+        "log_loss": 0.624727,
+        "brier_score": 0.218026,
+        "favorite_accuracy": 0.644395
+      },
+      "Unknown": {
+        "matches": 53,
+        "log_loss": 0.686592,
+        "brier_score": 0.246292,
+        "favorite_accuracy": 0.679245
+      }
+    },
+    "by_favorite_bucket": {
+      "50-55%": {
+        "matches": 2946,
+        "log_loss": 0.691655,
+        "brier_score": 0.249255,
+        "favorite_accuracy": 0.528174
+      },
+      "55-60%": {
+        "matches": 2627,
+        "log_loss": 0.679557,
+        "brier_score": 0.243238,
+        "favorite_accuracy": 0.581271
+      },
+      "60-70%": {
+        "matches": 3853,
+        "log_loss": 0.63491,
+        "brier_score": 0.221549,
+        "favorite_accuracy": 0.664677
+      },
+      "70-80%": {
+        "matches": 2020,
+        "log_loss": 0.565319,
+        "brier_score": 0.189112,
+        "favorite_accuracy": 0.744554
+      },
+      "80-90%": {
+        "matches": 639,
+        "log_loss": 0.359957,
+        "brier_score": 0.102102,
+        "favorite_accuracy": 0.887324
+      },
+      "90%+": {
+        "matches": 58,
+        "log_loss": 0.248325,
+        "brier_score": 0.063907,
+        "favorite_accuracy": 0.931034
+      }
+    },
+    "by_tourney_level": {
+      "A": {
+        "matches": 6314,
+        "log_loss": 0.646017,
+        "brier_score": 0.227524,
+        "favorite_accuracy": 0.620526
+      },
+      "D": {
+        "matches": 688,
+        "log_loss": 0.629683,
+        "brier_score": 0.220386,
+        "favorite_accuracy": 0.656977
+      },
+      "F": {
+        "matches": 60,
+        "log_loss": 0.69072,
+        "brier_score": 0.248363,
+        "favorite_accuracy": 0.533333
+      },
+      "G": {
+        "matches": 2139,
+        "log_loss": 0.57554,
+        "brier_score": 0.195705,
+        "favorite_accuracy": 0.715755
+      },
+      "M": {
+        "matches": 2878,
+        "log_loss": 0.637797,
+        "brier_score": 0.223876,
+        "favorite_accuracy": 0.622655
+      },
+      "O": {
+        "matches": 64,
+        "log_loss": 0.550066,
+        "brier_score": 0.184907,
+        "favorite_accuracy": 0.6875
+      }
+    },
+    "by_best_of": {
+      "best_of_3": {
+        "matches": 9959,
+        "log_loss": 0.642019,
+        "brier_score": 0.22576,
+        "favorite_accuracy": 0.623757
+      },
+      "best_of_5": {
+        "matches": 2184,
+        "log_loss": 0.577662,
+        "brier_score": 0.196671,
+        "favorite_accuracy": 0.712912
+      }
+    },
+    "by_loser_rank_bucket": {
+      "1-10": {
+        "matches": 721,
+        "log_loss": 0.963144,
+        "brier_score": 0.371202,
+        "favorite_accuracy": 0.237171
+      },
+      "101+": {
+        "matches": 3795,
+        "log_loss": 0.527798,
+        "brier_score": 0.173694,
+        "favorite_accuracy": 0.775758
+      },
+      "11-25": {
+        "matches": 1348,
+        "log_loss": 0.778751,
+        "brier_score": 0.289478,
+        "favorite_accuracy": 0.410979
+      },
+      "26-50": {
+        "matches": 2365,
+        "log_loss": 0.659338,
+        "brier_score": 0.234274,
+        "favorite_accuracy": 0.574207
+      },
+      "51-100": {
+        "matches": 3835,
+        "log_loss": 0.600195,
+        "brier_score": 0.206126,
+        "favorite_accuracy": 0.700391
+      },
+      "unranked": {
+        "matches": 79,
+        "log_loss": 0.597725,
+        "brier_score": 0.20631,
+        "favorite_accuracy": 0.708861
+      }
+    },
+    "by_winner_rank_bucket": {
+      "1-10": {
+        "matches": 2010,
+        "log_loss": 0.372158,
+        "brier_score": 0.103488,
+        "favorite_accuracy": 0.940299
+      },
+      "101+": {
+        "matches": 2429,
+        "log_loss": 0.821172,
+        "brier_score": 0.307772,
+        "favorite_accuracy": 0.404282
+      },
+      "11-25": {
+        "matches": 2082,
+        "log_loss": 0.52294,
+        "brier_score": 0.169747,
+        "favorite_accuracy": 0.805956
+      },
+      "26-50": {
+        "matches": 2408,
+        "log_loss": 0.635862,
+        "brier_score": 0.2226,
+        "favorite_accuracy": 0.650748
+      },
+      "51-100": {
+        "matches": 3185,
+        "log_loss": 0.714166,
+        "brier_score": 0.259485,
+        "favorite_accuracy": 0.511774
+      },
+      "unranked": {
+        "matches": 29,
+        "log_loss": 0.630287,
+        "brier_score": 0.220341,
+        "favorite_accuracy": 0.758621
+      }
+    }
+  },
+  "by_season": {
+    "2022": {
+      "learned_model": {
+        "matches": 2917,
+        "log_loss": 0.607944,
+        "brier_score": 0.210489,
+        "favorite_accuracy": 0.662667
+      },
+      "baseline_model": {
+        "matches": 2917,
+        "log_loss": 0.626994,
+        "brier_score": 0.218764,
+        "favorite_accuracy": 0.643812
+      }
+    },
+    "2023": {
+      "learned_model": {
+        "matches": 2986,
+        "log_loss": 0.623709,
+        "brier_score": 0.217665,
+        "favorite_accuracy": 0.643336
+      },
+      "baseline_model": {
+        "matches": 2986,
+        "log_loss": 0.63904,
+        "brier_score": 0.224312,
+        "favorite_accuracy": 0.631279
+      }
+    },
+    "2024": {
+      "learned_model": {
+        "matches": 3076,
+        "log_loss": 0.621144,
+        "brier_score": 0.216303,
+        "favorite_accuracy": 0.653446
+      },
+      "baseline_model": {
+        "matches": 3076,
+        "log_loss": 0.633995,
+        "brier_score": 0.222169,
+        "favorite_accuracy": 0.638166
+      }
+    },
+    "2025": {
+      "learned_model": {
+        "matches": 2393,
+        "log_loss": 0.614362,
+        "brier_score": 0.21357,
+        "favorite_accuracy": 0.654827
+      },
+      "baseline_model": {
+        "matches": 2393,
+        "log_loss": 0.625931,
+        "brier_score": 0.218804,
+        "favorite_accuracy": 0.638529
+      }
+    },
+    "2026": {
+      "learned_model": {
+        "matches": 771,
+        "log_loss": 0.590031,
+        "brier_score": 0.202309,
+        "favorite_accuracy": 0.699092
+      },
+      "baseline_model": {
+        "matches": 771,
+        "log_loss": 0.610045,
+        "brier_score": 0.211355,
+        "favorite_accuracy": 0.667964
+      }
+    }
+  },
+  "findings": [
+    "Clay is still the weakest major surface: clay log loss 0.617077 vs hard 0.613976.",
+    "The top end is still a bit aggressive: in the 90%+ bucket, favorites convert at 93.17%.",
+    "The model adds the most value on Unknown, improving log loss by 0.043499 versus the Elo baseline.",
+    "Grand Slams remain the cleanest format for the model: Slam log loss 0.549562 vs ATP-level 0.632367.",
+    "Elite-upset handling is still a weak spot: when the loser rank bucket is 1-10, learned log loss is 1.042307 vs baseline 0.963144.",
+    "Elite-upset handling is still a weak spot: when the loser rank bucket is 11-25, learned log loss is 0.821043 vs baseline 0.778751."
+  ]
+}

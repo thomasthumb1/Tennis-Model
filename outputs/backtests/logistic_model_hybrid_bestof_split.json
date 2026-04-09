@@ -1,0 +1,26 @@
+{
+  "hybrid": {
+    "matches": 12143,
+    "log_loss": 0.615553,
+    "brier_score": 0.213909,
+    "favorite_accuracy": 0.653957
+  },
+  "no_bo3_model": {
+    "matches": 12143,
+    "log_loss": 0.615947,
+    "brier_score": 0.214071,
+    "favorite_accuracy": 0.653381
+  },
+  "bo3_model": {
+    "matches": 12143,
+    "log_loss": 0.616874,
+    "brier_score": 0.214382,
+    "favorite_accuracy": 0.654533
+  },
+  "baseline": {
+    "matches": 12143,
+    "log_loss": 0.630444,
+    "brier_score": 0.220528,
+    "favorite_accuracy": 0.639792
+  }
+}

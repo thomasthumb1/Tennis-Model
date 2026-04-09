@@ -1,0 +1,23 @@
+{
+  "variants": {
+    "low": {
+      "matches": 24945,
+      "log_loss": 0.629812,
+      "brier_score": 0.220229,
+      "favorite_accuracy": 0.638565
+    },
+    "medium": {
+      "matches": 24945,
+      "log_loss": 0.629352,
+      "brier_score": 0.22003,
+      "favorite_accuracy": 0.639647
+    },
+    "high": {
+      "matches": 24945,
+      "log_loss": 0.629298,
+      "brier_score": 0.220003,
+      "favorite_accuracy": 0.64093
+    }
+  },
+  "best_variant_by_log_loss": "high"
+}
