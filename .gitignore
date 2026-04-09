@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+
+# Local data and outputs that should not be versioned by default
+data/raw/
+data/interim/
+data/processed/
+models/
+outputs/
+
+# Environment files
+.env
