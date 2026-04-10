@@ -1,23 +1,23 @@
 {
   "input_rows": 24952,
-  "matched_rows": 18047,
-  "match_rate": 0.723269,
+  "matched_rows": 21079,
+  "match_rate": 0.844782,
   "by_source": {
-    "Pinnacle": 17258,
-    "Bet365": 743,
-    "Average": 46
+    "Pinnacle": 20234,
+    "Bet365": 794,
+    "Average": 51
   },
   "by_season": {
-    "2017": 1979,
-    "2018": 2149,
-    "2019": 2044,
-    "2020": 1034,
-    "2021": 2001,
-    "2022": 2105,
-    "2023": 2036,
-    "2024": 2116,
-    "2025": 1940,
-    "2026": 643
+    "2017": 2352,
+    "2018": 2458,
+    "2019": 2445,
+    "2020": 1209,
+    "2021": 2322,
+    "2022": 2461,
+    "2023": 2495,
+    "2024": 2506,
+    "2025": 2162,
+    "2026": 669
   },
   "output_path": "/Users/ethan/Desktop/Tennis Model/data/processed/atp_matches_main_draw_2017_2026_feature_table_with_market.csv"
 }

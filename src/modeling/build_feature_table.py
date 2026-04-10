@@ -23,6 +23,14 @@ RANK_BANDS = [
     ("51_100", 51, 100),
     ("101_plus", 101, None),
 ]
+TARGETED_INACTIVITY_FEATURES = [
+    "days_since_last_match_gap",
+    "days_since_last_surface_match_gap",
+    "log_days_since_last_match_gap",
+    "log_days_since_last_surface_match_gap",
+    "bo3_days_since_last_match_gap",
+]
+WINNER_MILD_INACTIVITY_SCALE = -1.0
 
 
 def parse_args() -> argparse.Namespace:
@@ -63,6 +71,71 @@ def rank_band_name(rank_value: float) -> str:
         if upper is None or rank <= upper:
             return label
     return "101_plus"
+
+
+def rank_bucket(rank_value: float) -> str:
+    rank = int(rank_value)
+    if rank <= 10:
+        return "1-10"
+    if rank <= 25:
+        return "11-25"
+    if rank <= 50:
+        return "26-50"
+    if rank <= 100:
+        return "51-100"
+    return "101+"
+
+
+def age_bucket(age_value: float) -> str:
+    if age_value < 22:
+        return "<22"
+    if age_value < 26:
+        return "22-25"
+    if age_value < 30:
+        return "26-29"
+    if age_value < 34:
+        return "30-33"
+    return "34+"
+
+
+def inactivity_bucket(days_gap: float) -> str:
+    if days_gap <= -14.0:
+        return "loser_strong"
+    if days_gap <= -5.0:
+        return "loser_mild"
+    if days_gap < 5.0:
+        return "neutral"
+    if days_gap < 14.0:
+        return "winner_mild"
+    return "winner_strong"
+
+
+def should_zero_inactivity(
+    *,
+    winner_rank: float,
+    winner_age: float,
+    surface: str,
+    best_of: str,
+    days_since_last_match_gap: float,
+) -> bool:
+    if inactivity_bucket(days_since_last_match_gap) != "winner_strong":
+        return False
+    if rank_bucket(winner_rank) == "101+":
+        return True
+    if best_of == "5":
+        return True
+    if surface in {"Grass", "Clay"}:
+        return True
+    if age_bucket(winner_age) == "<22":
+        return True
+    return False
+
+
+def scale_winner_mild_inactivity(row: dict[str, str], days_since_last_match_gap: float) -> None:
+    if inactivity_bucket(days_since_last_match_gap) != "winner_mild":
+        return
+    for feature_name in TARGETED_INACTIVITY_FEATURES:
+        row[feature_name] = f"{safe_float(row[feature_name]) * WINNER_MILD_INACTIVITY_SCALE:.6f}"
 
 
 def iso_to_date(value: str) -> datetime.date:
@@ -126,6 +199,19 @@ def feature_row(match_row: dict[str, str], context: dict[str, str]) -> dict[str,
         "bo3_days_since_last_match_gap": context["bo3_days_since_last_match_gap"],
         "bo3_matches_last_7_gap": context["bo3_matches_last_7_gap"],
     }
+
+    days_since_last_match_gap = safe_float(context["days_since_last_match_gap"])
+    scale_winner_mild_inactivity(row, days_since_last_match_gap)
+
+    if should_zero_inactivity(
+        winner_rank=winner_rank,
+        winner_age=winner_age,
+        surface=row["surface"],
+        best_of=match_row["best_of"],
+        days_since_last_match_gap=days_since_last_match_gap,
+    ):
+        for feature_name in TARGETED_INACTIVITY_FEATURES:
+            row[feature_name] = "0.000000"
 
     for window in WINDOWS:
         winner_form = safe_float(match_row.get(f"winner_form_{window}"), 0.5)

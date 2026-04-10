@@ -1,0 +1,482 @@
+{
+  "best_all": {
+    "label": "base_0.8__bo5extra_0.8",
+    "base_boost": 0.8,
+    "bo5_extra": 0.8,
+    "all": {
+      "matches": 1185,
+      "actual_win_rate": 0.837975,
+      "avg_prob": 0.797736,
+      "log_loss": 0.305685,
+      "brier": 0.090886
+    },
+    "bo3": {
+      "matches": 815,
+      "actual_win_rate": 0.806135,
+      "avg_prob": 0.772612,
+      "log_loss": 0.358101,
+      "brier": 0.109283
+    },
+    "bo5": {
+      "matches": 370,
+      "actual_win_rate": 0.908108,
+      "avg_prob": 0.853077,
+      "log_loss": 0.190227,
+      "brier": 0.050363
+    }
+  },
+  "best_bo3": {
+    "label": "base_0.8__bo5extra_0.0",
+    "base_boost": 0.8,
+    "bo5_extra": 0.0,
+    "all": {
+      "matches": 1185,
+      "actual_win_rate": 0.837975,
+      "avg_prob": 0.783762,
+      "log_loss": 0.322247,
+      "brier": 0.094871
+    },
+    "bo3": {
+      "matches": 815,
+      "actual_win_rate": 0.806135,
+      "avg_prob": 0.772612,
+      "log_loss": 0.358101,
+      "brier": 0.109283
+    },
+    "bo5": {
+      "matches": 370,
+      "actual_win_rate": 0.908108,
+      "avg_prob": 0.808322,
+      "log_loss": 0.243271,
+      "brier": 0.063125
+    }
+  },
+  "best_bo5": {
+    "label": "base_0.8__bo5extra_0.8",
+    "base_boost": 0.8,
+    "bo5_extra": 0.8,
+    "all": {
+      "matches": 1185,
+      "actual_win_rate": 0.837975,
+      "avg_prob": 0.797736,
+      "log_loss": 0.305685,
+      "brier": 0.090886
+    },
+    "bo3": {
+      "matches": 815,
+      "actual_win_rate": 0.806135,
+      "avg_prob": 0.772612,
+      "log_loss": 0.358101,
+      "brier": 0.109283
+    },
+    "bo5": {
+      "matches": 370,
+      "actual_win_rate": 0.908108,
+      "avg_prob": 0.853077,
+      "log_loss": 0.190227,
+      "brier": 0.050363
+    }
+  },
+  "results": {
+    "base_0.2__bo5extra_0.0": {
+      "base_boost": 0.2,
+      "bo5_extra": 0.0,
+      "all": {
+        "matches": 1185,
+        "actual_win_rate": 0.837975,
+        "avg_prob": 0.727052,
+        "log_loss": 0.39961,
+        "brier": 0.122207
+      },
+      "bo3": {
+        "matches": 815,
+        "actual_win_rate": 0.806135,
+        "avg_prob": 0.713995,
+        "log_loss": 0.439099,
+        "brier": 0.138595
+      },
+      "bo5": {
+        "matches": 370,
+        "actual_win_rate": 0.908108,
+        "avg_prob": 0.755812,
+        "log_loss": 0.312627,
+        "brier": 0.086108
+      }
+    },
+    "base_0.2__bo5extra_0.2": {
+      "base_boost": 0.2,
+      "bo5_extra": 0.2,
+      "all": {
+        "matches": 1185,
+        "actual_win_rate": 0.837975,
+        "avg_prob": 0.733137,
+        "log_loss": 0.391278,
+        "brier": 0.119249
+      },
+      "bo3": {
+        "matches": 815,
+        "actual_win_rate": 0.806135,
+        "avg_prob": 0.713995,
+        "log_loss": 0.439099,
+        "brier": 0.138595
+      },
+      "bo5": {
+        "matches": 370,
+        "actual_win_rate": 0.908108,
+        "avg_prob": 0.775299,
+        "log_loss": 0.285943,
+        "brier": 0.076636
+      }
+    },
+    "base_0.2__bo5extra_0.5": {
+      "base_boost": 0.2,
+      "bo5_extra": 0.5,
+      "all": {
+        "matches": 1185,
+        "actual_win_rate": 0.837975,
+        "avg_prob": 0.741097,
+        "log_loss": 0.380906,
+        "brier": 0.115901
+      },
+      "bo3": {
+        "matches": 815,
+        "actual_win_rate": 0.806135,
+        "avg_prob": 0.713995,
+        "log_loss": 0.439099,
+        "brier": 0.138595
+      },
+      "bo5": {
+        "matches": 370,
+        "actual_win_rate": 0.908108,
+        "avg_prob": 0.800795,
+        "log_loss": 0.252725,
+        "brier": 0.065914
+      }
+    },
+    "base_0.2__bo5extra_0.8": {
+      "base_boost": 0.2,
+      "bo5_extra": 0.8,
+      "all": {
+        "matches": 1185,
+        "actual_win_rate": 0.837975,
+        "avg_prob": 0.747714,
+        "log_loss": 0.372719,
+        "brier": 0.113592
+      },
+      "bo3": {
+        "matches": 815,
+        "actual_win_rate": 0.806135,
+        "avg_prob": 0.713995,
+        "log_loss": 0.439099,
+        "brier": 0.138595
+      },
+      "bo5": {
+        "matches": 370,
+        "actual_win_rate": 0.908108,
+        "avg_prob": 0.821988,
+        "log_loss": 0.226504,
+        "brier": 0.058519
+      }
+    },
+    "base_0.4__bo5extra_0.0": {
+      "base_boost": 0.4,
+      "bo5_extra": 0.0,
+      "all": {
+        "matches": 1185,
+        "actual_win_rate": 0.837975,
+        "avg_prob": 0.747923,
+        "log_loss": 0.369976,
+        "brier": 0.111079
+      },
+      "bo3": {
+        "matches": 815,
+        "actual_win_rate": 0.806135,
+        "avg_prob": 0.735494,
+        "log_loss": 0.408125,
+        "brier": 0.126716
+      },
+      "bo5": {
+        "matches": 370,
+        "actual_win_rate": 0.908108,
+        "avg_prob": 0.775299,
+        "log_loss": 0.285943,
+        "brier": 0.076636
+      }
+    },
+    "base_0.4__bo5extra_0.2": {
+      "base_boost": 0.4,
+      "bo5_extra": 0.2,
+      "all": {
+        "matches": 1185,
+        "actual_win_rate": 0.837975,
+        "avg_prob": 0.753383,
+        "log_loss": 0.362798,
+        "brier": 0.108717
+      },
+      "bo3": {
+        "matches": 815,
+        "actual_win_rate": 0.806135,
+        "avg_prob": 0.735494,
+        "log_loss": 0.408125,
+        "brier": 0.126716
+      },
+      "bo5": {
+        "matches": 370,
+        "actual_win_rate": 0.908108,
+        "avg_prob": 0.792788,
+        "log_loss": 0.262956,
+        "brier": 0.069072
+      }
+    },
+    "base_0.4__bo5extra_0.5": {
+      "base_boost": 0.4,
+      "bo5_extra": 0.5,
+      "all": {
+        "matches": 1185,
+        "actual_win_rate": 0.837975,
+        "avg_prob": 0.760438,
+        "log_loss": 0.353928,
+        "brier": 0.106094
+      },
+      "bo3": {
+        "matches": 815,
+        "actual_win_rate": 0.806135,
+        "avg_prob": 0.735494,
+        "log_loss": 0.408125,
+        "brier": 0.126716
+      },
+      "bo5": {
+        "matches": 370,
+        "actual_win_rate": 0.908108,
+        "avg_prob": 0.815381,
+        "log_loss": 0.234546,
+        "brier": 0.060671
+      }
+    },
+    "base_0.4__bo5extra_0.8": {
+      "base_boost": 0.4,
+      "bo5_extra": 0.8,
+      "all": {
+        "matches": 1185,
+        "actual_win_rate": 0.837975,
+        "avg_prob": 0.766222,
+        "log_loss": 0.346979,
+        "brier": 0.104323
+      },
+      "bo3": {
+        "matches": 815,
+        "actual_win_rate": 0.806135,
+        "avg_prob": 0.735494,
+        "log_loss": 0.408125,
+        "brier": 0.126716
+      },
+      "bo5": {
+        "matches": 370,
+        "actual_win_rate": 0.908108,
+        "avg_prob": 0.833907,
+        "log_loss": 0.212293,
+        "brier": 0.054999
+      }
+    },
+    "base_0.6__bo5extra_0.0": {
+      "base_boost": 0.6,
+      "bo5_extra": 0.0,
+      "all": {
+        "matches": 1185,
+        "actual_win_rate": 0.837975,
+        "avg_prob": 0.766826,
+        "log_loss": 0.344319,
+        "brier": 0.102059
+      },
+      "bo3": {
+        "matches": 815,
+        "actual_win_rate": 0.806135,
+        "avg_prob": 0.75504,
+        "log_loss": 0.381257,
+        "brier": 0.117035
+      },
+      "bo5": {
+        "matches": 370,
+        "actual_win_rate": 0.908108,
+        "avg_prob": 0.792788,
+        "log_loss": 0.262956,
+        "brier": 0.069072
+      }
+    },
+    "base_0.6__bo5extra_0.2": {
+      "base_boost": 0.6,
+      "bo5_extra": 0.2,
+      "all": {
+        "matches": 1185,
+        "actual_win_rate": 0.837975,
+        "avg_prob": 0.771676,
+        "log_loss": 0.338173,
+        "brier": 0.100202
+      },
+      "bo3": {
+        "matches": 815,
+        "actual_win_rate": 0.806135,
+        "avg_prob": 0.75504,
+        "log_loss": 0.381257,
+        "brier": 0.117035
+      },
+      "bo5": {
+        "matches": 370,
+        "actual_win_rate": 0.908108,
+        "avg_prob": 0.808322,
+        "log_loss": 0.243271,
+        "brier": 0.063125
+      }
+    },
+    "base_0.6__bo5extra_0.5": {
+      "base_boost": 0.6,
+      "bo5_extra": 0.5,
+      "all": {
+        "matches": 1185,
+        "actual_win_rate": 0.837975,
+        "avg_prob": 0.77787,
+        "log_loss": 0.330626,
+        "brier": 0.098177
+      },
+      "bo3": {
+        "matches": 815,
+        "actual_win_rate": 0.806135,
+        "avg_prob": 0.75504,
+        "log_loss": 0.381257,
+        "brier": 0.117035
+      },
+      "bo5": {
+        "matches": 370,
+        "actual_win_rate": 0.908108,
+        "avg_prob": 0.828157,
+        "log_loss": 0.219101,
+        "brier": 0.056638
+      }
+    },
+    "base_0.6__bo5extra_0.8": {
+      "base_boost": 0.6,
+      "bo5_extra": 0.8,
+      "all": {
+        "matches": 1185,
+        "actual_win_rate": 0.837975,
+        "avg_prob": 0.782885,
+        "log_loss": 0.324757,
+        "brier": 0.096836
+      },
+      "bo3": {
+        "matches": 815,
+        "actual_win_rate": 0.806135,
+        "avg_prob": 0.75504,
+        "log_loss": 0.381257,
+        "brier": 0.117035
+      },
+      "bo5": {
+        "matches": 370,
+        "actual_win_rate": 0.908108,
+        "avg_prob": 0.844219,
+        "log_loss": 0.200303,
+        "brier": 0.052343
+      }
+    },
+    "base_0.8__bo5extra_0.0": {
+      "base_boost": 0.8,
+      "bo5_extra": 0.0,
+      "all": {
+        "matches": 1185,
+        "actual_win_rate": 0.837975,
+        "avg_prob": 0.783762,
+        "log_loss": 0.322247,
+        "brier": 0.094871
+      },
+      "bo3": {
+        "matches": 815,
+        "actual_win_rate": 0.806135,
+        "avg_prob": 0.772612,
+        "log_loss": 0.358101,
+        "brier": 0.109283
+      },
+      "bo5": {
+        "matches": 370,
+        "actual_win_rate": 0.908108,
+        "avg_prob": 0.808322,
+        "log_loss": 0.243271,
+        "brier": 0.063125
+      }
+    },
+    "base_0.8__bo5extra_0.2": {
+      "base_boost": 0.8,
+      "bo5_extra": 0.2,
+      "all": {
+        "matches": 1185,
+        "actual_win_rate": 0.837975,
+        "avg_prob": 0.788029,
+        "log_loss": 0.317011,
+        "brier": 0.093433
+      },
+      "bo3": {
+        "matches": 815,
+        "actual_win_rate": 0.806135,
+        "avg_prob": 0.772612,
+        "log_loss": 0.358101,
+        "brier": 0.109283
+      },
+      "bo5": {
+        "matches": 370,
+        "actual_win_rate": 0.908108,
+        "avg_prob": 0.821988,
+        "log_loss": 0.226504,
+        "brier": 0.058519
+      }
+    },
+    "base_0.8__bo5extra_0.5": {
+      "base_boost": 0.8,
+      "bo5_extra": 0.5,
+      "all": {
+        "matches": 1185,
+        "actual_win_rate": 0.837975,
+        "avg_prob": 0.79342,
+        "log_loss": 0.310622,
+        "brier": 0.091889
+      },
+      "bo3": {
+        "matches": 815,
+        "actual_win_rate": 0.806135,
+        "avg_prob": 0.772612,
+        "log_loss": 0.358101,
+        "brier": 0.109283
+      },
+      "bo5": {
+        "matches": 370,
+        "actual_win_rate": 0.908108,
+        "avg_prob": 0.839254,
+        "log_loss": 0.20604,
+        "brier": 0.053576
+      }
+    },
+    "base_0.8__bo5extra_0.8": {
+      "base_boost": 0.8,
+      "bo5_extra": 0.8,
+      "all": {
+        "matches": 1185,
+        "actual_win_rate": 0.837975,
+        "avg_prob": 0.797736,
+        "log_loss": 0.305685,
+        "brier": 0.090886
+      },
+      "bo3": {
+        "matches": 815,
+        "actual_win_rate": 0.806135,
+        "avg_prob": 0.772612,
+        "log_loss": 0.358101,
+        "brier": 0.109283
+      },
+      "bo5": {
+        "matches": 370,
+        "actual_win_rate": 0.908108,
+        "avg_prob": 0.853077,
+        "log_loss": 0.190227,
+        "brier": 0.050363
+      }
+    }
+  }
+}

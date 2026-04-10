@@ -1,9 +1,5 @@
-match_date,display_day,tourney_name,surface,round,court,match_time,player_1_name,player_2_name,player_1_model_prob,market_prob_player_1,model_minus_market,market_source
-2026-04-09,"Thu, 09 April, 2026",ATP Masters 1000 Monte-Carlo,Clay,R16,,Followed By,Alexander Blockx,Alex De Minaur,0.162161,,,
-2026-04-09,"Thu, 09 April, 2026",ATP Masters 1000 Monte-Carlo,Clay,R16,,Followed By,Carlos Alcaraz,Tomas Martin Etcheverry,0.940195,,,
-2026-04-09,"Thu, 09 April, 2026",ATP Masters 1000 Monte-Carlo,Clay,R16,,Followed By,Felix Auger Aliassime,Casper Ruud,0.247567,,,
-2026-04-09,"Thu, 09 April, 2026",ATP Masters 1000 Monte-Carlo,Clay,R16,,Followed By,Jiri Lehecka,Alexander Bublik,0.539841,,,
-2026-04-09,"Thu, 09 April, 2026",ATP Masters 1000 Monte-Carlo,Clay,R16,,Followed By,Tomas Machac,Jannik Sinner,0.071271,,,
-2026-04-09,"Thu, 09 April, 2026",ATP Masters 1000 Monte-Carlo,Clay,R16,,Followed By,Valentin Vacherot,Hubert Hurkacz,0.279079,,,
-2026-04-09,"Thu, 09 April, 2026",ATP Masters 1000 Monte-Carlo,Clay,R16,Court Rainier III,Starts At 11:00 AM,Zizou Bergs,Alexander Zverev,0.057564,,,
-2026-04-09,"Thu, 09 April, 2026",ATP Masters 1000 Monte-Carlo,Clay,R16,Court des Princes,Starts At 11:00 AM,Matteo Berrettini,Joao Fonseca,0.748111,,,
+match_date,display_day,tourney_name,surface,round,court,match_time,player_1_name,player_2_name,player_1_rank,player_2_rank,player_1_model_prob,player_2_model_prob,player_1_elo_pre,player_2_elo_pre,elo_gap,market_prob_player_1,model_minus_market,market_source
+2026-04-10,"Fri, 10 April, 2026",ATP Masters 1000 Monte-Carlo,Clay,QF,,Followed By,Carlos Alcaraz,Alexander Bublik,1,11,0.861105,0.138895,1890.49,1457.63,432.861584,,,
+2026-04-10,"Fri, 10 April, 2026",ATP Masters 1000 Monte-Carlo,Clay,QF,,Followed By,Felix Auger Aliassime,Jannik Sinner,7,2,0.276353,0.723647,1510.08,1904.22,-394.141695,,,
+2026-04-10,"Fri, 10 April, 2026",ATP Masters 1000 Monte-Carlo,Clay,QF,,Followed By,Valentin Vacherot,Alex De Minaur,23,6,0.296530,0.703470,1467.31,1570.63,-103.320491,,,
+2026-04-10,"Fri, 10 April, 2026",ATP Masters 1000 Monte-Carlo,Clay,QF,Court Rainier III,Starts At 11:00 AM,Joao Fonseca,Alexander Zverev,40,3,0.245925,0.754075,1362.33,1606.26,-243.925231,,,

@@ -70,13 +70,27 @@ def normalize_player_key(name: str) -> str:
     parts = cleaned.split()
     if len(parts) == 1:
         return slugify(parts[0])
-    if len(parts[-1]) == 1:
-        last_name = slugify(" ".join(parts[:-1]))
-        first_initial = slugify(parts[-1])[:1]
-    else:
-        last_name = slugify(parts[-1])
-        first_initial = slugify(parts[0])[:1]
-    return f"{last_name}_{first_initial}"
+
+    trailing_initials = []
+    index = len(parts) - 1
+    while index >= 0 and len(parts[index]) <= 2:
+        trailing_initials.append(parts[index])
+        index -= 1
+    trailing_initials.reverse()
+
+    if trailing_initials:
+        surname_parts = parts[: len(parts) - len(trailing_initials)]
+        if not surname_parts:
+            surname_parts = parts[:1]
+        surname = slugify(" ".join(surname_parts))
+        joined_initials = "".join(slugify(part)[:1] for part in trailing_initials if slugify(part))
+        first_initial = joined_initials[:1]
+        if surname and first_initial:
+            return f"{surname}_{first_initial}"
+
+    last_name = slugify(parts[-1])
+    first_initial = slugify(parts[0])[:1]
+    return f"{last_name}_{first_initial}" if last_name and first_initial else last_name or first_initial
 
 
 def player_aliases(name: str) -> set[str]:
@@ -92,14 +106,35 @@ def player_aliases(name: str) -> set[str]:
         aliases.add(slugify(parts[0]))
         return aliases
 
-    if len(parts[-1]) == 1:
-        # Market style: "Auger Aliassime F" / "Van De Zandschulp B"
-        initial = slugify(parts[-1])[:1]
-        surname_parts = parts[:-1]
-        aliases.add(f"{slugify(' '.join(surname_parts))}_{initial}")
-        aliases.add(f"{slugify(surname_parts[-1])}_{initial}")
+    trailing_initials = []
+    index = len(parts) - 1
+    while index >= 0 and len(parts[index]) <= 2:
+        trailing_initials.append(parts[index])
+        index -= 1
+    trailing_initials.reverse()
+
+    if trailing_initials:
+        initials = [slugify(part)[:1] for part in trailing_initials if slugify(part)]
+        if not initials:
+            return aliases
+        initial_variants = set()
+        initial_variants.add(initials[0])
+        initial_variants.add("".join(initials))
+        surname_parts = parts[: len(parts) - len(trailing_initials)]
+        if not surname_parts:
+            surname_parts = parts[:1]
+        surname_variants = {
+            slugify(" ".join(surname_parts)),
+            slugify(surname_parts[-1]),
+        }
         if len(surname_parts) >= 2:
-            aliases.add(f"{slugify(' '.join(surname_parts[-2:]))}_{initial}")
+            surname_variants.add(slugify(" ".join(surname_parts[-2:])))
+        for surname in surname_variants:
+            if not surname:
+                continue
+            for initial in initial_variants:
+                if initial:
+                    aliases.add(f"{surname}_{initial}")
         return {alias for alias in aliases if alias}
 
     initials = [slugify(part)[:1] for part in parts[:-1] if slugify(part)]
@@ -238,10 +273,14 @@ def choose_market_odds(row: dict[str, str]) -> Optional[Tuple[float, float, str]
 
 
 def download_season_market_rows(season: int) -> list[MarketRow]:
-    url = f"http://tennis-data.co.uk/{season}/{season}.xlsx"
-    content = urllib.request.urlopen(url).read()
     RAW_DIR.mkdir(parents=True, exist_ok=True)
-    (RAW_DIR / f"{season}.xlsx").write_bytes(content)
+    local_path = RAW_DIR / f"{season}.xlsx"
+    if local_path.exists():
+        content = local_path.read_bytes()
+    else:
+        url = f"http://tennis-data.co.uk/{season}/{season}.xlsx"
+        content = urllib.request.urlopen(url).read()
+        local_path.write_bytes(content)
     sheet_rows = read_xlsx_rows(content)
     market_rows = []
     for row in sheet_rows:
@@ -298,7 +337,8 @@ def choose_best_match(feature_row: dict[str, str], candidates: list[MarketRow]) 
         if best is None or gap < best_gap:
             best = candidate
             best_gap = gap
-    if best is not None and best_gap is not None and best_gap <= 5:
+    max_gap = 21 if exact_tournament else 8
+    if best is not None and best_gap is not None and best_gap <= max_gap:
         return best
     return None
 

@@ -1,0 +1,127 @@
+{
+  "baseline": {
+    "scale": 1.0,
+    "heldout_log_loss": 0.615079,
+    "heldout_brier": 0.213727,
+    "heldout_favorite_accuracy": 0.655522,
+    "market_model_log_loss": 0.613062,
+    "market_model_brier": 0.212782,
+    "market_log_loss_gap": 0.029472,
+    "market_brier_gap": 0.012301,
+    "avg_model_minus_market": -0.028361,
+    "winner_mild": {
+      "matches": 792,
+      "model_log_loss": 0.49333,
+      "market_log_loss": 0.436934,
+      "log_loss_gap": 0.056396,
+      "avg_model_minus_market": -0.041783
+    },
+    "winner_strong": {
+      "matches": 1377,
+      "model_log_loss": 0.69966,
+      "market_log_loss": 0.622467,
+      "log_loss_gap": 0.077192,
+      "avg_model_minus_market": -0.048559
+    }
+  },
+  "reduce_little": {
+    "scale": 0.75,
+    "heldout_log_loss": 0.614966,
+    "heldout_brier": 0.213674,
+    "heldout_favorite_accuracy": 0.656675,
+    "market_model_log_loss": 0.612988,
+    "market_model_brier": 0.212748,
+    "market_log_loss_gap": 0.029398,
+    "market_brier_gap": 0.012267,
+    "avg_model_minus_market": -0.028566,
+    "winner_mild": {
+      "matches": 792,
+      "model_log_loss": 0.490605,
+      "market_log_loss": 0.436934,
+      "log_loss_gap": 0.053672,
+      "avg_model_minus_market": -0.04015
+    },
+    "winner_strong": {
+      "matches": 1377,
+      "model_log_loss": 0.687831,
+      "market_log_loss": 0.622467,
+      "log_loss_gap": 0.065364,
+      "avg_model_minus_market": -0.043673
+    }
+  },
+  "reduce_medium": {
+    "scale": 0.5,
+    "heldout_log_loss": 0.614951,
+    "heldout_brier": 0.21366,
+    "heldout_favorite_accuracy": 0.656345,
+    "market_model_log_loss": 0.612993,
+    "market_model_brier": 0.212747,
+    "market_log_loss_gap": 0.029403,
+    "market_brier_gap": 0.012266,
+    "avg_model_minus_market": -0.028786,
+    "winner_mild": {
+      "matches": 792,
+      "model_log_loss": 0.487898,
+      "market_log_loss": 0.436934,
+      "log_loss_gap": 0.050965,
+      "avg_model_minus_market": -0.038522
+    },
+    "winner_strong": {
+      "matches": 1377,
+      "model_log_loss": 0.676208,
+      "market_log_loss": 0.622467,
+      "log_loss_gap": 0.053741,
+      "avg_model_minus_market": -0.038757
+    }
+  },
+  "reduce_a_lot": {
+    "scale": 0.25,
+    "heldout_log_loss": 0.615037,
+    "heldout_brier": 0.213689,
+    "heldout_favorite_accuracy": 0.656098,
+    "market_model_log_loss": 0.613079,
+    "market_model_brier": 0.21278,
+    "market_log_loss_gap": 0.029489,
+    "market_brier_gap": 0.012299,
+    "avg_model_minus_market": -0.02902,
+    "winner_mild": {
+      "matches": 792,
+      "model_log_loss": 0.485209,
+      "market_log_loss": 0.436934,
+      "log_loss_gap": 0.048275,
+      "avg_model_minus_market": -0.036898
+    },
+    "winner_strong": {
+      "matches": 1377,
+      "model_log_loss": 0.664795,
+      "market_log_loss": 0.622467,
+      "log_loss_gap": 0.042328,
+      "avg_model_minus_market": -0.033814
+    }
+  },
+  "remove_completely": {
+    "scale": 0.0,
+    "heldout_log_loss": 0.615227,
+    "heldout_brier": 0.213765,
+    "heldout_favorite_accuracy": 0.656181,
+    "market_model_log_loss": 0.61325,
+    "market_model_brier": 0.212851,
+    "market_log_loss_gap": 0.02966,
+    "market_brier_gap": 0.01237,
+    "avg_model_minus_market": -0.029268,
+    "winner_mild": {
+      "matches": 792,
+      "model_log_loss": 0.482538,
+      "market_log_loss": 0.436934,
+      "log_loss_gap": 0.045604,
+      "avg_model_minus_market": -0.035279
+    },
+    "winner_strong": {
+      "matches": 1377,
+      "model_log_loss": 0.653594,
+      "market_log_loss": 0.622467,
+      "log_loss_gap": 0.031127,
+      "avg_model_minus_market": -0.02885
+    }
+  }
+}

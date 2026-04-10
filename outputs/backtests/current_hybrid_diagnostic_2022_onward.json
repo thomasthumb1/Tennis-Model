@@ -4,449 +4,449 @@
   "current_hybrid": {
     "overall": {
       "matches": 12143,
-      "log_loss": 0.615079,
-      "brier_score": 0.213727,
-      "favorite_accuracy": 0.655522
+      "log_loss": 0.550737,
+      "brier_score": 0.187929,
+      "favorite_accuracy": 0.700898
     },
     "by_surface": {
       "Clay": {
         "matches": 3591,
-        "log_loss": 0.616265,
-        "brier_score": 0.214372,
-        "favorite_accuracy": 0.652464
+        "log_loss": 0.541252,
+        "brier_score": 0.183572,
+        "favorite_accuracy": 0.714843
       },
       "Grass": {
         "matches": 1255,
-        "log_loss": 0.616444,
-        "brier_score": 0.214331,
-        "favorite_accuracy": 0.654183
+        "log_loss": 0.542378,
+        "brier_score": 0.184363,
+        "favorite_accuracy": 0.704382
       },
       "Hard": {
         "matches": 7244,
-        "log_loss": 0.614054,
-        "brier_score": 0.213215,
-        "favorite_accuracy": 0.657096
+        "log_loss": 0.556813,
+        "brier_score": 0.190655,
+        "favorite_accuracy": 0.693263
       },
       "Unknown": {
         "matches": 53,
-        "log_loss": 0.64261,
-        "brier_score": 0.225796,
-        "favorite_accuracy": 0.679245
+        "log_loss": 0.560793,
+        "brier_score": 0.195069,
+        "favorite_accuracy": 0.716981
       }
     },
     "by_best_of": {
       "3": {
         "matches": 9959,
-        "log_loss": 0.628813,
-        "brier_score": 0.219821,
-        "favorite_accuracy": 0.640727
+        "log_loss": 0.564401,
+        "brier_score": 0.193694,
+        "favorite_accuracy": 0.687418
       },
       "5": {
         "matches": 2184,
-        "log_loss": 0.552456,
-        "brier_score": 0.185941,
-        "favorite_accuracy": 0.722985
+        "log_loss": 0.488426,
+        "brier_score": 0.161643,
+        "favorite_accuracy": 0.762363
       }
     },
     "by_favorite_bucket": {
       "50-55%": {
-        "matches": 2678,
-        "log_loss": 0.690635,
-        "brier_score": 0.248745,
-        "favorite_accuracy": 0.538835
+        "matches": 2450,
+        "log_loss": 0.691677,
+        "brier_score": 0.249265,
+        "favorite_accuracy": 0.530204
       },
       "55-60%": {
-        "matches": 2337,
-        "log_loss": 0.684812,
-        "brier_score": 0.245844,
-        "favorite_accuracy": 0.563971
+        "matches": 2136,
+        "log_loss": 0.679485,
+        "brier_score": 0.243205,
+        "favorite_accuracy": 0.580524
       },
       "60-70%": {
-        "matches": 3692,
-        "log_loss": 0.634825,
-        "brier_score": 0.221504,
-        "favorite_accuracy": 0.66468
+        "matches": 3259,
+        "log_loss": 0.634514,
+        "brier_score": 0.221335,
+        "favorite_accuracy": 0.666462
       },
       "70-80%": {
-        "matches": 2397,
-        "log_loss": 0.541689,
-        "brier_score": 0.178614,
-        "favorite_accuracy": 0.763454
+        "matches": 2164,
+        "log_loss": 0.48992,
+        "brier_score": 0.155113,
+        "favorite_accuracy": 0.810998
       },
       "80-90%": {
-        "matches": 941,
-        "log_loss": 0.378966,
-        "brier_score": 0.110391,
-        "favorite_accuracy": 0.873539
+        "matches": 1315,
+        "log_loss": 0.269278,
+        "brier_score": 0.06653,
+        "favorite_accuracy": 0.936122
       },
       "90%+": {
-        "matches": 98,
-        "log_loss": 0.205832,
-        "brier_score": 0.049059,
-        "favorite_accuracy": 0.94898
+        "matches": 819,
+        "log_loss": 0.072574,
+        "brier_score": 0.008986,
+        "favorite_accuracy": 0.993895
       }
     },
     "by_tourney_level": {
       "A": {
         "matches": 6314,
-        "log_loss": 0.632587,
-        "brier_score": 0.221499,
-        "favorite_accuracy": 0.632563
+        "log_loss": 0.576634,
+        "brier_score": 0.199007,
+        "favorite_accuracy": 0.672632
       },
       "D": {
         "matches": 688,
-        "log_loss": 0.597615,
-        "brier_score": 0.206041,
-        "favorite_accuracy": 0.674419
+        "log_loss": 0.518892,
+        "brier_score": 0.17835,
+        "favorite_accuracy": 0.706395
       },
       "F": {
         "matches": 60,
-        "log_loss": 0.725117,
-        "brier_score": 0.263002,
-        "favorite_accuracy": 0.55
+        "log_loss": 0.646521,
+        "brier_score": 0.229056,
+        "favorite_accuracy": 0.6
       },
       "G": {
         "matches": 2139,
-        "log_loss": 0.549562,
-        "brier_score": 0.18466,
-        "favorite_accuracy": 0.725573
+        "log_loss": 0.486714,
+        "brier_score": 0.160982,
+        "favorite_accuracy": 0.762038
       },
       "M": {
         "matches": 2878,
-        "log_loss": 0.629883,
-        "brier_score": 0.220193,
-        "favorite_accuracy": 0.649757
+        "log_loss": 0.549694,
+        "brier_score": 0.186143,
+        "favorite_accuracy": 0.71647
       },
       "O": {
         "matches": 64,
-        "log_loss": 0.496407,
-        "brier_score": 0.164245,
-        "favorite_accuracy": 0.734375
+        "log_loss": 0.434993,
+        "brier_score": 0.140397,
+        "favorite_accuracy": 0.78125
       }
     },
     "by_winner_rank_bucket": {
       "1-10": {
         "matches": 2010,
-        "log_loss": 0.325957,
-        "brier_score": 0.084585,
-        "favorite_accuracy": 0.955224
+        "log_loss": 0.28726,
+        "brier_score": 0.073494,
+        "favorite_accuracy": 0.952736
       },
       "101+": {
         "matches": 2429,
-        "log_loss": 0.863742,
-        "brier_score": 0.326933,
-        "favorite_accuracy": 0.340881
+        "log_loss": 0.738209,
+        "brier_score": 0.27278,
+        "favorite_accuracy": 0.45739
       },
       "11-25": {
         "matches": 2082,
-        "log_loss": 0.487587,
-        "brier_score": 0.154012,
-        "favorite_accuracy": 0.846302
+        "log_loss": 0.457171,
+        "brier_score": 0.143944,
+        "favorite_accuracy": 0.836215
       },
       "26-50": {
         "matches": 2408,
-        "log_loss": 0.598166,
-        "brier_score": 0.204983,
-        "favorite_accuracy": 0.714286
+        "log_loss": 0.54906,
+        "brier_score": 0.185729,
+        "favorite_accuracy": 0.74211
       },
       "51-100": {
         "matches": 3185,
-        "log_loss": 0.702894,
-        "brier_score": 0.254017,
-        "favorite_accuracy": 0.538462
+        "log_loss": 0.635875,
+        "brier_score": 0.225607,
+        "favorite_accuracy": 0.608163
       },
       "unranked": {
         "matches": 29,
-        "log_loss": 0.73957,
-        "brier_score": 0.271059,
-        "favorite_accuracy": 0.517241
+        "log_loss": 0.616005,
+        "brier_score": 0.214963,
+        "favorite_accuracy": 0.689655
       }
     },
     "by_loser_rank_bucket": {
       "1-10": {
         "matches": 721,
-        "log_loss": 1.059153,
-        "brier_score": 0.411554,
-        "favorite_accuracy": 0.212205
+        "log_loss": 0.95026,
+        "brier_score": 0.364577,
+        "favorite_accuracy": 0.291262
       },
       "101+": {
         "matches": 3795,
-        "log_loss": 0.461562,
-        "brier_score": 0.14398,
-        "favorite_accuracy": 0.851647
+        "log_loss": 0.395506,
+        "brier_score": 0.121653,
+        "favorite_accuracy": 0.862978
       },
       "11-25": {
         "matches": 1348,
-        "log_loss": 0.803944,
-        "brier_score": 0.301007,
-        "favorite_accuracy": 0.392433
+        "log_loss": 0.71734,
+        "brier_score": 0.262299,
+        "favorite_accuracy": 0.501484
       },
       "26-50": {
         "matches": 2365,
-        "log_loss": 0.675371,
-        "brier_score": 0.241918,
-        "favorite_accuracy": 0.547569
+        "log_loss": 0.611486,
+        "brier_score": 0.21408,
+        "favorite_accuracy": 0.61649
       },
       "51-100": {
         "matches": 3835,
-        "log_loss": 0.583984,
-        "brier_score": 0.199265,
-        "favorite_accuracy": 0.699087
+        "log_loss": 0.537281,
+        "brier_score": 0.179772,
+        "favorite_accuracy": 0.735072
       },
       "unranked": {
         "matches": 79,
-        "log_loss": 0.418762,
-        "brier_score": 0.127646,
-        "favorite_accuracy": 0.886076
+        "log_loss": 0.353167,
+        "brier_score": 0.10367,
+        "favorite_accuracy": 0.924051
       }
     },
     "by_season": {
       "2022": {
         "matches": 2917,
-        "log_loss": 0.609068,
-        "brier_score": 0.2109,
-        "favorite_accuracy": 0.660267
+        "log_loss": 0.556635,
+        "brier_score": 0.190444,
+        "favorite_accuracy": 0.695235
       },
       "2023": {
         "matches": 2986,
-        "log_loss": 0.622087,
-        "brier_score": 0.216983,
-        "favorite_accuracy": 0.643001
+        "log_loss": 0.560697,
+        "brier_score": 0.192459,
+        "favorite_accuracy": 0.693905
       },
       "2024": {
         "matches": 3076,
-        "log_loss": 0.621087,
-        "brier_score": 0.216424,
-        "favorite_accuracy": 0.652146
+        "log_loss": 0.559904,
+        "brier_score": 0.191959,
+        "favorite_accuracy": 0.686931
       },
       "2025": {
         "matches": 2393,
-        "log_loss": 0.613149,
-        "brier_score": 0.212986,
-        "favorite_accuracy": 0.657752
+        "log_loss": 0.528738,
+        "brier_score": 0.178265,
+        "favorite_accuracy": 0.724196
       },
       "2026": {
         "matches": 771,
-        "log_loss": 0.592707,
-        "brier_score": 0.203356,
-        "favorite_accuracy": 0.692607
+        "log_loss": 0.521549,
+        "brier_score": 0.174794,
+        "favorite_accuracy": 0.732815
       }
     },
     "by_matchup_bucket": {
       "101_plus vs 101_plus": {
         "matches": 1086,
-        "log_loss": 0.65936,
-        "brier_score": 0.233884,
-        "favorite_accuracy": 0.60221
+        "log_loss": 0.551681,
+        "brier_score": 0.190376,
+        "favorite_accuracy": 0.684162
       },
       "101_plus vs 11_25": {
         "matches": 191,
-        "log_loss": 1.225145,
-        "brier_score": 0.488798,
-        "favorite_accuracy": 0.020942
+        "log_loss": 1.029333,
+        "brier_score": 0.400125,
+        "favorite_accuracy": 0.219895
       },
       "101_plus vs 1_5": {
         "matches": 31,
-        "log_loss": 1.711561,
-        "brier_score": 0.658692,
-        "favorite_accuracy": 0.0
+        "log_loss": 1.458172,
+        "brier_score": 0.565356,
+        "favorite_accuracy": 0.032258
       },
       "101_plus vs 26_50": {
         "matches": 382,
-        "log_loss": 1.066749,
-        "brier_score": 0.422016,
-        "favorite_accuracy": 0.052356
+        "log_loss": 0.922601,
+        "brier_score": 0.357541,
+        "favorite_accuracy": 0.201571
       },
       "101_plus vs 51_100": {
         "matches": 730,
-        "log_loss": 0.890469,
-        "brier_score": 0.34248,
-        "favorite_accuracy": 0.226027
+        "log_loss": 0.775708,
+        "brier_score": 0.289647,
+        "favorite_accuracy": 0.365753
       },
       "101_plus vs 6_10": {
         "matches": 38,
-        "log_loss": 1.547654,
-        "brier_score": 0.604827,
-        "favorite_accuracy": 0.0
+        "log_loss": 1.351116,
+        "brier_score": 0.528863,
+        "favorite_accuracy": 0.026316
       },
       "11_25 vs 101_plus": {
         "matches": 547,
-        "log_loss": 0.304352,
-        "brier_score": 0.073492,
-        "favorite_accuracy": 0.996344
+        "log_loss": 0.267534,
+        "brier_score": 0.065454,
+        "favorite_accuracy": 0.972578
       },
       "11_25 vs 11_25": {
         "matches": 241,
-        "log_loss": 0.675252,
-        "brier_score": 0.241277,
-        "favorite_accuracy": 0.576763
+        "log_loss": 0.654151,
+        "brier_score": 0.231694,
+        "favorite_accuracy": 0.60166
       },
       "11_25 vs 1_5": {
         "matches": 71,
-        "log_loss": 1.134603,
-        "brier_score": 0.456357,
-        "favorite_accuracy": 0.0
+        "log_loss": 1.081819,
+        "brier_score": 0.429607,
+        "favorite_accuracy": 0.098592
       },
       "11_25 vs 26_50": {
         "matches": 460,
-        "log_loss": 0.524313,
-        "brier_score": 0.168123,
+        "log_loss": 0.497477,
+        "brier_score": 0.157205,
         "favorite_accuracy": 0.902174
       },
       "11_25 vs 51_100": {
         "matches": 670,
-        "log_loss": 0.41041,
-        "brier_score": 0.115545,
-        "favorite_accuracy": 0.98806
+        "log_loss": 0.383102,
+        "brier_score": 0.107292,
+        "favorite_accuracy": 0.940299
       },
       "11_25 vs 6_10": {
         "matches": 93,
-        "log_loss": 0.959397,
-        "brier_score": 0.377988,
-        "favorite_accuracy": 0.010753
+        "log_loss": 0.91947,
+        "brier_score": 0.358583,
+        "favorite_accuracy": 0.129032
       },
       "1_5 vs 101_plus": {
         "matches": 161,
-        "log_loss": 0.163234,
-        "brier_score": 0.025882,
-        "favorite_accuracy": 1.0
+        "log_loss": 0.142912,
+        "brier_score": 0.025438,
+        "favorite_accuracy": 0.987578
       },
       "1_5 vs 11_25": {
         "matches": 187,
-        "log_loss": 0.34861,
-        "brier_score": 0.089382,
-        "favorite_accuracy": 1.0
+        "log_loss": 0.288087,
+        "brier_score": 0.071643,
+        "favorite_accuracy": 0.97861
       },
       "1_5 vs 1_5": {
         "matches": 78,
-        "log_loss": 0.646685,
-        "brier_score": 0.227261,
-        "favorite_accuracy": 0.653846
+        "log_loss": 0.495681,
+        "brier_score": 0.161546,
+        "favorite_accuracy": 0.730769
       },
       "1_5 vs 26_50": {
         "matches": 228,
-        "log_loss": 0.265902,
-        "brier_score": 0.057532,
-        "favorite_accuracy": 1.0
+        "log_loss": 0.218588,
+        "brier_score": 0.046478,
+        "favorite_accuracy": 0.991228
       },
       "1_5 vs 51_100": {
         "matches": 270,
-        "log_loss": 0.210428,
-        "brier_score": 0.038267,
+        "log_loss": 0.169677,
+        "brier_score": 0.029681,
         "favorite_accuracy": 1.0
       },
       "1_5 vs 6_10": {
         "matches": 75,
-        "log_loss": 0.518958,
-        "brier_score": 0.165699,
-        "favorite_accuracy": 0.893333
+        "log_loss": 0.42702,
+        "brier_score": 0.128587,
+        "favorite_accuracy": 0.906667
       },
       "26_50 vs 101_plus": {
         "matches": 772,
-        "log_loss": 0.377739,
-        "brier_score": 0.103304,
-        "favorite_accuracy": 0.992228
+        "log_loss": 0.32981,
+        "brier_score": 0.090892,
+        "favorite_accuracy": 0.96114
       },
       "26_50 vs 11_25": {
         "matches": 265,
-        "log_loss": 0.874344,
-        "brier_score": 0.337799,
-        "favorite_accuracy": 0.14717
+        "log_loss": 0.806767,
+        "brier_score": 0.305775,
+        "favorite_accuracy": 0.286792
       },
       "26_50 vs 1_5": {
         "matches": 52,
-        "log_loss": 1.342392,
-        "brier_score": 0.538831,
-        "favorite_accuracy": 0.0
+        "log_loss": 1.191073,
+        "brier_score": 0.470435,
+        "favorite_accuracy": 0.096154
       },
       "26_50 vs 26_50": {
         "matches": 427,
-        "log_loss": 0.687622,
-        "brier_score": 0.24732,
-        "favorite_accuracy": 0.559719
+        "log_loss": 0.637583,
+        "brier_score": 0.223867,
+        "favorite_accuracy": 0.620609
       },
       "26_50 vs 51_100": {
         "matches": 800,
-        "log_loss": 0.557596,
-        "brier_score": 0.184137,
-        "favorite_accuracy": 0.84375
+        "log_loss": 0.524764,
+        "brier_score": 0.170216,
+        "favorite_accuracy": 0.8625
       },
       "26_50 vs 6_10": {
         "matches": 92,
-        "log_loss": 1.169259,
-        "brier_score": 0.471698,
-        "favorite_accuracy": 0.01087
+        "log_loss": 1.08408,
+        "brier_score": 0.432719,
+        "favorite_accuracy": 0.097826
       },
       "51_100 vs 101_plus": {
         "matches": 1072,
-        "log_loss": 0.495217,
-        "brier_score": 0.156697,
-        "favorite_accuracy": 0.876866
+        "log_loss": 0.427197,
+        "brier_score": 0.13396,
+        "favorite_accuracy": 0.875
       },
       "51_100 vs 11_25": {
         "matches": 308,
-        "log_loss": 1.034466,
-        "brier_score": 0.411282,
-        "favorite_accuracy": 0.025974
+        "log_loss": 0.899055,
+        "brier_score": 0.346966,
+        "favorite_accuracy": 0.246753
       },
       "51_100 vs 1_5": {
         "matches": 39,
-        "log_loss": 1.544878,
-        "brier_score": 0.61305,
-        "favorite_accuracy": 0.0
+        "log_loss": 1.313935,
+        "brier_score": 0.513677,
+        "favorite_accuracy": 0.128205
       },
       "51_100 vs 26_50": {
         "matches": 636,
-        "log_loss": 0.808471,
-        "brier_score": 0.305999,
-        "favorite_accuracy": 0.254717
+        "log_loss": 0.738334,
+        "brier_score": 0.272194,
+        "favorite_accuracy": 0.386792
       },
       "51_100 vs 51_100": {
         "matches": 1061,
-        "log_loss": 0.680799,
-        "brier_score": 0.243887,
-        "favorite_accuracy": 0.570217
+        "log_loss": 0.648734,
+        "brier_score": 0.228788,
+        "favorite_accuracy": 0.625825
       },
       "51_100 vs 6_10": {
         "matches": 69,
-        "log_loss": 1.340045,
-        "brier_score": 0.53768,
-        "favorite_accuracy": 0.0
+        "log_loss": 1.177791,
+        "brier_score": 0.466599,
+        "favorite_accuracy": 0.115942
       },
       "6_10 vs 101_plus": {
         "matches": 236,
-        "log_loss": 0.226263,
-        "brier_score": 0.044046,
-        "favorite_accuracy": 1.0
+        "log_loss": 0.202555,
+        "brier_score": 0.040003,
+        "favorite_accuracy": 0.991525
       },
       "6_10 vs 11_25": {
         "matches": 156,
-        "log_loss": 0.458143,
-        "brier_score": 0.136811,
-        "favorite_accuracy": 0.974359
+        "log_loss": 0.436838,
+        "brier_score": 0.128357,
+        "favorite_accuracy": 0.987179
       },
       "6_10 vs 1_5": {
         "matches": 40,
-        "log_loss": 0.820321,
-        "brier_score": 0.312125,
-        "favorite_accuracy": 0.2
+        "log_loss": 0.788621,
+        "brier_score": 0.296699,
+        "favorite_accuracy": 0.3
       },
       "6_10 vs 26_50": {
         "matches": 232,
-        "log_loss": 0.34544,
-        "brier_score": 0.087293,
-        "favorite_accuracy": 0.99569
+        "log_loss": 0.31562,
+        "brier_score": 0.078024,
+        "favorite_accuracy": 0.987069
       },
       "6_10 vs 51_100": {
         "matches": 304,
-        "log_loss": 0.293887,
-        "brier_score": 0.066932,
-        "favorite_accuracy": 1.0
+        "log_loss": 0.27499,
+        "brier_score": 0.063051,
+        "favorite_accuracy": 0.980263
       },
       "6_10 vs 6_10": {
         "matches": 43,
-        "log_loss": 0.691477,
-        "brier_score": 0.249073,
+        "log_loss": 0.694311,
+        "brier_score": 0.250529,
         "favorite_accuracy": 0.581395
       }
     }
@@ -454,568 +454,607 @@
   "prior_hybrid": {
     "overall": {
       "matches": 12143,
-      "log_loss": 0.615665,
-      "brier_score": 0.213965,
-      "favorite_accuracy": 0.655275
+      "log_loss": 0.558098,
+      "brier_score": 0.1905,
+      "favorite_accuracy": 0.698262
     },
     "by_surface": {
       "Clay": {
         "matches": 3591,
-        "log_loss": 0.617657,
-        "brier_score": 0.215023,
-        "favorite_accuracy": 0.653021
+        "log_loss": 0.548446,
+        "brier_score": 0.186154,
+        "favorite_accuracy": 0.713172
       },
       "Grass": {
         "matches": 1255,
-        "log_loss": 0.616022,
-        "brier_score": 0.214171,
-        "favorite_accuracy": 0.65498
+        "log_loss": 0.550144,
+        "brier_score": 0.186925,
+        "favorite_accuracy": 0.705976
       },
       "Hard": {
         "matches": 7244,
-        "log_loss": 0.614359,
-        "brier_score": 0.21329,
-        "favorite_accuracy": 0.656267
+        "log_loss": 0.56412,
+        "brier_score": 0.193196,
+        "favorite_accuracy": 0.689398
       },
       "Unknown": {
         "matches": 53,
-        "log_loss": 0.650861,
-        "brier_score": 0.229742,
-        "favorite_accuracy": 0.679245
+        "log_loss": 0.577217,
+        "brier_score": 0.201233,
+        "favorite_accuracy": 0.716981
       }
     },
     "by_best_of": {
       "3": {
         "matches": 9959,
-        "log_loss": 0.629527,
-        "brier_score": 0.220111,
-        "favorite_accuracy": 0.640426
+        "log_loss": 0.570818,
+        "brier_score": 0.196053,
+        "favorite_accuracy": 0.684306
       },
       "5": {
         "matches": 2184,
-        "log_loss": 0.552456,
-        "brier_score": 0.185941,
-        "favorite_accuracy": 0.722985
+        "log_loss": 0.500093,
+        "brier_score": 0.165181,
+        "favorite_accuracy": 0.761905
       }
     },
     "by_favorite_bucket": {
       "50-55%": {
-        "matches": 2490,
-        "log_loss": 0.690915,
-        "brier_score": 0.248884,
-        "favorite_accuracy": 0.535743
+        "matches": 2302,
+        "log_loss": 0.692724,
+        "brier_score": 0.249787,
+        "favorite_accuracy": 0.524327
       },
       "55-60%": {
-        "matches": 2331,
-        "log_loss": 0.683272,
-        "brier_score": 0.245089,
-        "favorite_accuracy": 0.565423
+        "matches": 2134,
+        "log_loss": 0.680259,
+        "brier_score": 0.243588,
+        "favorite_accuracy": 0.578257
       },
       "60-70%": {
-        "matches": 3782,
-        "log_loss": 0.639598,
-        "brier_score": 0.223801,
-        "favorite_accuracy": 0.657589
+        "matches": 3433,
+        "log_loss": 0.632717,
+        "brier_score": 0.220448,
+        "favorite_accuracy": 0.670842
       },
       "70-80%": {
-        "matches": 2422,
-        "log_loss": 0.552041,
-        "brier_score": 0.183024,
-        "favorite_accuracy": 0.757225
+        "matches": 2308,
+        "log_loss": 0.494584,
+        "brier_score": 0.157148,
+        "favorite_accuracy": 0.807626
       },
       "80-90%": {
-        "matches": 989,
-        "log_loss": 0.378471,
-        "brier_score": 0.110281,
-        "favorite_accuracy": 0.87361
+        "matches": 1315,
+        "log_loss": 0.273386,
+        "brier_score": 0.068201,
+        "favorite_accuracy": 0.93384
       },
       "90%+": {
-        "matches": 129,
-        "log_loss": 0.252932,
-        "brier_score": 0.064985,
-        "favorite_accuracy": 0.930233
+        "matches": 651,
+        "log_loss": 0.088384,
+        "brier_score": 0.014195,
+        "favorite_accuracy": 0.987711
       }
     },
     "by_tourney_level": {
       "A": {
         "matches": 6314,
-        "log_loss": 0.632542,
-        "brier_score": 0.221432,
-        "favorite_accuracy": 0.634305
+        "log_loss": 0.581063,
+        "brier_score": 0.200686,
+        "favorite_accuracy": 0.67184
       },
       "D": {
         "matches": 688,
-        "log_loss": 0.600086,
-        "brier_score": 0.207329,
-        "favorite_accuracy": 0.659884
+        "log_loss": 0.531812,
+        "brier_score": 0.183095,
+        "favorite_accuracy": 0.699128
       },
       "F": {
         "matches": 60,
-        "log_loss": 0.722844,
-        "brier_score": 0.262023,
-        "favorite_accuracy": 0.533333
+        "log_loss": 0.665456,
+        "brier_score": 0.236674,
+        "favorite_accuracy": 0.583333
       },
       "G": {
         "matches": 2139,
-        "log_loss": 0.549562,
-        "brier_score": 0.18466,
-        "favorite_accuracy": 0.725573
+        "log_loss": 0.498626,
+        "brier_score": 0.164594,
+        "favorite_accuracy": 0.761571
       },
       "M": {
         "matches": 2878,
-        "log_loss": 0.631959,
-        "brier_score": 0.22107,
-        "favorite_accuracy": 0.648714
+        "log_loss": 0.558584,
+        "brier_score": 0.18931,
+        "favorite_accuracy": 0.709521
       },
       "O": {
         "matches": 64,
-        "log_loss": 0.494216,
-        "brier_score": 0.163462,
-        "favorite_accuracy": 0.734375
+        "log_loss": 0.440114,
+        "brier_score": 0.141375,
+        "favorite_accuracy": 0.78125
       }
     },
     "by_winner_rank_bucket": {
       "1-10": {
         "matches": 2010,
-        "log_loss": 0.33681,
-        "brier_score": 0.089567,
-        "favorite_accuracy": 0.951244
+        "log_loss": 0.330751,
+        "brier_score": 0.089095,
+        "favorite_accuracy": 0.938308
       },
       "101+": {
         "matches": 2429,
-        "log_loss": 0.877923,
-        "brier_score": 0.332508,
-        "favorite_accuracy": 0.336352
+        "log_loss": 0.758476,
+        "brier_score": 0.281393,
+        "favorite_accuracy": 0.447921
       },
       "11-25": {
         "matches": 2082,
-        "log_loss": 0.480275,
-        "brier_score": 0.151133,
-        "favorite_accuracy": 0.841018
+        "log_loss": 0.463472,
+        "brier_score": 0.146645,
+        "favorite_accuracy": 0.822286
       },
       "26-50": {
         "matches": 2408,
-        "log_loss": 0.589927,
-        "brier_score": 0.201437,
-        "favorite_accuracy": 0.718023
+        "log_loss": 0.541321,
+        "brier_score": 0.182435,
+        "favorite_accuracy": 0.741279
       },
       "51-100": {
         "matches": 3185,
-        "log_loss": 0.698863,
-        "brier_score": 0.25227,
-        "favorite_accuracy": 0.543485
+        "log_loss": 0.622989,
+        "brier_score": 0.219827,
+        "favorite_accuracy": 0.623234
       },
       "unranked": {
         "matches": 29,
-        "log_loss": 0.696594,
-        "brier_score": 0.251304,
-        "favorite_accuracy": 0.586207
+        "log_loss": 0.591688,
+        "brier_score": 0.203248,
+        "favorite_accuracy": 0.793103
       }
     },
     "by_loser_rank_bucket": {
       "1-10": {
         "matches": 721,
-        "log_loss": 1.025995,
-        "brier_score": 0.395931,
-        "favorite_accuracy": 0.237171
+        "log_loss": 0.935692,
+        "brier_score": 0.357446,
+        "favorite_accuracy": 0.294036
       },
       "101+": {
         "matches": 3795,
-        "log_loss": 0.454311,
-        "brier_score": 0.141234,
-        "favorite_accuracy": 0.851647
+        "log_loss": 0.391161,
+        "brier_score": 0.119419,
+        "favorite_accuracy": 0.867194
       },
       "11-25": {
         "matches": 1348,
-        "log_loss": 0.813435,
-        "brier_score": 0.304659,
-        "favorite_accuracy": 0.39095
+        "log_loss": 0.725374,
+        "brier_score": 0.264306,
+        "favorite_accuracy": 0.506677
       },
       "26-50": {
         "matches": 2365,
-        "log_loss": 0.685538,
-        "brier_score": 0.246311,
-        "favorite_accuracy": 0.54334
+        "log_loss": 0.626744,
+        "brier_score": 0.219751,
+        "favorite_accuracy": 0.614799
       },
       "51-100": {
         "matches": 3835,
-        "log_loss": 0.588969,
-        "brier_score": 0.201388,
-        "favorite_accuracy": 0.697784
+        "log_loss": 0.554638,
+        "brier_score": 0.186964,
+        "favorite_accuracy": 0.722034
       },
       "unranked": {
         "matches": 79,
-        "log_loss": 0.451468,
-        "brier_score": 0.141734,
-        "favorite_accuracy": 0.835443
+        "log_loss": 0.389885,
+        "brier_score": 0.118078,
+        "favorite_accuracy": 0.886076
       }
     },
     "by_season": {
       "2022": {
         "matches": 2917,
-        "log_loss": 0.608714,
-        "brier_score": 0.21076,
-        "favorite_accuracy": 0.661296
+        "log_loss": 0.564002,
+        "brier_score": 0.193223,
+        "favorite_accuracy": 0.688721
       },
       "2023": {
         "matches": 2986,
-        "log_loss": 0.624179,
-        "brier_score": 0.217886,
-        "favorite_accuracy": 0.643336
+        "log_loss": 0.570673,
+        "brier_score": 0.196217,
+        "favorite_accuracy": 0.689886
       },
       "2024": {
         "matches": 3076,
-        "log_loss": 0.62059,
-        "brier_score": 0.216096,
-        "favorite_accuracy": 0.65117
+        "log_loss": 0.566659,
+        "brier_score": 0.194115,
+        "favorite_accuracy": 0.688557
       },
       "2025": {
         "matches": 2393,
-        "log_loss": 0.615233,
-        "brier_score": 0.213937,
-        "favorite_accuracy": 0.653155
+        "log_loss": 0.534877,
+        "brier_score": 0.18024,
+        "favorite_accuracy": 0.721688
       },
       "2026": {
         "matches": 771,
-        "log_loss": 0.590681,
-        "brier_score": 0.202489,
-        "favorite_accuracy": 0.701686
+        "log_loss": 0.524967,
+        "brier_score": 0.175486,
+        "favorite_accuracy": 0.732815
       }
     },
     "by_matchup_bucket": {
       "101_plus vs 101_plus": {
         "matches": 1086,
-        "log_loss": 0.660837,
-        "brier_score": 0.234606,
-        "favorite_accuracy": 0.592081
+        "log_loss": 0.560329,
+        "brier_score": 0.193625,
+        "favorite_accuracy": 0.680479
       },
       "101_plus vs 11_25": {
         "matches": 191,
-        "log_loss": 1.254347,
-        "brier_score": 0.499256,
-        "favorite_accuracy": 0.026178
+        "log_loss": 1.024526,
+        "brier_score": 0.396756,
+        "favorite_accuracy": 0.230366
       },
       "101_plus vs 1_5": {
         "matches": 31,
-        "log_loss": 1.779729,
-        "brier_score": 0.676954,
-        "favorite_accuracy": 0.0
+        "log_loss": 1.468719,
+        "brier_score": 0.566606,
+        "favorite_accuracy": 0.032258
       },
       "101_plus vs 26_50": {
         "matches": 382,
-        "log_loss": 1.058941,
-        "brier_score": 0.417274,
-        "favorite_accuracy": 0.08377
+        "log_loss": 0.92319,
+        "brier_score": 0.356839,
+        "favorite_accuracy": 0.222513
       },
       "101_plus vs 51_100": {
         "matches": 730,
-        "log_loss": 0.92517,
-        "brier_score": 0.357529,
-        "favorite_accuracy": 0.210959
+        "log_loss": 0.829535,
+        "brier_score": 0.314257,
+        "favorite_accuracy": 0.327397
       },
       "101_plus vs 6_10": {
         "matches": 38,
-        "log_loss": 1.5886,
-        "brier_score": 0.616519,
-        "favorite_accuracy": 0.0
+        "log_loss": 1.356465,
+        "brier_score": 0.527766,
+        "favorite_accuracy": 0.078947
       },
       "11_25 vs 101_plus": {
         "matches": 547,
-        "log_loss": 0.294217,
-        "brier_score": 0.070021,
-        "favorite_accuracy": 0.996344
+        "log_loss": 0.26991,
+        "brier_score": 0.06662,
+        "favorite_accuracy": 0.968921
       },
       "11_25 vs 11_25": {
         "matches": 241,
-        "log_loss": 0.675957,
-        "brier_score": 0.241645,
-        "favorite_accuracy": 0.560166
+        "log_loss": 0.662097,
+        "brier_score": 0.235279,
+        "favorite_accuracy": 0.585062
       },
       "11_25 vs 1_5": {
         "matches": 71,
-        "log_loss": 1.065056,
-        "brier_score": 0.424939,
-        "favorite_accuracy": 0.0
+        "log_loss": 1.028707,
+        "brier_score": 0.406906,
+        "favorite_accuracy": 0.056338
       },
       "11_25 vs 26_50": {
         "matches": 460,
-        "log_loss": 0.527559,
-        "brier_score": 0.170014,
-        "favorite_accuracy": 0.869565
+        "log_loss": 0.509188,
+        "brier_score": 0.162654,
+        "favorite_accuracy": 0.856522
       },
       "11_25 vs 51_100": {
         "matches": 670,
-        "log_loss": 0.411946,
-        "brier_score": 0.116654,
-        "favorite_accuracy": 0.980597
+        "log_loss": 0.404652,
+        "brier_score": 0.116446,
+        "favorite_accuracy": 0.931343
       },
       "11_25 vs 6_10": {
         "matches": 93,
-        "log_loss": 0.879477,
-        "brier_score": 0.339622,
-        "favorite_accuracy": 0.150538
+        "log_loss": 0.853351,
+        "brier_score": 0.32733,
+        "favorite_accuracy": 0.204301
       },
       "1_5 vs 101_plus": {
         "matches": 161,
-        "log_loss": 0.152127,
-        "brier_score": 0.02286,
-        "favorite_accuracy": 1.0
+        "log_loss": 0.156769,
+        "brier_score": 0.027828,
+        "favorite_accuracy": 0.987578
       },
       "1_5 vs 11_25": {
         "matches": 187,
-        "log_loss": 0.369752,
-        "brier_score": 0.098829,
-        "favorite_accuracy": 0.994652
+        "log_loss": 0.37375,
+        "brier_score": 0.101577,
+        "favorite_accuracy": 0.973262
       },
       "1_5 vs 1_5": {
         "matches": 78,
-        "log_loss": 0.643,
-        "brier_score": 0.225501,
-        "favorite_accuracy": 0.653846
+        "log_loss": 0.634397,
+        "brier_score": 0.221256,
+        "favorite_accuracy": 0.666667
       },
       "1_5 vs 26_50": {
         "matches": 228,
-        "log_loss": 0.290062,
-        "brier_score": 0.067004,
-        "favorite_accuracy": 0.995614
+        "log_loss": 0.281341,
+        "brier_score": 0.065862,
+        "favorite_accuracy": 0.991228
       },
       "1_5 vs 51_100": {
         "matches": 270,
-        "log_loss": 0.21825,
-        "brier_score": 0.041298,
-        "favorite_accuracy": 1.0
+        "log_loss": 0.207933,
+        "brier_score": 0.039293,
+        "favorite_accuracy": 0.996296
       },
       "1_5 vs 6_10": {
         "matches": 75,
-        "log_loss": 0.517453,
-        "brier_score": 0.16527,
-        "favorite_accuracy": 0.88
+        "log_loss": 0.523618,
+        "brier_score": 0.168428,
+        "favorite_accuracy": 0.866667
       },
       "26_50 vs 101_plus": {
         "matches": 772,
-        "log_loss": 0.382251,
-        "brier_score": 0.105836,
-        "favorite_accuracy": 0.983161
+        "log_loss": 0.33122,
+        "brier_score": 0.091765,
+        "favorite_accuracy": 0.953368
       },
       "26_50 vs 11_25": {
         "matches": 265,
-        "log_loss": 0.867759,
-        "brier_score": 0.334301,
-        "favorite_accuracy": 0.166038
+        "log_loss": 0.793265,
+        "brier_score": 0.299221,
+        "favorite_accuracy": 0.309434
       },
       "26_50 vs 1_5": {
         "matches": 52,
-        "log_loss": 1.251685,
-        "brier_score": 0.502275,
-        "favorite_accuracy": 0.0
+        "log_loss": 1.083816,
+        "brier_score": 0.424754,
+        "favorite_accuracy": 0.134615
       },
       "26_50 vs 26_50": {
         "matches": 427,
-        "log_loss": 0.690429,
-        "brier_score": 0.248668,
-        "favorite_accuracy": 0.562061
+        "log_loss": 0.64072,
+        "brier_score": 0.225325,
+        "favorite_accuracy": 0.629977
       },
       "26_50 vs 51_100": {
         "matches": 800,
-        "log_loss": 0.54196,
-        "brier_score": 0.176909,
-        "favorite_accuracy": 0.855
+        "log_loss": 0.517935,
+        "brier_score": 0.167354,
+        "favorite_accuracy": 0.85125
       },
       "26_50 vs 6_10": {
         "matches": 92,
-        "log_loss": 1.108938,
-        "brier_score": 0.444981,
-        "favorite_accuracy": 0.021739
+        "log_loss": 1.014031,
+        "brier_score": 0.401992,
+        "favorite_accuracy": 0.108696
       },
       "51_100 vs 101_plus": {
         "matches": 1072,
-        "log_loss": 0.475659,
-        "brier_score": 0.148127,
-        "favorite_accuracy": 0.889925
+        "log_loss": 0.400492,
+        "brier_score": 0.121993,
+        "favorite_accuracy": 0.898321
       },
       "51_100 vs 11_25": {
         "matches": 308,
-        "log_loss": 1.027193,
-        "brier_score": 0.406894,
-        "favorite_accuracy": 0.048701
+        "log_loss": 0.863693,
+        "brier_score": 0.330242,
+        "favorite_accuracy": 0.295455
       },
       "51_100 vs 1_5": {
         "matches": 39,
-        "log_loss": 1.489794,
-        "brier_score": 0.59291,
-        "favorite_accuracy": 0.0
+        "log_loss": 1.233461,
+        "brier_score": 0.481747,
+        "favorite_accuracy": 0.153846
       },
       "51_100 vs 26_50": {
         "matches": 636,
-        "log_loss": 0.82884,
-        "brier_score": 0.315479,
-        "favorite_accuracy": 0.243711
+        "log_loss": 0.745505,
+        "brier_score": 0.275464,
+        "favorite_accuracy": 0.399371
       },
       "51_100 vs 51_100": {
         "matches": 1061,
-        "log_loss": 0.681775,
-        "brier_score": 0.244305,
-        "favorite_accuracy": 0.572102
+        "log_loss": 0.649497,
+        "brier_score": 0.229212,
+        "favorite_accuracy": 0.622997
       },
       "51_100 vs 6_10": {
         "matches": 69,
-        "log_loss": 1.318684,
-        "brier_score": 0.527379,
-        "favorite_accuracy": 0.0
+        "log_loss": 1.123393,
+        "brier_score": 0.441777,
+        "favorite_accuracy": 0.144928
       },
       "6_10 vs 101_plus": {
         "matches": 236,
-        "log_loss": 0.218951,
-        "brier_score": 0.042033,
-        "favorite_accuracy": 1.0
+        "log_loss": 0.206902,
+        "brier_score": 0.041129,
+        "favorite_accuracy": 0.991525
       },
       "6_10 vs 11_25": {
         "matches": 156,
-        "log_loss": 0.503519,
-        "brier_score": 0.158277,
-        "favorite_accuracy": 0.910256
+        "log_loss": 0.48994,
+        "brier_score": 0.152554,
+        "favorite_accuracy": 0.916667
       },
       "6_10 vs 1_5": {
         "matches": 40,
-        "log_loss": 0.796127,
-        "brier_score": 0.300302,
-        "favorite_accuracy": 0.325
+        "log_loss": 0.783038,
+        "brier_score": 0.294618,
+        "favorite_accuracy": 0.275
       },
       "6_10 vs 26_50": {
         "matches": 232,
-        "log_loss": 0.370758,
-        "brier_score": 0.098352,
-        "favorite_accuracy": 0.99569
+        "log_loss": 0.359868,
+        "brier_score": 0.095489,
+        "favorite_accuracy": 0.974138
       },
       "6_10 vs 51_100": {
         "matches": 304,
-        "log_loss": 0.300855,
-        "brier_score": 0.070011,
-        "favorite_accuracy": 1.0
+        "log_loss": 0.298529,
+        "brier_score": 0.072025,
+        "favorite_accuracy": 0.970395
       },
       "6_10 vs 6_10": {
         "matches": 43,
-        "log_loss": 0.692667,
-        "brier_score": 0.249583,
-        "favorite_accuracy": 0.581395
+        "log_loss": 0.693348,
+        "brier_score": 0.25002,
+        "favorite_accuracy": 0.55814
       }
     }
   },
   "weakest_points": [
-    "Weakest meaningful surface is Grass at log loss 0.616444.",
-    "Best-of-3 is still the main format weakness: log loss 0.628813 vs best-of-5 at 0.552456.",
-    "Top-end confidence is still a touch hot: in the 90%+ bucket, favorites convert at 94.90%.",
-    "Upsets involving elite losers remain painful: when the loser is rank 1-10, log loss is 1.059153.",
-    "Worst large-sample matchup cell is 26_50 vs 1_5 with log loss 1.342392 across 52 matches."
+    "Weakest meaningful surface is Hard at log loss 0.556813.",
+    "Best-of-3 is still the main format weakness: log loss 0.564401 vs best-of-5 at 0.488426.",
+    "Top-end confidence is still a touch hot: in the 90%+ bucket, favorites convert at 99.39%.",
+    "Upsets involving elite losers remain painful: when the loser is rank 1-10, log loss is 0.950260.",
+    "Worst large-sample matchup cell is 26_50 vs 1_5 with log loss 1.191073 across 52 matches."
   ],
   "worst_matchup_cells": [
     {
       "label": "26_50 vs 1_5",
       "matches": 52,
-      "log_loss": 1.342392,
-      "brier_score": 0.538831,
-      "favorite_accuracy": 0.0
+      "log_loss": 1.191073,
+      "brier_score": 0.470435,
+      "favorite_accuracy": 0.096154
     },
     {
       "label": "51_100 vs 6_10",
       "matches": 69,
-      "log_loss": 1.340045,
-      "brier_score": 0.53768,
-      "favorite_accuracy": 0.0
-    },
-    {
-      "label": "101_plus vs 11_25",
-      "matches": 191,
-      "log_loss": 1.225145,
-      "brier_score": 0.488798,
-      "favorite_accuracy": 0.020942
+      "log_loss": 1.177791,
+      "brier_score": 0.466599,
+      "favorite_accuracy": 0.115942
     },
     {
       "label": "26_50 vs 6_10",
       "matches": 92,
-      "log_loss": 1.169259,
-      "brier_score": 0.471698,
-      "favorite_accuracy": 0.01087
+      "log_loss": 1.08408,
+      "brier_score": 0.432719,
+      "favorite_accuracy": 0.097826
     },
     {
       "label": "11_25 vs 1_5",
       "matches": 71,
-      "log_loss": 1.134603,
-      "brier_score": 0.456357,
-      "favorite_accuracy": 0.0
+      "log_loss": 1.081819,
+      "brier_score": 0.429607,
+      "favorite_accuracy": 0.098592
+    },
+    {
+      "label": "101_plus vs 11_25",
+      "matches": 191,
+      "log_loss": 1.029333,
+      "brier_score": 0.400125,
+      "favorite_accuracy": 0.219895
     },
     {
       "label": "101_plus vs 26_50",
       "matches": 382,
-      "log_loss": 1.066749,
-      "brier_score": 0.422016,
-      "favorite_accuracy": 0.052356
-    },
-    {
-      "label": "51_100 vs 11_25",
-      "matches": 308,
-      "log_loss": 1.034466,
-      "brier_score": 0.411282,
-      "favorite_accuracy": 0.025974
+      "log_loss": 0.922601,
+      "brier_score": 0.357541,
+      "favorite_accuracy": 0.201571
     },
     {
       "label": "11_25 vs 6_10",
       "matches": 93,
-      "log_loss": 0.959397,
-      "brier_score": 0.377988,
-      "favorite_accuracy": 0.010753
+      "log_loss": 0.91947,
+      "brier_score": 0.358583,
+      "favorite_accuracy": 0.129032
     },
     {
-      "label": "101_plus vs 51_100",
-      "matches": 730,
-      "log_loss": 0.890469,
-      "brier_score": 0.34248,
-      "favorite_accuracy": 0.226027
+      "label": "51_100 vs 11_25",
+      "matches": 308,
+      "log_loss": 0.899055,
+      "brier_score": 0.346966,
+      "favorite_accuracy": 0.246753
     },
     {
       "label": "26_50 vs 11_25",
       "matches": 265,
-      "log_loss": 0.874344,
-      "brier_score": 0.337799,
-      "favorite_accuracy": 0.14717
+      "log_loss": 0.806767,
+      "brier_score": 0.305775,
+      "favorite_accuracy": 0.286792
     },
     {
       "label": "6_10 vs 1_5",
       "matches": 40,
-      "log_loss": 0.820321,
-      "brier_score": 0.312125,
-      "favorite_accuracy": 0.2
+      "log_loss": 0.788621,
+      "brier_score": 0.296699,
+      "favorite_accuracy": 0.3
+    },
+    {
+      "label": "101_plus vs 51_100",
+      "matches": 730,
+      "log_loss": 0.775708,
+      "brier_score": 0.289647,
+      "favorite_accuracy": 0.365753
     },
     {
       "label": "51_100 vs 26_50",
       "matches": 636,
-      "log_loss": 0.808471,
-      "brier_score": 0.305999,
-      "favorite_accuracy": 0.254717
+      "log_loss": 0.738334,
+      "brier_score": 0.272194,
+      "favorite_accuracy": 0.386792
     },
     {
       "label": "6_10 vs 6_10",
       "matches": 43,
-      "log_loss": 0.691477,
-      "brier_score": 0.249073,
+      "log_loss": 0.694311,
+      "brier_score": 0.250529,
       "favorite_accuracy": 0.581395
     },
     {
-      "label": "26_50 vs 26_50",
-      "matches": 427,
-      "log_loss": 0.687622,
-      "brier_score": 0.24732,
-      "favorite_accuracy": 0.559719
+      "label": "11_25 vs 11_25",
+      "matches": 241,
+      "log_loss": 0.654151,
+      "brier_score": 0.231694,
+      "favorite_accuracy": 0.60166
     },
     {
       "label": "51_100 vs 51_100",
       "matches": 1061,
-      "log_loss": 0.680799,
-      "brier_score": 0.243887,
-      "favorite_accuracy": 0.570217
+      "log_loss": 0.648734,
+      "brier_score": 0.228788,
+      "favorite_accuracy": 0.625825
     }
   ],
   "most_overconfident_losses": [
+    {
+      "match_date": "2023-07-03",
+      "tourney_name": "Wimbledon",
+      "surface": "Grass",
+      "best_of": "5",
+      "winner_name": "Michael Mmoh",
+      "loser_name": "Felix Auger Aliassime",
+      "winner_prob": 0.053541,
+      "loser_prob": 0.946459,
+      "winner_rank": "119",
+      "loser_rank": "12",
+      "score": "7-6(4) 6-7(4) 7-6(4) 6-4"
+    },
+    {
+      "match_date": "2024-09-14",
+      "tourney_name": "Davis Cup WG2 R1: BAR vs PAK",
+      "surface": "Hard",
+      "best_of": "3",
+      "winner_name": "Aqeel Khan",
+      "loser_name": "Kaipo Marshall",
+      "winner_prob": 0.057966,
+      "loser_prob": 0.942034,
+      "winner_rank": "1582",
+      "loser_rank": "",
+      "score": "3-6 6-1 6-4"
+    },
+    {
+      "match_date": "2022-09-19",
+      "tourney_name": "San Diego",
+      "surface": "Hard",
+      "best_of": "3",
+      "winner_name": "Constant Lestienne",
+      "loser_name": "Brandon Holt",
+      "winner_prob": 0.069316,
+      "loser_prob": 0.930684,
+      "winner_rank": "76",
+      "loser_rank": "215",
+      "score": "5-7 7-6(5) 6-3"
+    },
     {
       "match_date": "2025-02-03",
       "tourney_name": "Rotterdam",
@@ -1023,63 +1062,11 @@
       "best_of": "3",
       "winner_name": "Andrea Vavassori",
       "loser_name": "Felix Auger-Aliassime",
-      "winner_prob": 0.046964,
-      "loser_prob": 0.953036,
+      "winner_prob": 0.075367,
+      "loser_prob": 0.924633,
       "winner_rank": "613",
       "loser_rank": "7",
       "score": "6-7(3) 6-4"
-    },
-    {
-      "match_date": "2022-08-29",
-      "tourney_name": "Us Open",
-      "surface": "Hard",
-      "best_of": "5",
-      "winner_name": "Brandon Holt",
-      "loser_name": "Taylor Fritz",
-      "winner_prob": 0.071179,
-      "loser_prob": 0.928821,
-      "winner_rank": "303",
-      "loser_rank": "12",
-      "score": "6-7(3) 7-6(1) 6-3 6-4"
-    },
-    {
-      "match_date": "2023-05-29",
-      "tourney_name": "Roland Garros",
-      "surface": "Clay",
-      "best_of": "5",
-      "winner_name": "Thiago Seyboth Wild",
-      "loser_name": "Daniil Medvedev",
-      "winner_prob": 0.0892,
-      "loser_prob": 0.9108,
-      "winner_rank": "172",
-      "loser_rank": "2",
-      "score": "7-6(5) 6-7(6) 2-6 6-3 6-4"
-    },
-    {
-      "match_date": "2023-05-08",
-      "tourney_name": "Rome Masters",
-      "surface": "Clay",
-      "best_of": "3",
-      "winner_name": "Fabian Marozsan",
-      "loser_name": "Carlos Alcaraz",
-      "winner_prob": 0.095589,
-      "loser_prob": 0.904411,
-      "winner_rank": "135",
-      "loser_rank": "2",
-      "score": "6-3 7-6(4)"
-    },
-    {
-      "match_date": "2024-02-19",
-      "tourney_name": "Rio De Janeiro",
-      "surface": "Clay",
-      "best_of": "3",
-      "winner_name": "Joao Fonseca",
-      "loser_name": "Arthur Fils",
-      "winner_prob": 0.097843,
-      "loser_prob": 0.902157,
-      "winner_rank": "727",
-      "loser_rank": "36",
-      "score": "6-0 6-4"
     },
     {
       "match_date": "2026-02-23",
@@ -1088,63 +1075,50 @@
       "best_of": "3",
       "winner_name": "Patrick Kypson",
       "loser_name": "Alex de Minaur",
-      "winner_prob": 0.101954,
-      "loser_prob": 0.898046,
+      "winner_prob": 0.09666,
+      "loser_prob": 0.90334,
       "winner_rank": "95",
       "loser_rank": "6",
       "score": "6-1 6-7(4) 7-6(4)"
     },
     {
-      "match_date": "2024-02-02",
-      "tourney_name": "Davis Cup WG2 PO: CHN vs SLO",
-      "surface": "Hard",
-      "best_of": "3",
-      "winner_name": "Sebastian Dominko",
-      "loser_name": "Zhizhen Zhang",
-      "winner_prob": 0.10428,
-      "loser_prob": 0.89572,
-      "winner_rank": "1099",
-      "loser_rank": "58",
-      "score": "6-3 6-4"
-    },
-    {
-      "match_date": "2024-09-14",
-      "tourney_name": "Davis Cup WG1 R1: SRB vs GRE",
-      "surface": "Hard",
-      "best_of": "3",
-      "winner_name": "Demetris Azoides",
-      "loser_name": "Dusan Lajovic",
-      "winner_prob": 0.111758,
-      "loser_prob": 0.888242,
-      "winner_rank": "1263",
-      "loser_rank": "52",
-      "score": "1-6 3-2 RET"
-    },
-    {
-      "match_date": "2024-09-14",
-      "tourney_name": "Davis Cup WG2 R1: MAR vs MON",
+      "match_date": "2023-05-08",
+      "tourney_name": "Rome Masters",
       "surface": "Clay",
       "best_of": "3",
-      "winner_name": "Romain Arneodo",
-      "loser_name": "Elliot Benchetrit",
-      "winner_prob": 0.114603,
-      "loser_prob": 0.885397,
-      "winner_rank": "1365",
-      "loser_rank": "492",
-      "score": "4-6 7-5 6-3"
+      "winner_name": "Fabian Marozsan",
+      "loser_name": "Carlos Alcaraz",
+      "winner_prob": 0.100479,
+      "loser_prob": 0.899521,
+      "winner_rank": "135",
+      "loser_rank": "2",
+      "score": "6-3 7-6(4)"
     },
     {
-      "match_date": "2025-03-19",
-      "tourney_name": "ATP Masters 1000 Miami",
+      "match_date": "2024-11-04",
+      "tourney_name": "Metz",
       "surface": "Hard",
       "best_of": "3",
-      "winner_name": "David Goffin",
-      "loser_name": "Carlos Alcaraz",
-      "winner_prob": 0.11653,
-      "loser_prob": 0.88347,
-      "winner_rank": "177",
-      "loser_rank": "1",
-      "score": "5-7 6-4 6-3"
+      "winner_name": "Benjamin Bonzi",
+      "loser_name": "Roberto Bautista Agut",
+      "winner_prob": 0.105692,
+      "loser_prob": 0.894308,
+      "winner_rank": "73",
+      "loser_rank": "57",
+      "score": "7-6(3) 6-3"
+    },
+    {
+      "match_date": "2022-08-29",
+      "tourney_name": "Us Open",
+      "surface": "Hard",
+      "best_of": "5",
+      "winner_name": "Brandon Holt",
+      "loser_name": "Taylor Fritz",
+      "winner_prob": 0.108282,
+      "loser_prob": 0.891718,
+      "winner_rank": "303",
+      "loser_rank": "12",
+      "score": "6-7(3) 7-6(1) 6-3 6-4"
     },
     {
       "match_date": "2024-03-04",
@@ -1153,63 +1127,11 @@
       "best_of": "3",
       "winner_name": "Luca Nardi",
       "loser_name": "Novak Djokovic",
-      "winner_prob": 0.121771,
-      "loser_prob": 0.878229,
+      "winner_prob": 0.113247,
+      "loser_prob": 0.886753,
       "winner_rank": "118",
       "loser_rank": "1",
       "score": "6-4 3-6 6-3"
-    },
-    {
-      "match_date": "2023-10-16",
-      "tourney_name": "Tokyo",
-      "surface": "Hard",
-      "best_of": "3",
-      "winner_name": "Shintaro Mochizuki",
-      "loser_name": "Taylor Fritz",
-      "winner_prob": 0.124103,
-      "loser_prob": 0.875897,
-      "winner_rank": "215",
-      "loser_rank": "10",
-      "score": "0-6 6-4 7-6(2)"
-    },
-    {
-      "match_date": "2025-10-01",
-      "tourney_name": "ATP Masters 1000 Shanghai",
-      "surface": "Hard",
-      "best_of": "3",
-      "winner_name": "Tallon Griekspoor",
-      "loser_name": "Jannik Sinner",
-      "winner_prob": 0.125984,
-      "loser_prob": 0.874016,
-      "winner_rank": "32",
-      "loser_rank": "2",
-      "score": "6-7(3) 7-5 3-2"
-    },
-    {
-      "match_date": "2022-02-14",
-      "tourney_name": "Marseille",
-      "surface": "Hard",
-      "best_of": "3",
-      "winner_name": "Roman Safiullin",
-      "loser_name": "Stefanos Tsitsipas",
-      "winner_prob": 0.126755,
-      "loser_prob": 0.873245,
-      "winner_rank": "163",
-      "loser_rank": "4",
-      "score": "6-4 6-4"
-    },
-    {
-      "match_date": "2022-06-13",
-      "tourney_name": "Queen's Club",
-      "surface": "Grass",
-      "best_of": "3",
-      "winner_name": "Ryan Peniston",
-      "loser_name": "Casper Ruud",
-      "winner_prob": 0.126933,
-      "loser_prob": 0.873067,
-      "winner_rank": "180",
-      "loser_rank": "5",
-      "score": "7-6(4) 7-6(2)"
     },
     {
       "match_date": "2022-02-21",
@@ -1218,24 +1140,63 @@
       "best_of": "3",
       "winner_name": "Jiri Vesely",
       "loser_name": "Novak Djokovic",
-      "winner_prob": 0.12987,
-      "loser_prob": 0.87013,
+      "winner_prob": 0.113544,
+      "loser_prob": 0.886456,
       "winner_rank": "123",
       "loser_rank": "1",
       "score": "6-4 7-6(4)"
     },
     {
-      "match_date": "2024-07-01",
-      "tourney_name": "Wimbledon",
-      "surface": "Grass",
+      "match_date": "2023-01-02",
+      "tourney_name": "United Cup",
+      "surface": "Hard",
+      "best_of": "3",
+      "winner_name": "Matteo Berrettini",
+      "loser_name": "Casper Ruud",
+      "winner_prob": 0.11855,
+      "loser_prob": 0.88145,
+      "winner_rank": "16",
+      "loser_rank": "3",
+      "score": "6-4 6-4"
+    },
+    {
+      "match_date": "2023-10-16",
+      "tourney_name": "Tokyo",
+      "surface": "Hard",
+      "best_of": "3",
+      "winner_name": "Shintaro Mochizuki",
+      "loser_name": "Taylor Fritz",
+      "winner_prob": 0.119259,
+      "loser_prob": 0.880741,
+      "winner_rank": "215",
+      "loser_rank": "10",
+      "score": "0-6 6-4 7-6(2)"
+    },
+    {
+      "match_date": "2023-05-29",
+      "tourney_name": "Roland Garros",
+      "surface": "Clay",
       "best_of": "5",
-      "winner_name": "Francisco Comesana",
-      "loser_name": "Andrey Rublev",
-      "winner_prob": 0.129994,
-      "loser_prob": 0.870006,
-      "winner_rank": "124",
-      "loser_rank": "5",
-      "score": "6-4 5-7 6-2 7-6(5)"
+      "winner_name": "Thiago Seyboth Wild",
+      "loser_name": "Daniil Medvedev",
+      "winner_prob": 0.119629,
+      "loser_prob": 0.880371,
+      "winner_rank": "172",
+      "loser_rank": "2",
+      "score": "7-6(5) 6-7(6) 2-6 6-3 6-4"
+    },
+    {
+      "match_date": "2024-10-02",
+      "tourney_name": "Shanghai Masters",
+      "surface": "Hard",
+      "best_of": "3",
+      "winner_name": "Yosuke Watanuki",
+      "loser_name": "Pavel Kotov",
+      "winner_prob": 0.121161,
+      "loser_prob": 0.878839,
+      "winner_rank": "99",
+      "loser_rank": "67",
+      "score": "6-7(6) 6-4 7-5"
     },
     {
       "match_date": "2022-02-21",
@@ -1244,37 +1205,76 @@
       "best_of": "3",
       "winner_name": "Peter Gojowczyk",
       "loser_name": "Alexander Zverev",
-      "winner_prob": 0.132906,
-      "loser_prob": 0.867094,
+      "winner_prob": 0.123088,
+      "loser_prob": 0.876912,
       "winner_rank": "95",
       "loser_rank": "3",
       "score": "W/O"
     },
     {
-      "match_date": "2024-08-12",
-      "tourney_name": "Cincinnati Masters",
+      "match_date": "2024-02-02",
+      "tourney_name": "Davis Cup WG2 PO: CHN vs SLO",
       "surface": "Hard",
       "best_of": "3",
-      "winner_name": "Pablo Carreno Busta",
-      "loser_name": "Sebastian Korda",
-      "winner_prob": 0.133313,
-      "loser_prob": 0.866687,
-      "winner_rank": "606",
-      "loser_rank": "24",
-      "score": "7-5 6-1"
+      "winner_name": "Sebastian Dominko",
+      "loser_name": "Zhizhen Zhang",
+      "winner_prob": 0.125274,
+      "loser_prob": 0.874726,
+      "winner_rank": "1099",
+      "loser_rank": "58",
+      "score": "6-3 6-4"
     },
     {
-      "match_date": "2022-08-15",
-      "tourney_name": "Cincinnati Masters",
+      "match_date": "2022-01-03",
+      "tourney_name": "Atp Cup",
       "surface": "Hard",
       "best_of": "3",
-      "winner_name": "Ben Shelton",
+      "winner_name": "Ugo Humbert",
+      "loser_name": "Daniil Medvedev",
+      "winner_prob": 0.135122,
+      "loser_prob": 0.864878,
+      "winner_rank": "35",
+      "loser_rank": "2",
+      "score": "6-7(5) 7-5 7-6(2)"
+    },
+    {
+      "match_date": "2025-10-01",
+      "tourney_name": "ATP Masters 1000 Shanghai",
+      "surface": "Hard",
+      "best_of": "3",
+      "winner_name": "Tallon Griekspoor",
+      "loser_name": "Jannik Sinner",
+      "winner_prob": 0.135925,
+      "loser_prob": 0.864075,
+      "winner_rank": "32",
+      "loser_rank": "2",
+      "score": "6-7(3) 7-5 3-2"
+    },
+    {
+      "match_date": "2024-02-19",
+      "tourney_name": "Rio De Janeiro",
+      "surface": "Clay",
+      "best_of": "3",
+      "winner_name": "Joao Fonseca",
+      "loser_name": "Arthur Fils",
+      "winner_prob": 0.138485,
+      "loser_prob": 0.861515,
+      "winner_rank": "727",
+      "loser_rank": "36",
+      "score": "6-0 6-4"
+    },
+    {
+      "match_date": "2022-06-13",
+      "tourney_name": "Queen's Club",
+      "surface": "Grass",
+      "best_of": "3",
+      "winner_name": "Ryan Peniston",
       "loser_name": "Casper Ruud",
-      "winner_prob": 0.133439,
-      "loser_prob": 0.866561,
-      "winner_rank": "229",
+      "winner_prob": 0.142797,
+      "loser_prob": 0.857203,
+      "winner_rank": "180",
       "loser_rank": "5",
-      "score": "6-3 6-3"
+      "score": "7-6(4) 7-6(2)"
     }
   ]
 }

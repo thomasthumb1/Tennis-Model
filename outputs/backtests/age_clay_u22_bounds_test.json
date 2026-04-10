@@ -1,0 +1,158 @@
+{
+  "baseline_1.00": {
+    "overall": {
+      "matches": 12143,
+      "log_loss": 0.556527,
+      "brier_score": 0.189861,
+      "favorite_accuracy": 0.698921
+    },
+    "matched_vs_market": {
+      "matches": 10293,
+      "model_log_loss": 0.555471,
+      "market_log_loss": 0.58359,
+      "log_loss_gap_vs_market": -0.028119,
+      "model_brier": 0.189077,
+      "market_brier": 0.200481,
+      "brier_gap_vs_market": -0.011404
+    },
+    "clay_under_22": {
+      "matches": 303,
+      "model_log_loss": 0.541485,
+      "market_log_loss": 0.510653,
+      "log_loss_gap_vs_market": 0.030832,
+      "model_brier": 0.183071,
+      "market_brier": 0.170396,
+      "brier_gap_vs_market": 0.012675
+    }
+  },
+  "soft_0.50": {
+    "overall": {
+      "matches": 12143,
+      "log_loss": 0.557181,
+      "brier_score": 0.190147,
+      "favorite_accuracy": 0.698592
+    },
+    "matched_vs_market": {
+      "matches": 10293,
+      "model_log_loss": 0.55612,
+      "market_log_loss": 0.58359,
+      "log_loss_gap_vs_market": -0.02747,
+      "model_brier": 0.189357,
+      "market_brier": 0.200481,
+      "brier_gap_vs_market": -0.011124
+    },
+    "clay_under_22": {
+      "matches": 303,
+      "model_log_loss": 0.559648,
+      "market_log_loss": 0.510653,
+      "log_loss_gap_vs_market": 0.048995,
+      "model_brier": 0.191109,
+      "market_brier": 0.170396,
+      "brier_gap_vs_market": 0.020713
+    }
+  },
+  "remove_0.00": {
+    "overall": {
+      "matches": 12143,
+      "log_loss": 0.55767,
+      "brier_score": 0.190361,
+      "favorite_accuracy": 0.697768
+    },
+    "matched_vs_market": {
+      "matches": 10293,
+      "model_log_loss": 0.556612,
+      "market_log_loss": 0.58359,
+      "log_loss_gap_vs_market": -0.026978,
+      "model_brier": 0.189568,
+      "market_brier": 0.200481,
+      "brier_gap_vs_market": -0.010912
+    },
+    "clay_under_22": {
+      "matches": 303,
+      "model_log_loss": 0.56938,
+      "market_log_loss": 0.510653,
+      "log_loss_gap_vs_market": 0.058727,
+      "model_brier": 0.19541,
+      "market_brier": 0.170396,
+      "brier_gap_vs_market": 0.025014
+    }
+  },
+  "reverse_-0.25": {
+    "overall": {
+      "matches": 12143,
+      "log_loss": 0.557831,
+      "brier_score": 0.190432,
+      "favorite_accuracy": 0.697274
+    },
+    "matched_vs_market": {
+      "matches": 10293,
+      "model_log_loss": 0.556777,
+      "market_log_loss": 0.58359,
+      "log_loss_gap_vs_market": -0.026813,
+      "model_brier": 0.189639,
+      "market_brier": 0.200481,
+      "brier_gap_vs_market": -0.010842
+    },
+    "clay_under_22": {
+      "matches": 303,
+      "model_log_loss": 0.570318,
+      "market_log_loss": 0.510653,
+      "log_loss_gap_vs_market": 0.059665,
+      "model_brier": 0.195817,
+      "market_brier": 0.170396,
+      "brier_gap_vs_market": 0.025421
+    }
+  },
+  "reverse_-0.50": {
+    "overall": {
+      "matches": 12143,
+      "log_loss": 0.557932,
+      "brier_score": 0.190476,
+      "favorite_accuracy": 0.697192
+    },
+    "matched_vs_market": {
+      "matches": 10293,
+      "model_log_loss": 0.556884,
+      "market_log_loss": 0.58359,
+      "log_loss_gap_vs_market": -0.026706,
+      "model_brier": 0.189685,
+      "market_brier": 0.200481,
+      "brier_gap_vs_market": -0.010796
+    },
+    "clay_under_22": {
+      "matches": 303,
+      "model_log_loss": 0.568575,
+      "market_log_loss": 0.510653,
+      "log_loss_gap_vs_market": 0.057922,
+      "model_brier": 0.195034,
+      "market_brier": 0.170396,
+      "brier_gap_vs_market": 0.024638
+    }
+  },
+  "reverse_-1.00": {
+    "overall": {
+      "matches": 12143,
+      "log_loss": 0.557952,
+      "brier_score": 0.190486,
+      "favorite_accuracy": 0.696039
+    },
+    "matched_vs_market": {
+      "matches": 10293,
+      "model_log_loss": 0.556921,
+      "market_log_loss": 0.58359,
+      "log_loss_gap_vs_market": -0.026669,
+      "model_brier": 0.189699,
+      "market_brier": 0.200481,
+      "brier_gap_vs_market": -0.010782
+    },
+    "clay_under_22": {
+      "matches": 303,
+      "model_log_loss": 0.557965,
+      "market_log_loss": 0.510653,
+      "log_loss_gap_vs_market": 0.047311,
+      "model_brier": 0.190303,
+      "market_brier": 0.170396,
+      "brier_gap_vs_market": 0.019907
+    }
+  }
+}
