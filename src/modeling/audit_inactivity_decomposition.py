@@ -11,6 +11,7 @@ from src.modeling.audit_current_hybrid_model import (
     predict_row,
     train_model,
 )
+from src.modeling.frozen_holdout import load_frozen_match_keys
 from src.modeling.audit_market_gaps import safe_prob, safe_float
 
 
@@ -150,6 +151,8 @@ def finalize_stats(table: dict[str, dict[str, float]], *, min_matches: int = 50)
 
 def main() -> None:
     rows = list(csv.DictReader(INPUT_PATH.open(newline="", encoding="utf-8")))
+    frozen_match_keys = load_frozen_match_keys()
+    rows = [row for row in rows if row["match_key"] not in frozen_match_keys]
     rows_by_season: dict[int, list[dict[str, str]]] = defaultdict(list)
     seasons = sorted({int(row["season"]) for row in rows})
     for row in rows:
@@ -158,7 +161,7 @@ def main() -> None:
     market_rows = {
         row["match_key"]: row
         for row in csv.DictReader(FEATURE_MARKET_PATH.open(newline="", encoding="utf-8"))
-        if (row.get("market_winner_prob_devig") or "").strip()
+        if (row.get("market_winner_prob_devig") or "").strip() and row["match_key"] not in frozen_match_keys
     }
 
     matched_rows = []

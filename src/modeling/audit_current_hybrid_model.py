@@ -13,6 +13,7 @@ from src.modeling.backtest_logistic_model import (
     standardize,
     train_logistic_regression,
 )
+from src.modeling.frozen_holdout import load_frozen_match_keys
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
@@ -327,6 +328,8 @@ def write_markdown(summary: dict) -> None:
 
 def main() -> None:
     rows = list(csv.DictReader(INPUT_PATH.open(newline="", encoding="utf-8")))
+    frozen_match_keys = load_frozen_match_keys()
+    rows = [row for row in rows if row["match_key"] not in frozen_match_keys]
     rows_by_season = defaultdict(list)
     seasons = sorted({int(row["season"]) for row in rows})
     for row in rows:

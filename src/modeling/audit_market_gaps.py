@@ -3,6 +3,7 @@ import json
 import math
 from collections import defaultdict
 from pathlib import Path
+from src.modeling.frozen_holdout import load_frozen_match_keys
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
@@ -138,12 +139,17 @@ def finalize_stats(table: dict[str, dict[str, float]], *, min_matches: int = 1) 
 
 
 def main() -> None:
+    frozen_match_keys = load_frozen_match_keys()
     market_rows = {
         row["match_key"]: row
         for row in csv.DictReader(FEATURE_MARKET_PATH.open(newline="", encoding="utf-8"))
-        if (row.get("market_winner_prob_devig") or "").strip()
+        if (row.get("market_winner_prob_devig") or "").strip() and row["match_key"] not in frozen_match_keys
     }
-    prediction_rows = list(csv.DictReader(PREDICTIONS_PATH.open(newline="", encoding="utf-8")))
+    prediction_rows = [
+        row
+        for row in csv.DictReader(PREDICTIONS_PATH.open(newline="", encoding="utf-8"))
+        if row["match_key"] not in frozen_match_keys
+    ]
 
     matched_rows = []
     for row in prediction_rows:
